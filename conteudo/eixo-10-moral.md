@@ -482,64 +482,6 @@ Acresce que a Igreja foi instituída por Cristo como coluna e firmamento da verd
 
 ---
 
-## Catecismo da Igreja Católica, nn. 1954–1960 e 2070–2073
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, publicado pela constituição apostólica* Fidei depositum *de 11 de outubro de 1992; edição típica latina de 1997. Nn. 1954–1960 (a lei moral natural) e 2070–2073 (o Decálogo e a lei natural; a obrigação do Decálogo). Redação original francesa; traduzido do texto normativo latino da Santa Sé, sem as notas de rodapé. DH a conferir.*
-
-*Autoridade: exposição sistemática da doutrina católica, promulgada pelo Papa João Paulo II como norma segura para o ensino da fé; as suas afirmações valem pela autoridade das fontes que recolhe.*
-
-_A lei natural, presente no coração de todo homem, é universal, imutável e base da lei civil; o Decálogo é a sua expressão privilegiada, e os dez mandamentos enunciam obrigações graves, que ninguém pode dispensar_
-
-> **Por que entrar.** O n. 2072 é a única frase magisterial recente que diz, em forma de tese, que os dez mandamentos obrigam sempre e em toda parte.
->
-> **Por que não.** O corpus ainda não tem nenhum trecho do Catecismo, que é síntese de fontes que já entram por título próprio; abri-lo aqui depende da decisão geral do editor sobre o Catecismo como fonte ou como documento que cita.
-
-### A lei moral natural (nn. 1954–1960)
-
-**1954.** O homem participa da sabedoria e da bondade do Criador, que lhe conferiu o domínio sobre os seus atos e a capacidade de governar-se segundo a verdade e o bem. A lei natural exprime o sentido moral original, que permite ao homem discernir pela razão o que é bom e o que é mau, a verdade e a mentira:
-
-A lei natural [...] está escrita e gravada na alma de cada um dos homens, porque é a própria razão humana que manda agir retamente e proíbe pecar. Mas esta prescrição da razão humana não pode ter força de lei senão por ser a voz e a intérprete de uma razão mais alta, à qual a nossa mente e a nossa liberdade devem estar sujeitas.
-
-**1955.** A lei divina e natural mostra ao homem o caminho que deve seguir para praticar o bem e alcançar o seu fim. A lei natural enuncia os primeiros e essenciais preceitos que regem a vida moral. Tem como fundamento a aspiração a Deus e a submissão a ele, que é fonte e juiz de todo bem, e também o sentido do outro como igual a si mesmo. Quanto aos seus preceitos principais, exprime-se no Decálogo. Essa lei diz-se natural não em relação aos entes irracionais, mas porque a razão que a promulga pertence propriamente à natureza humana:
-
-Onde, pois, estão escritas essas regras, senão no livro daquela luz que se chama verdade, de que toda lei justa se copia e passa ao coração do homem que pratica a justiça, não por migração, mas como que por impressão, como a imagem passa do anel para a cera sem deixar o anel?
-
-A lei da natureza não é outra coisa senão a luz do intelecto posta em nós por Deus, pela qual conhecemos o que se deve fazer e o que se deve evitar. Essa luz e essa lei, Deus as deu ao homem na criação.
-
-**1956.** A lei natural, presente no coração de cada homem e estabelecida pela razão, é universal nos seus preceitos, e a sua autoridade estende-se a todos os homens. Exprime a dignidade da pessoa e determina a base dos seus direitos e dos seus deveres fundamentais:
-
-Existe, na verdade, uma lei verdadeira: a reta razão, conforme à natureza, difundida em todos, constante, sempiterna, que chama ao dever mandando e, proibindo, afasta da fraude. [...] A esta lei não é lícito opor outra, nem lícito tirar-lhe parte alguma, nem pode ser toda ab-rogada.
-
-**1957.** A aplicação da lei natural é muito variada; adaptada à multiplicidade das condições de vida, segundo os lugares, as épocas e as circunstâncias, pode exigir deliberação. Contudo, na diversidade das culturas, a lei natural permanece como regra que une os homens entre si e lhes impõe, para além das inevitáveis diferenças, princípios comuns.
-
-**1958.** A lei natural é imutável e permanece através das mudanças da história; subsiste sob o fluxo das ideias e dos costumes e sustenta o seu progresso. As regras que a exprimem permanecem substancialmente válidas. Mesmo que se neguem os seus princípios, ela não pode ser destruída nem arrancada do coração do homem. Na vida dos indivíduos e das sociedades, sempre ressurge:
-
-O furto, certamente, pune-o a tua Lei, Senhor, e a lei escrita nos corações dos homens, que nem a própria iniquidade apaga.
-
-**1959.** A lei natural, obra excelente do Criador, fornece os fundamentos sólidos sobre os quais o homem pode construir o edifício das regras morais que dirigem as suas escolhas. Estabelece também a base moral indispensável para edificar a comunidade dos homens. Por fim, fornece a base necessária à lei civil, que a ela se refere, seja por uma reflexão que tira conclusões dos seus princípios, seja por acréscimos de natureza positiva e jurídica.
-
-**1960.** Os preceitos da lei natural não são percebidos por todos de modo claro e imediato. Na condição presente, a graça e a Revelação são necessárias ao homem pecador, para que as verdades religiosas e morais possam ser conhecidas por todos sem dificuldade, com firme certeza e sem mistura de erro. A lei natural oferece à Lei revelada e à graça um fundamento preparado por Deus e conforme à obra do Espírito.
-
-### O Decálogo e a lei natural (nn. 2070–2073)
-
-**2070.** Os dez mandamentos pertencem à Revelação de Deus. Ensinam-nos ao mesmo tempo a verdadeira humanidade do homem. Põem em luz os deveres essenciais e, por isso, indiretamente, os direitos fundamentais inerentes à natureza da pessoa humana. O Decálogo contém uma expressão privilegiada da lei natural:
-
-Pois Deus, a princípio, admoestando-os pelos preceitos naturais que desde o princípio pôs gravados nos homens, isto é, pelo Decálogo — e quem não os cumprir não tem salvação —, nada mais lhes pediu.
-
-**2071.** Os preceitos do Decálogo, embora acessíveis à só razão, foram revelados. Para obter um conhecimento completo e certo das exigências da lei natural, o gênero humano pecador tinha necessidade dessa revelação:
-
-Com efeito, a explicação plena dos mandamentos do Decálogo foi oportuna no estado de pecado, por causa do obscurecimento da luz da razão e do desvio da vontade.
-
-Conhecemos os mandamentos de Deus pela Revelação divina, que nos é proposta na Igreja, e pela voz da consciência moral.
-
-**2072.** Os dez preceitos, por exprimirem os deveres fundamentais do homem para com Deus e para com o seu próximo, revelam, no que contêm de principal, obrigações graves. São fundamentalmente imutáveis, e as suas obrigações valem sempre e em toda parte. Ninguém poderia dispensar deles. Os dez mandamentos foram inscritos por Deus no coração do homem.
-
-**2073.** A obediência aos preceitos implica também obrigações cuja matéria é, em si mesma, leve. Assim, a injúria por palavras é proibida pelo quinto mandamento, mas só poderia ser culpa grave em razão das circunstâncias ou da intenção de quem a profere.
-
----
-
 ## João Paulo II, *Veritatis splendor*, nn. 12–13
 
 <!-- ordem: 1993 -->
@@ -1214,48 +1156,6 @@ Igualmente, as demais disciplinas teológicas sejam renovadas por um contato mai
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1965–1974, a lei nova
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica (redação francesa de 1992; texto típico latino de 1997), primeira parte da terceira seção, cap. 3, art. 1, «III. A Lei nova ou Lei evangélica», nn. 1965–1974. Traduzido do texto típico latino; o original da redação é o francês. DH: a conferir.*
-
-*Autoridade: exposição da doutrina católica promulgada por João Paulo II em 1992 (texto típico, 1997); não é definição, mas recolhe com autoridade o ensino da Escritura, dos Padres e do magistério. Na citação do n. 1966 o texto é de Agostinho; na do n. 1974, de são Francisco de Sales.*
-
-_A lei nova é a graça do Espírito Santo: cumpre e leva à perfeição a lei antiga, é lei de amor, de graça e de liberdade, e inclui, além dos preceitos, os conselhos evangélicos_
-
-> **Por que entrar.** É a síntese mais ordenada da doutrina da lei nova e a única, entre os textos da parte, que trata dos conselhos evangélicos.
->
-> **Por que não.** Compila Agostinho, Tomás e a Escritura, que já estão na parte; e depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita outros.
-
-1965. A lei nova ou lei evangélica é a perfeição, na terra, da Lei divina, natural e revelada. É obra de Cristo e exprime-se sobretudo no Sermão da Montanha. É também obra do Espírito Santo e, por ele, torna-se a lei interior da caridade: Consumarei sobre a casa de Israel e sobre a casa de Judá um Testamento novo […] dando as minhas leis na sua mente, e no seu coração as inscreverei; e eu serei para eles Deus, e eles serão para mim povo (Hb 8,8 e 10).
-
-1966. A lei nova é a graça do Espírito Santo dada aos fiéis pela fé em Cristo. Opera pela caridade, e usa o sermão do Senhor para nos ensinar o que devemos fazer, e os sacramentos para nos comunicar a graça de o fazer:
-
-«Se alguém considerar com piedade e sobriedade o sermão que o nosso Senhor Jesus Cristo pronunciou no monte, como lemos no Evangelho segundo Mateus, julgo que encontrará nele, no que toca aos melhores costumes, o modo perfeito da vida cristã […]. Disse isto para que se veja que este sermão é perfeito com respeito a todos os preceitos pelos quais se forma a vida cristã».
-
-1967. A lei evangélica cumpre a lei antiga, a depura, a supera e a leva à perfeição. Nas bem-aventuranças cumpre as promessas divinas, elevando-as e ordenando-as ao «Reino dos céus». Dirige-se aos que estão dispostos a acolher com fé esta nova esperança: os pobres, os humildes, os aflitos, os de coração puro, os que padecem perseguição por causa de Cristo, delineando assim os caminhos inesperados do Reino.
-
-1968. A lei evangélica cumpre os preceitos da Lei. O sermão do Senhor não abole as prescrições morais da lei antiga nem lhes diminui o valor, mas lhes tira as virtudes ocultas e faz com que delas nasçam novas exigências: revela toda a sua verdade divina e humana. Não acrescenta preceitos novos exteriores, mas chega até reformar a raiz dos atos, o coração, onde o homem escolhe entre o puro e o impuro, onde se formam a fé, a esperança e a caridade e, com elas, as outras virtudes. Assim o Evangelho conduz a Lei à sua plenitude pela imitação da perfeição do Pai celeste, pelo perdão aos inimigos e pela oração pelos perseguidores, a exemplo da generosidade divina.
-
-1969. A lei nova exerce os atos da religião: a esmola, a oração e o jejum, ordenando-os ao «Pai […] que vê no escondido», diversamente dos que desejam «ser vistos pelos homens». A sua oração é o «Pai-nosso».
-
-1970. A lei evangélica implica a escolha decisiva entre «os dois caminhos» e a prática das palavras do Senhor; resume-se na regra de ouro: Tudo, pois, quanto quereis que os homens vos façam, fazei-o também vós a eles; esta é, com efeito, a Lei e os Profetas (Mt 7,12).
-
-Toda a lei evangélica está contida no mandamento novo de Jesus: que nos amemos uns aos outros como ele nos amou.
-
-1971. Ao sermão do Senhor convém acrescentar a catequese moral dos ensinamentos apostólicos, como Rm 12–15; 1Cor 12–13; Cl 3–4; Ef 4–6; etc. Este ensino transmite a doutrina do Senhor com a autoridade dos Apóstolos, sobretudo pela exposição das virtudes que procedem da fé em Cristo e que a caridade, principal dom do Espírito Santo, anima: O amor seja sem fingimento. […] Amando-vos uns aos outros com a caridade da fraternidade […] alegres na esperança, pacientes na tribulação, perseverantes na oração, comunicando com as necessidades dos santos, praticando a hospitalidade (Rm 12,9–13). Esta catequese nos ensina também a tratar os casos de consciência à luz da nossa relação com Cristo e com a Igreja.
-
-1972. A lei nova chama-se lei de amor, porque move a agir pelo amor que o Espírito Santo infunde, mais que pelo temor; lei de graça, porque confere a força da graça para agir pela fé e pelos sacramentos; lei de liberdade, porque nos liberta das observâncias rituais e jurídicas da Lei antiga, nos inclina a agir espontaneamente sob o impulso da caridade, e nos faz passar, por fim, da condição de servo, que «não sabe o que faz o seu senhor», à de amigo de Cristo, «porque tudo o que ouvi de meu Pai vos dei a conhecer» (Jo 15,15), ou ainda à condição de filho herdeiro.
-
-1973. A lei nova, além dos seus preceitos, implica também os conselhos evangélicos. A distinção tradicional entre os preceitos de Deus e os conselhos evangélicos estabelece-se em relação à caridade, perfeição da vida cristã. Os preceitos destinam-se a evitar o que não se pode compor com a caridade. Os conselhos têm por finalidade evitar o que, ainda que não lhe seja contrário, pode ser impedimento ao progresso da caridade.
-
-1974. Os conselhos evangélicos manifestam a plenitude viva da caridade, que nunca se contenta em não dar mais. Testemunham o seu impulso e solicitam a nossa prontidão espiritual. A perfeição da lei nova consiste essencialmente nos preceitos do amor de Deus e do próximo. Os conselhos indicam caminhos mais diretos, meios mais fáceis, e devem ser exercidos segundo a vocação de cada um:
-
-«Deus não quer que cada um observe todos os conselhos, mas somente os que convêm segundo a diversidade das pessoas, dos tempos, das ocasiões e das forças, conforme requer a caridade; pois é ela, como rainha de todas as virtudes, de todos os mandamentos, de todos os conselhos e, enfim, de todas as leis e de todas as ações cristãs, que dá a todos o seu lugar, ordem, tempo e valor».
-
----
-
 ## João Paulo II, *Veritatis splendor*, nn. 15–18 e 22–24
 
 <!-- ordem: 1993 -->
@@ -1819,100 +1719,6 @@ Os ditames da lei divina, o homem os percebe e reconhece mediante a sua consciê
 ### N. 14
 
 **14.** Os fiéis, na formação da sua consciência, devem atender com diligência à doutrina sagrada e certa da Igreja. Pois, por vontade de Cristo, a Igreja católica é mestra da verdade, e a sua missão é anunciar e ensinar com autoridade a Verdade que é Cristo e, ao mesmo tempo, declarar e confirmar, com a sua autoridade, os princípios da ordem moral que decorrem da própria natureza humana. Além disso, os cristãos, andando em sabedoria para com os que estão de fora, procurem, no Espírito Santo, na caridade sem fingimento, na palavra da verdade (2Cor 6,6–7), difundir a luz da vida com toda a confiança e com fortaleza apostólica, até o derramamento do sangue.
-
----
-
-## Catecismo da Igreja Católica, nn. 1749–1756 e 1776–1794 (a moralidade dos atos e a consciência)
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (texto típico latino, 1997), nn. 1749–1756 (as fontes da moralidade e os atos bons e maus), 1776–1778, 1780–1781, 1783 e 1786–1794 (a consciência moral). Ficam de fora os resumos (1757–1761 e 1795–1802), que repetem o texto, e os nn. 1779, 1782 e 1784–1785. Traduzido do latim; as notas de rodapé ficam de fora. Não consta no DH.*
-
-*Autoridade: exposição sistemática da doutrina católica, publicada por João Paulo II com a constituição apostólica* Fidei depositum*; vale pelos documentos do magistério que resume.*
-
-_Objeto, intenção e circunstâncias são as três fontes da moralidade, e o fim não justifica os meios; a consciência certa obriga sempre, a errônea pode ou não escusar, e o mal feito por ignorância invencível continua a ser mal_
-
-> **Por que entrar.** Dá em poucas páginas a doutrina das fontes da moralidade que a *Veritatis splendor* supõe conhecida.
->
-> **Por que não.** É síntese escolar; o conteúdo normativo está na *Veritatis splendor* 78–81 e na *Gaudium et spes* 16. Depende ainda da decisão geral sobre o Catecismo como fonte ou como documento que cita.
-
-### Os atos humanos
-
-**1749.** A liberdade faz do homem sujeito moral. Quando age de modo deliberado, o homem é, por assim dizer, pai dos seus atos. Os atos humanos, isto é, livremente escolhidos após o juízo da consciência, são moralmente avaliáveis. São bons ou maus.
-
-**1750.** A moralidade dos atos humanos depende:
-
-— do objeto escolhido;
-
-— do fim intencionado, ou intenção;
-
-— das circunstâncias da ação.
-
-O objeto, a intenção e as circunstâncias constituem as «fontes», isto é, os elementos constitutivos, da moralidade dos atos humanos.
-
-**1751.** O objeto escolhido é o bem para o qual a vontade tende deliberadamente. É a matéria do ato humano. O objeto escolhido especifica moralmente o ato da vontade, conforme a razão o reconheça e julgue conforme ou não com o verdadeiro bem. As normas objetivas da moralidade enunciam a ordem racional do bem e do mal, que a consciência atesta.
-
-**1752.** Diante do objeto, a intenção situa-se da parte do sujeito que age. A intenção, enquanto procede da vontade como fonte da ação e a determina pelo fim, é elemento essencial na avaliação moral da ação. O fim é o primeiro termo da intenção e indica o escopo que a ação persegue. A intenção é movimento da vontade para o fim; refere-se ao termo da ação. É o propósito do bem que se espera da ação empreendida. Não se reduz a dirigir ações singulares, mas pode ordenar várias ações para o mesmo escopo; pode dispor toda a vida para o fim último. Por exemplo, um serviço prestado tem como fim ajudar o próximo, mas pode ao mesmo tempo ser inspirado pelo amor de Deus como fim último de todas as nossas ações. A mesma ação pode também ser inspirada por várias intenções, como prestar um serviço para obter um favor ou para tirar dele vaidade.
-
-**1753.** A intenção boa (por exemplo: ajudar o próximo) não torna nem boa nem justa uma maneira de agir que em si mesma seria desordenada (como a mentira e a maledicência). O fim não justifica os meios. Assim, a condenação de um inocente não pode justificar-se como meio legítimo para salvar o povo. Ao contrário, uma intenção má sobreposta (como a vanglória) torna mau um ato que em si pode ser bom (como a esmola; cf. Mt 6,2–4).
-
-**1754.** As circunstâncias, nas quais se incluem as consequências, são elementos secundários do ato moral. Contribuem para agravar ou diminuir a bondade ou a malícia moral dos atos humanos (por exemplo, a quantia de um furto). Podem também atenuar ou aumentar a responsabilidade do agente (como agir por medo da morte). As circunstâncias por si não podem mudar a qualidade moral dos próprios atos; não podem tornar nem boa nem justa uma ação em si má.
-
-### Os atos bons e os atos maus
-
-**1755.** Um ato moralmente bom supõe ao mesmo tempo a bondade do objeto, do fim e das circunstâncias. Um fim mau corrompe a ação, ainda que o seu objeto seja em si bom (como orar e jejuar para ser visto pelos homens).
-
-O objeto da escolha pode por si só viciar todo o modo de agir. Há modos de agir concretos — como a fornicação — que escolher é sempre errado, porque a sua escolha implica uma desordem da vontade, isto é, um mal moral.
-
-**1756.** É errado, portanto, julgar da moralidade dos atos humanos considerando apenas a intenção que os inspira, ou as circunstâncias (o ambiente, a pressão social, a coação ou a necessidade de agir) que como que lhes servem de cenário. Há atos que por si mesmos e em si mesmos, independentemente das circunstâncias e das intenções, são sempre gravemente ilícitos em razão do seu objeto; assim a blasfêmia e o perjúrio, o homicídio e o adultério. Não é lícito fazer o mal para que dele provenha o bem.
-
-### A consciência moral
-
-**1776.** No fundo da consciência o homem descobre uma lei que não se dá a si mesmo, mas à qual deve obedecer, e cuja voz, chamando-o sempre a amar e a fazer o bem e a evitar o mal, quando é preciso soa aos ouvidos do coração… Pois o homem tem no seu coração uma lei escrita por Deus… A consciência é o núcleo mais secreto e o santuário do homem, no qual ele está a sós com Deus, cuja voz ressoa no seu íntimo (*Gaudium et spes*, 16).
-
-**1777.** A consciência moral, presente no coração da pessoa, ordena-lhe, no momento oportuno, que pratique o bem e evite o mal. Julga também as escolhas concretas, aprovando as que são boas, denunciando as que são más. Atesta a autoridade da verdade em relação ao Bem supremo, cuja atração a pessoa humana experimenta e cujos preceitos recebe. O homem prudente, quando escuta a consciência moral, pode ouvir Deus que fala.
-
-**1778.** A consciência moral é juízo da razão pelo qual a pessoa humana reconhece a qualidade moral de um ato concreto que vai realizar, que realiza ou que realizou. O homem, em tudo o que diz ou faz, é obrigado a seguir fielmente o que sabe ser justo e reto. Pelo juízo da sua consciência, o homem percebe e reconhece os preceitos da Lei divina:
-
-A consciência é a lei do nosso espírito, mas que supera o nosso espírito, que nos dá prescrições, que significa responsabilidade e dever, temor e esperança. […] Ela é a mensageira Daquele que, tanto na ordem da natureza como na da graça, nos fala por um véu, nos instrui e nos governa. A consciência é o primeiro de todos os vigários de Cristo (John Henry Newman, *Carta ao duque de Norfolk*, 5).
-
-**1780.** A dignidade da pessoa humana implica e exige a retidão da consciência moral. A consciência moral compreende a percepção dos princípios da moralidade (a sindérese), a sua aplicação nas circunstâncias do momento por um discernimento prático das razões e dos bens e, por conseguinte, o juízo sobre os atos concretos que se vão realizar ou já se realizaram. A verdade sobre o bem moral, declarada na lei da razão, é reconhecida de modo prático e concreto pelo juízo prudente da consciência. O homem que escolhe segundo esse juízo chama-se prudente.
-
-**1781.** A consciência permite assumir a responsabilidade dos atos realizados. Se o homem comete o mal, o justo juízo da consciência pode permanecer nele como testemunha da verdade universal do bem, e ao mesmo tempo da malícia da sua escolha singular. A sentença do juízo da consciência permanece penhor de esperança e de misericórdia. Ao atestar a culpa cometida, ela recorda que se deve pedir perdão, que se deve ainda fazer o bem e cultivar incessantemente a virtude pela graça de Deus:
-
-Na sua presença tranquilizaremos o nosso coração, pois, se o nosso coração nos condena, Deus é maior que o nosso coração e conhece tudo (1Jo 3,19–20).
-
-**1783.** A consciência deve ser esclarecida e o juízo moral iluminado. Uma consciência bem formada é reta e verídica. Formula os seus juízos seguindo a razão, segundo o verdadeiro bem querido pela sabedoria do Criador. A educação da consciência é necessária aos homens que estão sujeitos a influências negativas e tentados pelo pecado a preferir o seu próprio juízo e a rejeitar as doutrinas dotadas de autoridade.
-
-### Escolher segundo a consciência
-
-**1786.** A consciência, posta diante da escolha moral, pode emitir ou um juízo reto, conforme à razão e à Lei divina, ou, ao contrário, um juízo errôneo, que deles se afasta.
-
-**1787.** O homem encontra-se por vezes em condições que tornam o juízo moral menos certo e a decisão difícil. Deve, contudo, procurar sempre o que é justo e bom, e discernir a vontade de Deus expressa na Lei divina.
-
-**1788.** Para isso, o homem esforça-se por interpretar os dados da experiência e os sinais dos tempos pela virtude da prudência, pelo conselho de pessoas prudentes e pelo auxílio do Espírito Santo e dos seus dons.
-
-**1789.** Em todos os casos aplicam-se algumas regras:
-
-— Nunca é lícito fazer o mal para que dele provenha o bem.
-
-— A «regra de ouro»: Tudo o que quereis que os homens vos façam, fazei-o também vós a eles (Mt 7,12; cf. Lc 6,31; Tb 4,15).
-
-— A caridade contém sempre a observância do próximo e da sua consciência. Pecando contra os irmãos e ferindo a sua consciência, pecais contra Cristo (1Cor 8,12). É bom não… fazer aquilo em que teu irmão se ofende, ou se escandaliza, ou se enfraquece (Rm 14,21, Vulgata).
-
-### O juízo errôneo
-
-**1790.** O homem deve sempre obedecer ao juízo certo da sua consciência. Se agisse deliberadamente contra ele, estaria a condenar-se a si mesmo. Mas acontece que a consciência moral está na ignorância e emite juízos errôneos sobre os atos que se vão realizar ou já se realizaram.
-
-**1791.** Essa ignorância pode muitas vezes ser imputada à responsabilidade pessoal. Isso acontece quando o homem pouco se preocupa em buscar o verdadeiro e o bom, e a consciência, pelo hábito do pecado, vai-se quase cegando. Nesses casos, a pessoa é culpável do mal que comete.
-
-**1792.** A ignorância de Cristo e do seu Evangelho, os maus exemplos dados por outros, a escravidão das paixões, a pretensão de uma autonomia da consciência mal compreendida, a rejeição da autoridade da Igreja e da sua doutrina, a falta de conversão e de caridade podem ser a origem de desvios do juízo no comportamento moral.
-
-**1793.** Se, ao contrário, a ignorância é invencível, ou o juízo errôneo se dá sem responsabilidade do sujeito moral, o mal cometido pela pessoa não lhe pode ser imputado. Nem por isso, porém, deixa de ser um mal, uma privação, uma desordem. É, pois, necessário trabalhar para corrigir a consciência moral dos seus erros.
-
-**1794.** A consciência boa e pura é iluminada pela fé verdadeira. Pois a caridade procede ao mesmo tempo de um coração puro, de uma boa consciência e de uma fé sem fingimento (1Tm 1,5):
-
-Quanto mais, pois, prevalece a consciência reta, tanto mais as pessoas e os grupos se afastam do arbítrio cego e se esforçam por conformar-se às normas objetivas da moralidade (*Gaudium et spes*, 16).
 
 ---
 
@@ -2832,81 +2638,6 @@ Por isso a Igreja não cessa de rogar a Deus que não falte a retidão das consc
 
 ---
 
-## Catecismo da Igreja Católica, nn. 1849–1869 (o pecado)
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte terceira, seção primeira, capítulo primeiro, artigo 8, «O pecado», nn. 1849–1869, edição típica latina (1997); a numeração é a do texto, sem as notas. Do* Catecismo *não há número no DH.*
-
-*Autoridade: o* Catecismo *foi promulgado por João Paulo II (1992) como exposição da fé da Igreja; sua autoridade é a dos documentos que ele cita e resume. É texto de síntese, e não definição.*
-
-_O que é o pecado (uma falta contra a razão, a verdade e a reta consciência, e uma ofensa a Deus); as três condições do pecado mortal; a ignorância e a paixão como atenuantes; o pecado venial; os vícios capitais segundo Cassiano e Gregório Magno; e as formas de responsabilidade no pecado alheio_
-
-> **Por que entrar.** Os nn. 1866 e 1868, sobre os pecados capitais e a cooperação no pecado alheio, não têm paralelo em outro documento desta parte.
->
-> **Por que não.** O essencial está na *Reconciliatio et paenitentia* 17, que o *Catecismo* cita; e a entrada depende da decisão geral sobre o Catecismo como fonte ou como documento que cita.
-
-**1849.** O pecado é uma falta contra a razão, a verdade, a reta consciência; é uma deficiência do amor verdadeiro para com Deus e para com o próximo, por um afeto perverso a certos bens. Fere a natureza do homem e atenta contra a solidariedade humana. Foi definido como «um fato, dito ou desejo contra a lei eterna».
-
-**1850.** O pecado é ofensa a Deus: «Contra ti, contra ti somente pequei, e fiz o mal diante de ti» (Sl 51,6). O pecado se levanta contra o amor de Deus por nós e afasta de si os nossos corações. É, como o primeiro pecado, desobediência, rebelião contra Deus, pela vontade de ser «como Deus» (Gn 3,5), conhecendo e determinando o bem e o mal. Assim o pecado é «amor de si até o desprezo de Deus». Por esta soberba exaltação de si mesmo, o pecado é diametralmente oposto à obediência de Jesus, que realizou a salvação.
-
-**1851.** Precisamente na paixão, em que a misericórdia de Cristo vai vencê-lo, o pecado manifesta do melhor modo a sua violência e a sua multiplicidade: a incredulidade, o ódio mortífero, a rejeição e as zombarias dos chefes e do povo, a fraqueza de Pilatos, a crueldade dos soldados, a traição tão amarga de Judas a Jesus, a negação de Pedro e o abandono dos discípulos. Contudo, na própria hora das trevas e do Príncipe deste mundo, o sacrifício de Cristo torna-se secretamente a fonte de que fluirá inesgotável o perdão dos nossos pecados.
-
-### Diversidade dos pecados
-
-**1852.** Grande é a variedade dos pecados. A Escritura traz vários catálogos deles. A Carta aos Gálatas opõe as obras da carne ao fruto do Espírito: «São manifestas as obras da carne, que são a fornicação, a impureza, a luxúria, a idolatria, as feitiçarias, as inimizades, as contendas, as rivalidades, as iras, as rixas, as dissensões, as seitas, as invejas, as embriaguezes, as orgias, e coisas semelhantes, das quais vos previno, como já vos preveni, que os que tais coisas praticam não alcançarão o Reino de Deus» (Gl 5,19–21).
-
-**1853.** Os pecados podem distinguir-se pelo seu objeto, como se faz com todo ato humano, ou segundo as virtudes a que se opõem por excesso ou por defeito, ou segundo os preceitos que contrariam. Podem também ordenar-se conforme se refiram a Deus, ao próximo ou a si mesmo; podem dividir-se em pecados espirituais e carnais, ou ainda em pecados de pensamento, de palavra, de ação ou de omissão. A raiz do pecado está no coração do homem, na sua livre vontade, segundo a doutrina do Senhor: «Do coração saem os maus pensamentos, os homicídios, os adultérios, as fornicações, os furtos, os falsos testemunhos, as blasfêmias. Estas são as coisas que contaminam o homem» (Mt 15,19–20). No coração reside também a caridade, princípio das obras boas e puras, que o pecado fere.
-
-### Gravidade do pecado: pecado mortal e venial
-
-**1854.** Os pecados devem avaliar-se segundo a sua gravidade. A distinção entre pecado mortal e pecado venial, que já se percebe na Escritura, prevaleceu na Tradição da Igreja. A experiência dos homens a confirma.
-
-**1855.** O pecado mortal, por grave infração da Lei de Deus, destrói no coração do homem a caridade; afasta o homem de Deus, que é o seu fim último e a sua bem-aventurança, preferindo-lhe um bem inferior.
-
-O pecado venial deixa subsistir a caridade, ainda que a ofenda e a fira.
-
-**1856.** O pecado mortal, ao combater em nós o princípio vital, que é a caridade, requer uma nova iniciativa da misericórdia de Deus e uma conversão do coração, que normalmente se realiza no sacramento da Reconciliação:
-
-«Quando a vontade se dirige a algo que em si repugna à caridade, pela qual o homem se ordena ao fim último, o pecado tem pelo seu objeto o ser mortal […] seja contra o amor de Deus, como a blasfêmia, o perjúrio e semelhantes; seja contra o amor do próximo, como o homicídio, o adultério e coisas semelhantes. […] Às vezes, porém, a vontade do que peca dirige-se a algo que em si contém certa desordem, mas não contraria o amor de Deus e do próximo: como a palavra ociosa, o riso supérfluo e outras coisas assim. E tais são os pecados veniais.»
-
-**1857.** Para que um pecado seja mortal requerem-se três condições ao mesmo tempo: é pecado mortal todo pecado «cujo objeto é matéria grave e que, além disso, é cometido com plena consciência e consentimento deliberado».
-
-**1858.** A matéria grave é determinada pelos dez mandamentos, segundo a resposta de Jesus ao jovem rico: «Não mates, não cometas adultério, não furtes, não digas falso testemunho, não defraudes, honra teu pai e tua mãe» (Mc 10,19). A gravidade dos pecados é maior ou menor: o homicídio é mais grave do que o furto. Deve-se também ponderar a qualidade das pessoas lesadas: a violência exercida contra os parentes é por si mais grave do que a exercida contra um estranho.
-
-**1859.** O pecado mortal requer plena consciência e pleno consentimento. Pressupõe o conhecimento do caráter pecaminoso do ato, da sua oposição à Lei de Deus. Implica também um consentimento suficientemente deliberado para ser escolha pessoal. A ignorância afetada e a dureza de coração não diminuem o caráter voluntário do pecado, mas o aumentam.
-
-**1860.** A ignorância involuntária pode diminuir a imputabilidade de uma culpa grave e até escusá-la. Mas ninguém se presume ignorar os princípios da lei moral que estão inscritos na consciência de todo homem. Os impulsos da sensibilidade, as paixões, podem do mesmo modo diminuir o caráter voluntário e livre da culpa, como também as pressões externas ou as perturbações patológicas. O pecado por malícia, por escolha deliberada do mal, é gravíssimo.
-
-**1861.** O pecado mortal é uma possibilidade radical da liberdade humana, como o próprio amor. Traz consigo a perda da caridade e a privação da graça santificante, isto é, do estado de graça. Se não é redimido pela penitência e pelo perdão de Deus, produz a exclusão do Reino de Deus e a morte eterna do inferno, porque a nossa liberdade tem o poder de fazer escolhas definitivas, sem retorno. Contudo, embora possamos julgar que um ato é em si uma culpa grave, o juízo sobre as pessoas devemos confiá-lo à justiça e à misericórdia de Deus.
-
-**1862.** Comete-se pecado venial quando não se guarda a medida prescrita pela lei moral em matéria leve, ou também quando se não presta obediência à lei moral em matéria grave, mas sem plena consciência ou sem pleno consentimento.
-
-**1863.** O pecado venial enfraquece a caridade; exprime um afeto desordenado aos bens criados; impede o progresso da alma no exercício das virtudes e na prática do bem moral; merece penas temporais. O pecado venial deliberado e que permanece sem penitência dispõe-nos pouco a pouco a cometer o pecado mortal. Contudo, o pecado venial não rompe a Aliança com Deus. Com a graça de Deus é humanamente reparável. «Não priva da graça santificante, da amizade com Deus, da caridade nem da bem-aventurança eterna»:
-
-«Não pode o homem, enquanto traz a carne, deixar de ter ao menos pecados leves. Mas esses que chamamos leves, não os desprezes. Se os desprezas quando os pesas, treme quando os contas. Muitos leves fazem um grande: muitas gotas enchem um rio; muitos grãos fazem um monte. E qual é a esperança? Antes de tudo, a Confissão…»
-
-**1864.** «Todo pecado e blasfêmia será perdoado aos homens, mas a blasfêmia contra o Espírito não será perdoada» (Mt 12,31). A misericórdia divina não tem limites, mas quem se recusa deliberadamente a receber, pela penitência, a misericórdia de Deus, rejeita o perdão dos seus pecados e a salvação oferecida pelo Espírito Santo. Tal endurecimento pode levar à impenitência final e à condenação eterna.
-
-### A multiplicação do pecado
-
-**1865.** O pecado é um exercício para o pecado; pela repetição dos mesmos atos gera o vício. Daí procedem inclinações perversas que obscurecem a consciência e corrompem a avaliação concreta do bem e do mal. Assim o pecado tende a multiplicar-se e a robustecer-se, mas não pode destruir radicalmente o senso moral.
-
-**1866.** Os vícios podem classificar-se segundo as virtudes a que se opõem, ou também reduzir-se aos pecados capitais que a experiência cristã, seguindo são João Cassiano e são Gregório Magno, distinguiu. Chamam-se capitais porque geram outros pecados, outros vícios. São a soberba, a avareza, a inveja, a ira, a luxúria, a gula, a preguiça ou acídia.
-
-**1867.** A tradição catequética lembra também que há «pecados que clamam ao céu». Clamam ao céu: o sangue de Abel; o pecado dos sodomitas; o clamor do povo oprimido no Egito; o gemido do estrangeiro, da viúva e do órfão; a injustiça contra o assalariado.
-
-**1868.** O pecado é um ato pessoal. Além disso, nos pecados cometidos por outros temos responsabilidade quando cooperamos neles:
-
-— participando neles direta e voluntariamente;
-— ordenando-os, aconselhando-os, louvando-os ou aprovando-os;
-— não os revelando ou não os impedindo, quando a isso estamos obrigados;
-— protegendo os que praticam o mal.
-
-**1869.** Assim o pecado torna os homens cúmplices uns dos outros, e faz reinar entre eles a concupiscência, a violência e a injustiça. Os pecados provocam condições sociais e instituições contrárias à bondade divina. As «estruturas de pecado» são expressão e efeito dos pecados pessoais. Elas mesmas induzem, por sua vez, as suas vítimas a cometer o mal. Em sentido analógico, constituem um «pecado social».
-
----
-
 ## João Paulo II, *Veritatis splendor*, nn. 67–70
 
 <!-- ordem: 1993 -->
@@ -3539,76 +3270,6 @@ Segundo a sua dignidade, todos os homens, porque são pessoas, isto é, dotados 
 
 ---
 
-## Catecismo da Igreja Católica, nn. 2110–2117, 2150–2155 e 2180–2185
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, edição típica latina (1997; a primeira edição é de 1992): nn. 2110–2117 (o primeiro mandamento: superstição, idolatria, adivinhação e magia), 2150–2155 (o segundo mandamento: o juramento) e 2180–2185 (o terceiro: o preceito dominical). Traduzido do latim. DH a conferir.*
-
-*Autoridade: exposição oficial da doutrina católica, publicada por João Paulo II com a constituição apostólica* Fidei depositum*; norma segura para o ensino da fé, que recolhe o magistério anterior.*
-
-_A doutrina positiva sobre os três primeiros mandamentos, reunida do que está disperso em respostas e cânones: a superstição e a idolatria, a adivinhação e a magia; o juramento e o perjúrio; o preceito dominical e o repouso_
-
-> **Por que entrar.** Nesta parte o magistério anterior é fragmentário, e só o Catecismo dá a doutrina positiva sobre os três primeiros mandamentos.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo como fonte ou como documento que cita: é síntese, não fonte.
-
-### Primeiro mandamento: superstição, idolatria, adivinhação e magia (nn. 2110–2117)
-
-**2110.** O primeiro mandamento proíbe honrar outros deuses além do único Senhor que se revelou ao seu povo. Proíbe a superstição e a irreligião. A superstição representa, de certo modo, um excesso perverso da religião; a irreligião é um vício oposto, por defeito, à virtude da religião.
-
-*Superstição*
-
-**2111.** A superstição é o desvio do sentido religioso e das práticas que ele impõe. Pode também afetar o culto que prestamos ao verdadeiro Deus, por exemplo quando se atribui um valor de algum modo mágico a certos exercícios que, de resto, são legítimos ou necessários. Atribuir a eficácia das orações ou dos sinais sacramentais à sua mera materialidade, à parte as disposições interiores que eles exigem, é cair na superstição.
-
-*Idolatria*
-
-**2112.** O primeiro mandamento condena o politeísmo. Exige do homem que não creia em outros deuses além de Deus, nem venere outras divindades além da Única. A Escritura constantemente faz lembrar esta rejeição a propósito dos «ídolos [...], prata e ouro, obra das mãos dos homens», que «têm boca e não falam, têm olhos e não veem...». Esses ídolos vãos tornam vão o homem: «Como eles serão os que os fazem, e todos os que confiam neles» (Sl 115,4-5.8). Pelo contrário, Deus é o «Deus vivo» (Js 3,10), que faz viver e intervém na história.
-
-**2113.** A idolatria não se refere apenas aos falsos cultos do paganismo. Permanece como tentação constante da fé. Consiste em divinizar o que não é Deus. Há idolatria sempre que o homem honra e reverencia uma criatura em lugar de Deus, trate-se de deuses ou de demônios (por exemplo, o satanismo), do poder, do prazer, da raça, dos antepassados, do Estado, do dinheiro, etc. «Não podeis servir a Deus e ao Dinheiro», diz Jesus (Mt 6,24). Muitos mártires morreram por não adorar a «Besta», recusando até a simulação do seu culto. A idolatria rejeita o único Senhorio de Deus; por isso não pode conciliar-se com a comunhão divina.
-
-**2114.** A vida humana unifica-se na adoração do Único. O mandamento de adorar só o Senhor simplifica o homem e o salva de uma dispersão sem limites. A idolatria é a depravação do sentido religioso inato no homem. São idólatras aqueles que «aplicam a qualquer outra coisa que não Deus a noção de Deus firmemente impressa no espírito».
-
-*Adivinhação e magia*
-
-**2115.** Deus pode revelar o futuro aos seus profetas ou a outros santos. Contudo, a atitude cristã justa consiste em entregar-se com confiança nas mãos da providência no que se refere ao futuro, e em abandonar toda curiosidade insana a este respeito. A imprevidência pode constituir uma falta de responsabilidade.
-
-**2116.** Devem rejeitar-se todas as formas de adivinhação: o recurso a Satanás ou aos demônios, a evocação dos mortos ou outras práticas que erroneamente se supõe «desvendarem» o futuro. A consulta de horóscopos, a astrologia, a quiromancia, a interpretação de presságios e de sortes, os fenômenos de vidência, o recurso a médiuns manifestam a vontade de domínio sobre o tempo, sobre a história e, por fim, sobre os homens, e ao mesmo tempo o desejo de atrair para si potências ocultas. Estão em contradição com a honra e o respeito, unidos ao temor amoroso, que devemos só a Deus.
-
-**2117.** Todas as práticas de magia ou de feitiçaria, pelas quais se pretende dominar forças ocultas para pô-las ao próprio serviço e obter um poder sobrenatural sobre o próximo — ainda que seja para lhe proporcionar a saúde —, são gravemente contrárias à virtude da religião. Estas práticas são ainda mais condenáveis quando acompanhadas da intenção de prejudicar a outros, ou quando recorrem à intervenção dos demônios. Também é reprovável o uso de amuletos. O espiritismo implica muitas vezes práticas de adivinhação ou de magia. A Igreja adverte os fiéis também para que dele se abstenham. O recurso às chamadas medicinas tradicionais não legitima nem a invocação de potências más nem a exploração da credulidade alheia.
-
-### Segundo mandamento: o juramento (nn. 2150–2155)
-
-**2150.** O segundo mandamento proscreve o falso juramento. Jurar é tomar a Deus por testemunha do que se afirma. É invocar a veracidade divina como garantia da própria veracidade. O juramento obriga o Nome do Senhor. «Temerás o Senhor teu Deus, a ele servirás e pelo seu Nome jurarás» (Dt 6,13).
-
-**2151.** A reprovação do falso juramento é um dever para com Deus. Deus, como Criador e Senhor, é a regra de toda verdade. A palavra humana concorda ou discorda de Deus, que é a própria verdade. O juramento, quando é verdadeiro e legítimo, ilumina a relação da palavra humana com a verdade de Deus. O falso juramento chama Deus a testemunhar uma mentira.
-
-**2152.** Quem, sob juramento, faz uma promessa que não tem intenção de cumprir, ou quem, depois de ter prometido sob juramento, não a mantém, é perjuro. O perjúrio constitui uma grave falta de respeito para com o Senhor de toda palavra. Obrigar-se por juramento a uma obra má é contrário à santidade do Nome divino.
-
-**2153.** Jesus expôs o segundo mandamento no Sermão da Montanha: «Ouvistes que foi dito aos antigos: "Não perjurarás; mas cumprirás para com o Senhor os teus juramentos". Eu, porém, digo-vos: Não jureis em modo algum [...]. Seja, pois, o vosso falar: "Sim, sim", "Não, não"; o que passa disto vem do Maligno» (Mt 5,33-34.37). Jesus ensina que todo juramento implica uma relação com Deus, e que a presença de Deus e da sua verdade deve ser honrada em toda palavra. A moderação no recurso a Deus na linguagem acompanha-se da atenção respeitosa à sua presença, que em cada uma das nossas afirmações testemunhamos ou desprezamos.
-
-**2154.** A Tradição da Igreja, seguindo São Paulo, entendeu que a palavra de Jesus não se opõe ao juramento quando este se faz por causa grave e justa (por exemplo, diante de um tribunal). «O juramento, isto é, a invocação do Nome divino como testemunha da verdade, não pode prestar-se senão na verdade, no juízo e na justiça».
-
-**2155.** A santidade do Nome divino exige que não se recorra a ele por coisas fúteis, nem se preste juramento em circunstâncias que permitam interpretá-lo como aprovação de um poder que o exige injustamente. Quando o juramento é exigido por autoridades civis ilegítimas, pode ser recusado. Deve ser recusado quando se pede para fins contrários à dignidade das pessoas ou à comunhão da Igreja.
-
-### Terceiro mandamento: o preceito dominical (nn. 2180–2185)
-
-**2180.** O preceito da Igreja determina e define concretamente a Lei do Senhor. «No domingo e nos demais dias de festa de preceito, os fiéis têm a obrigação de participar da missa». «Satisfaz ao preceito de participar da missa quem assiste à missa, onde quer que se celebre em rito católico, no próprio dia de festa ou na tarde do dia anterior».
-
-**2181.** A Eucaristia dominical fundamenta e confirma todo o exercício cristão. Por isso, os fiéis são obrigados a participar da Eucaristia nos dias de preceito, a não ser que sejam escusados por uma razão séria (por exemplo, a doença, o cuidado de crianças) ou dispensados pelo seu próprio pastor. Os que deliberadamente transgridem esta obrigação cometem pecado grave.
-
-**2182.** A participação na celebração comum da Eucaristia dominical é testemunho de união e de fidelidade a Cristo e à sua Igreja. Assim os fiéis atestam a sua comunhão na fé e na caridade. Ao mesmo tempo testemunham a santidade de Deus e a sua esperança de salvação. Sob a guia do Espírito Santo, confortam-se mutuamente.
-
-**2183.** «Se, por falta de ministro sagrado ou por outra causa grave, se torna impossível a participação na celebração eucarística, recomenda-se vivamente que os fiéis tomem parte na liturgia da palavra, se a houver na igreja paroquial ou noutro lugar sagrado, celebrada segundo as prescrições do Bispo diocesano, ou se dediquem à oração durante o tempo devido, pessoalmente ou em família ou, conforme a oportunidade, em grupos de famílias».
-
-*Dia da graça e da cessação do trabalho*
-
-**2184.** Assim como Deus «descansou no sétimo dia de toda a obra que tinha feito» (Gn 2,2), a vida humana é marcada pela alternância de trabalho e repouso. A instituição do dia do Senhor contribui para que todos gozem de tempo suficiente de repouso e de lazer, que lhes permita cultivar a sua vida familiar, cultural, social e religiosa.
-
-**2185.** Os fiéis, no domingo e nos demais dias de festa de preceito, deverão abster-se de entregar-se a trabalhos ou atividades que impeçam o culto devido a Deus, a alegria própria do dia do Senhor, o exercício das obras de misericórdia e o conveniente relaxamento do espírito e do corpo. As necessidades familiares ou uma grande utilidade social constituem escusas legítimas quanto ao preceito do repouso dominical. Os fiéis cuidarão de que estas escusas legítimas não introduzam hábitos prejudiciais à religião, à vida da família ou à saúde. «A caridade da verdade busca o ócio santo; a necessidade da caridade assume o justo negócio».
-
----
-
 ## João Paulo II, *Dies Domini*, nn. 13, 18, 47 e 59–60
 
 <!-- ordem: 1998 -->
@@ -4029,55 +3690,23 @@ Quando, porém, os cidadãos são oprimidos por uma autoridade pública que exce
 
 ---
 
-## João Paulo II, *Familiaris consortio* 36; Catecismo da Igreja Católica, nn. 2214–2218, 2222–2223, 2238–2239 e 2242–2243
+## João Paulo II, *Familiaris consortio* 36
 
 <!-- ordem: 1981 -->
 
-*Exortação apostólica pós-sinodal sobre a família, 22 de novembro de 1981, n. 36 (do segundo parágrafo em diante), traduzida do latim; e Catecismo da Igreja Católica, edição típica latina de 1997, recorte dos nn. 2214–2218 (deveres dos filhos), 2222–2223 (dos pais), 2238–2239 e 2242–2243 (dos cidadãos). DH a conferir.*
+*Exortação apostólica pós-sinodal sobre a família, 22 de novembro de 1981, n. 36 (do segundo parágrafo em diante), traduzida do latim. DH a conferir.*
 
-*Autoridade: exortação apostólica do papa; o Catecismo é exposição do magistério ordinário, sem o peso de uma definição, e o seu n. 2242 retoma literalmente* Gaudium et spes *74.*
+*Autoridade: exortação apostólica do papa; magistério ordinário, sem definição.*
 
-_O direito e o dever de educar dos pais são essenciais, originais, primários, insubstituíveis e inalienáveis; e o Catecismo expõe por ordem os deveres dos filhos, dos pais e dos cidadãos, com o limite da obediência à autoridade civil_
+_O direito e o dever de educar dos pais são essenciais, originais, primários, insubstituíveis e inalienáveis_
 
-> **Por que entrar.** O Catecismo é o único documento que expõe por ordem os deveres dos filhos, dos pais, das autoridades e dos cidadãos, com a objeção de consciência no n. 2242; e *Familiaris consortio* 36 diz com precisão o direito dos pais.
+> **Por que entrar.** Diz com precisão o direito e o dever dos pais de educar, e o fundamento deles no amor paterno e materno.
 >
-> **Por que não.** O trecho depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita; e a *Familiaris consortio* é exortação, sem questão decidida.
-
-### *Familiaris consortio* 36
+> **Por que não.** É exortação, sem questão decidida.
 
 O direito e o dever de educar dos cônjuges definem-se como essenciais, porque estão ligados à transmissão da vida humana; como originais e primários, em relação à obra educativa dos outros e por ser única a ligação de amor entre pais e filhos; e como não permutáveis nem alienáveis, e por isso não podem ser delegados totalmente a outros nem por outros usurpados.
 
 Além destas qualidades, não se deve esquecer de modo algum que a parte principal, por circunscrever o ofício de educar dos pais, é o amor paterno e materno, que se consuma na obra educativa, cumprindo e aperfeiçoando o ministério da vida: o amor dos pais, de fonte, torna-se alma e por isso norma, que move e dirige toda a ação educativa concreta, enriquecendo-a com aqueles bens de suavidade, constância, bondade, serviço, desprendimento dos próprios interesses, abnegação e dedicação, que são frutos preciosíssimos do amor.
-
-### Catecismo, nn. 2214–2218 (os deveres dos filhos)
-
-2214. A paternidade divina é a fonte da paternidade humana; ela funda a honra dos pais. O respeito dos filhos, menores ou adultos, para com o pai e a mãe é alimentado pelo afeto natural que nasce do vínculo que os une. É exigido pelo preceito divino.
-
-2215. O respeito aos pais (piedade filial) consiste na gratidão para com aqueles que, pelo dom da vida, pelo seu amor e pelo seu trabalho, geraram os seus filhos para este mundo e lhes tornaram possível crescer em idade, em sabedoria e em graça. “De todo o teu coração honra o teu pai, e não esqueças os gemidos de tua mãe. Lembra-te de que, sem eles, não terias nascido; e que lhes retribuirás, como eles a ti?” (Eclo 7,28-30).
-
-2216. O respeito filial mostra-se na verdadeira docilidade e na verdadeira obediência. “Guarda, meu filho, os preceitos de teu pai e não rejeites a lei de tua mãe [...]. Quando caminhares, eles te guiarão; quando dormires, te guardarão; e, quando acordares, falarão contigo” (Pr 6,20-22). “O filho sábio é o da disciplina do pai; o zombador, porém, não ouve quando é repreendido” (Pr 13,1).
-
-2217. Enquanto o filho vive na casa dos pais, deve obedecer a toda exigência dos pais que vise ao seu bem ou ao da família. “Filhos, obedecei aos pais em tudo, pois isto é agradável ao Senhor” (Cl 3,20). Os filhos devem obedecer também às prescrições razoáveis dos seus educadores e de todos aqueles a quem os pais os confiaram. Mas, se o filho está persuadido em consciência de que é moralmente mau obedecer a tal preceito, não o siga.
-
-Os filhos, ao crescerem, continuarão a respeitar os pais. Anteciparão os desejos deles, pedirão de bom grado os seus conselhos e aceitarão as suas advertências justificadas. A obediência aos pais cessa com a emancipação dos filhos, mas não o respeito, que lhes é sempre devido. Esse respeito tem, com efeito, a sua raiz no temor de Deus, que é um dos dons do Espírito Santo.
-
-2218. O quarto mandamento lembra aos filhos, quando chegam à idade adulta, as suas responsabilidades para com os pais. Devem prestar-lhes, tanto quanto possível, ajuda material e moral nos anos da velhice e durante o tempo de doença, solidão ou indigência. Jesus lembra este dever de gratidão.
-
-### Catecismo, nn. 2222–2223 (os deveres dos pais)
-
-2222. Os pais devem olhar os seus filhos como filhos de Deus e respeitá-los como pessoas humanas. Eduquem os filhos para cumprirem a Lei de Deus, mostrando-se eles mesmos obedientes à vontade do Pai celeste.
-
-2223. Os pais são os primeiros responsáveis pela educação dos seus filhos. Testemunham essa responsabilidade, antes de tudo, pela criação de um lar em que a ternura, a indulgência, o respeito, a fidelidade e o serviço gratuito sejam normais. O lar é um lugar apto para a educação das virtudes. Esta requer o aprendizado da abnegação, do juízo sadio, do domínio de si, que são condições de toda verdadeira liberdade. Os pais ensinarão os filhos a subordinar “as dimensões materiais e naturais às interiores e espirituais”. É grave a responsabilidade dos pais de dar bons exemplos aos filhos. Sabendo reconhecer diante deles os seus próprios defeitos, poderão também guiá-los e corrigi-los melhor: “Quem ama o filho multiplica-lhe os açoites [...]. Quem instrui o seu filho dele colherá fruto” (Eclo 30,1-2). “E vós, pais, não provoqueis à ira os vossos filhos, mas educai-os na disciplina e na correção do Senhor” (Ef 6,4).
-
-### Catecismo, nn. 2238–2239 e 2242–2243 (os deveres dos cidadãos)
-
-2238. Os que estão sujeitos à autoridade olharão os seus superiores como representantes de Deus, que os constituiu ministros dos seus dons: “Sujeitai-vos a toda criatura humana por causa de Deus [...], como livres, não tendo a liberdade como véu da malícia, mas como servos de Deus” (1Pd 2,13.16). A sua cooperação leal implica o direito, e por vezes o dever, de exercer uma justa crítica quanto ao que lhes parecer nocivo à dignidade das pessoas e ao bem comum.
-
-2239. É dever dos cidadãos colaborar com os poderes civis para o bem da sociedade, em espírito de verdade, justiça, solidariedade e liberdade. O amor e o serviço da pátria nascem do dever de gratidão e da ordem da caridade. A submissão às autoridades legítimas e o serviço do bem comum exigem dos cidadãos que cumpram o seu papel na vida da comunidade política.
-
-2242. A consciência do cidadão obriga-o a não seguir as prescrições das autoridades civis quando estas são contrárias às exigências da ordem moral, aos direitos fundamentais das pessoas ou aos ensinamentos do Evangelho. A recusa de obediência às autoridades civis, quando as suas exigências são contrárias às da reta consciência, encontra a sua justificação na distinção entre o serviço de Deus e o serviço da comunidade política. “Dai [...] a César o que é de César e a Deus o que é de Deus” (Mt 22,21). “É preciso obedecer a Deus antes que aos homens” (At 5,29): “Quando os cidadãos são oprimidos por uma autoridade pública que excede a sua competência, não recusem o que é objetivamente exigido pelo bem comum; seja-lhes, no entanto, lícito defender os seus direitos e os dos seus concidadãos contra o abuso dessa autoridade, respeitando os limites que a lei natural e evangélica traça.”
-
-2243. A ação de resistir à opressão do poder político não recorrerá legitimamente às armas, a não ser que se reúnam as seguintes condições: 1. num caso em que os direitos fundamentais são violados de modo certo, grave e contínuo; 2. depois de esgotados todos os outros recursos; 3. contanto que não se provoquem desordens piores; 4. quando há fundada esperança de êxito; 5. se é impossível prever razoavelmente melhores soluções.
 
 ---
 
@@ -5746,46 +5375,6 @@ Aqui não estamos diante de contradição alguma com o ensinamento do passado, p
 
 ---
 
-## Catecismo da Igreja Católica, n. 2267, nova redação, rescrito *Ex audientia SS.mi* e carta da Congregação para a Doutrina da Fé, 1-VIII-2018
-
-<!-- ordem: 2018 -->
-
-*Rescrito Ex audientia SS.mi de 1-VIII-2018 (aprovado pelo Papa em 11-V-2018), que traz em latim a nova redação do n. 2267 do Catecismo da Igreja Católica, e carta da Congregação para a Doutrina da Fé aos bispos, de 1-VIII-2018, nn. 7–8 (publicada em línguas modernas; traduzida do italiano). AAS 110 (2018), páginas a conferir. Posterior ao DH.*
-
-*Autoridade: texto do Catecismo, aprovado e mandado inserir pelo Papa Francisco em rescrito próprio; a carta explica-o como desenvolvimento coerente da doutrina, sem definição.*
-
-_A Igreja ensina, à luz do Evangelho, que a pena de morte é inadmissível, porque atenta contra a inviolabilidade e a dignidade da pessoa; a carta apresenta a mudança como desenvolvimento autêntico, que não contradiz o ensinamento anterior_
-
-> **Por que entrar.** É o caso contemporâneo mais vivo de desenvolvimento doutrinal, e a carta argumenta expressamente em termos de desenvolvimento coerente, o que interessa ao eixo 1, parte VI; se o dossiê da pena de morte entra, deve entrar inteiro.
->
-> **Por que não.** O objeto é um poder do Estado; o argumento de 2018 apoia-se em circunstâncias sociais (sistemas de detenção eficazes), e é matéria de doutrina social. Além disso, o texto do Catecismo depende da decisão geral sobre o Catecismo como fonte, e a carta, do original em língua moderna.
-
-### Rescrito *Ex audientia SS.mi*, 1-VIII-2018
-
-O Sumo Pontífice Francisco, em audiência concedida em 11 de maio do ano de 2018 ao Prefeito da Congregação para a Doutrina da Fé, aprovou esta nova fórmula do parágrafo 2267 do Catecismo da Igreja Católica, e mandou que fosse vertida em outras línguas e inserida em todas as versões do referido Catecismo.
-
-*Sobre a pena de morte*
-
-**2267.** Que a autoridade legítima, cumprido o processo ordinário, pudesse recorrer à pena de morte foi por muito tempo tido como resposta adequada à gravidade de alguns delitos e como instrumento idôneo, embora extremo, para tutelar o bem comum.
-
-Nestes tempos, porém, reconhece-se cada vez mais que a dignidade da pessoa não se perde por ninguém, nem mesmo por quem cometeu crimes gravíssimos. Além disso, o novo sentido da sanção penal, no que toca ao Estado, vai-se percebendo cada dia mais. Por fim, foram idealizados meios de custódia mais eficazes, que garantem a devida defesa dos cidadãos e, no entanto, de modo algum retiram aos réus a possibilidade de se redimirem.
-
-Por isso a Igreja, à luz do Evangelho, ensina que «a pena capital não pode ser admitida, por repugnar à inviolável dignidade da pessoa humana», e compromete-se ela mesma a que seja abolida em todo o mundo.
-
-Este Rescrito será impresso mediante publicação no diário *L'Osservatore Romano* e entra em vigor no mesmo dia, e depois será dado à luz nas *Acta Apostolicae Sedis*.
-
-Aloísio F. Card. Ladaria, S.I., Prefeito da Congregação para a Doutrina da Fé.
-
-Dado do Palácio Vaticano, no dia 1.º de agosto do ano do Senhor de 2018, memória de santo Afonso Maria de Ligório.
-
-### Carta da Congregação para a Doutrina da Fé aos bispos, nn. 7–8
-
-**7.** A nova redação do n. 2267 do Catecismo da Igreja Católica, aprovada pelo Papa Francisco, situa-se em continuidade com o magistério precedente, levando adiante um desenvolvimento coerente da doutrina católica. O novo texto, seguindo as pegadas do ensinamento de João Paulo II na *Evangelium vitae*, afirma que a supressão da vida de um criminoso como punição por um delito é inadmissível porque atenta contra a dignidade da pessoa, dignidade que não se perde nem depois de cometidos crimes gravíssimos. A essa conclusão chega-se também levando em conta a nova compreensão das sanções penais aplicadas pelo Estado moderno, que devem orientar-se antes de tudo à reabilitação e à reintegração social do criminoso. Enfim, visto que a sociedade de hoje possui sistemas de detenção mais eficazes, a pena de morte resulta desnecessária como proteção da vida de pessoas inocentes. Certamente, permanece o dever da autoridade pública de defender a vida dos cidadãos, como sempre foi ensinado pelo magistério e como confirma o Catecismo da Igreja Católica nos números 2265 e 2266.
-
-**8.** Tudo isso mostra que a nova formulação do n. 2267 do Catecismo exprime um autêntico desenvolvimento da doutrina, que não está em contradição com os ensinamentos anteriores do magistério. Estes, com efeito, podem explicar-se à luz da responsabilidade primária da autoridade pública de tutelar o bem comum, num contexto social em que as sanções penais eram entendidas de modo diferente e se davam em um ambiente em que era mais difícil garantir que o criminoso não pudesse reiterar o seu crime.
-
----
-
 ## Congregação para a Doutrina da Fé, carta *Samaritanus bonus*, cap. V, 1
 
 <!-- ordem: 2020 -->
@@ -6888,116 +6477,6 @@ Contudo, a justa repulsa da injustiça dos atos praticados contra os homossexuai
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 2337–2350 (a castidade)
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte III, seção II, capítulo II, artigo 6, «O sexto mandamento» (edição típica latina, 1997, de vatican.va): os nn. 2337–2350. Os números do Catecismo são os de 1992 e 1997. As notas do original, com as fontes, ficam fora. DH a conferir.*
-
-*Autoridade: o Catecismo foi promulgado por João Paulo II na constituição apostólica* Fidei depositum *(1992), e a edição típica latina, em 1997; expõe a doutrina da Igreja, mas é exposição, e não fonte primária; os nn. citados retomam* Persona humana, Familiaris consortio *e* Humanae vitae.
-
-_A castidade é a integração da sexualidade na pessoa e se aprende por graus, com o domínio de si, a graça, a amizade e a continência dos noivos; todo batizado é chamado a ela, segundo o seu estado de vida_
-
-> **Por que entrar.** É a única exposição positiva e sistemática da virtude; os demais textos da parte são quase todos proibições.
->
-> **Por que não.** É síntese de *Persona humana*, *Humanae vitae* e *Familiaris consortio*, e depende da decisão geral sobre o Catecismo como fonte ou como documento que cita.
-
-### A castidade
-
-**2337.** A castidade significa a integração conseguida da sexualidade na pessoa e, portanto, a unidade interior do homem na sua realidade corpórea e espiritual. A sexualidade, em que se exprime que o homem pertence ao mundo corpóreo e biológico, torna-se pessoal e verdadeiramente humana quando se insere na relação de pessoa a pessoa, no dom mútuo, íntegro e temporalmente ilimitado, do homem e da mulher.
-
-A virtude da castidade implica, pois, a integridade da pessoa e a totalidade do dom.
-
-**2338.** A pessoa casta conserva a integridade das forças de vida e de amor que nela estão postas. Esta integridade garante a unidade da pessoa; opõe-se a todo modo de proceder que a feriria. Não tolera nem vida dupla nem linguagem dupla.
-
-**2339.** A castidade implica um aprendizado do domínio de si, que é pedagogia da liberdade humana. A opção é clara: ou o homem rege as suas paixões e obtém a paz, ou se deixa reduzir à servidão por elas e torna-se miserável. «A dignidade do homem exige, portanto, que ele aja segundo uma escolha consciente e livre, isto é, movido e induzido pessoalmente a partir de dentro, e não sob um impulso interior cego ou sob mera coação externa. O homem alcança tal dignidade quando, libertando-se de todo cativeiro das paixões, persegue o seu fim na livre escolha do bem e procura para si eficazmente, com diligente engenho, os meios adequados».
-
-**2340.** Quem quiser permanecer fiel às promessas do seu Batismo e resistir às tentações deverá empregar para isso os meios: o conhecimento de si, o exercício de uma ascese adaptada às situações em que se encontra, a obediência aos preceitos divinos, a prática das virtudes morais e a fidelidade à oração. «Pela continência, com efeito, somos recolhidos e reconduzidos à unidade, de que nos dispersamos em muitas coisas».
-
-**2341.** A virtude da castidade depende da virtude cardeal da temperança, que visa impregnar de razão as paixões e os apetites da sensibilidade humana.
-
-**2342.** O domínio de si é obra de longa constância. Nunca se deve considerar como adquirido para sempre. Implica um esforço a retomar uma e outra vez em todas as idades da vida. O esforço requerido pode ser mais intenso em certas épocas, como quando se forma a personalidade, na infância e na adolescência.
-
-**2343.** A castidade conhece leis de crescimento, que procedem por graus marcados pela imperfeição e, com demasiada frequência, pelo pecado. O homem casto e desejoso da virtude «dia a dia se vai como que construindo com as suas muitas opções: por isso conhece, ama e realiza o bem moral segundo os graus do seu crescimento».
-
-**2344.** A castidade constitui um trabalho eminentemente pessoal; implica também um esforço cultural, porque na verdade «o progresso da pessoa humana e o crescimento da própria sociedade dependem um do outro». A castidade pressupõe o respeito pelos direitos da pessoa, sobretudo o direito de receber informação e educação que respeitem as dimensões morais e espirituais da vida humana.
-
-**2345.** A castidade é virtude moral. É também dom de Deus, graça, fruto de obra espiritual. O Espírito Santo concede imitar a pureza de Cristo àquele que a água do Batismo regenerou.
-
-**2346.** A caridade é a forma de todas as virtudes. Sob a sua influência, a castidade aparece como escola de doação da pessoa. O domínio de si ordena-se ao dom de si. A castidade leva aquele que a exerce a tornar-se, diante do próximo, testemunha da fidelidade e da ternura de Deus.
-
-**2347.** A virtude da castidade desenvolve-se na amizade. Indica ao discípulo como seguir e imitar Aquele que nos escolheu como seus próprios amigos, a Si mesmo se deu totalmente a nós e nos tornou participantes da sua condição divina. A castidade é promessa de imortalidade.
-
-A castidade exprime-se sobretudo na amizade para com o próximo. A amizade, cultivada entre pessoas do mesmo sexo ou de sexos diferentes, constitui um grande bem para todos. Conduz à comunhão espiritual.
-
-**2348.** Todo batizado é chamado à castidade. O cristão revestiu-se de Cristo, modelo de toda castidade. Todos os fiéis cristãos são chamados a levar uma vida casta segundo o seu peculiar estado de vida. O cristão, no momento do seu Batismo, obrigou-se a reger em castidade a sua força afetiva.
-
-**2349.** «Os homens devem ser adornados da castidade segundo os vários estados da sua vida: uns, professando a virgindade ou o celibato consagrado a Deus, com o que, de modo eminente, podem mais facilmente dedicar-se só a Deus com coração indiviso; outros, levando a vida na forma que a lei moral estabelece para todos, conforme se unam em matrimônio ou sejam celibatários». As pessoas casadas são chamadas a viver na castidade conjugal; as demais cultivam a castidade na continência:
-
-«Ensinamo-nos, assim, que há três modos da virtude da castidade: um conjugal, outro da viuvez, um terceiro da virgindade; e não pregamos um de modo a excluir os outros. [...] Nisto é opulenta a disciplina da Igreja».
-
-**2350.** Os noivos são chamados a viver a castidade na continência. Nesta provação descobrirão o respeito mútuo, o aprendizado da fidelidade e a esperança de se receberem um ao outro de Deus. Reservarão para o tempo do matrimônio as manifestações de ternura que são próprias do amor conjugal. Ajudarão um ao outro a crescer na castidade.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 2351–2359 e 2366–2372 (as ofensas contra a castidade e a fecundidade)
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte III, seção II, capítulo II, artigo 6, «O sexto mandamento» (edição típica latina, 1997, de vatican.va): os nn. 2351–2359 (as ofensas e a homossexualidade) e 2366–2372 (a fecundidade; os nn. 2360–2365, sobre o matrimônio, são do eixo 9). Os números do Catecismo são os de 1992 e 1997. As notas do original, com as fontes, ficam fora. DH a conferir.*
-
-*Autoridade: o Catecismo foi promulgado por João Paulo II na constituição apostólica* Fidei depositum *(1992), e a edição típica latina, em 1997; expõe a doutrina da Igreja, mas é exposição, e não fonte primária; os nn. citados retomam* Persona humana, Familiaris consortio *e* Humanae vitae.
-
-_As ofensas contra a castidade são a luxúria, a masturbação, a fornicação, a pornografia, a prostituição e o estupro; as pessoas homossexuais são chamadas à castidade; e o amor conjugal é fecundo, regulado por critérios objetivos que excluem tudo o que impede a procriação e admitem a continência periódica_
-
-> **Por que entrar.** O elenco das ofensas é o texto de referência sobre a matéria, e a exposição sobre a fecundidade reúne a doutrina da *Humanae vitae*.
->
-> **Por que não.** É síntese de *Persona humana*, *Humanae vitae* e *Familiaris consortio*, e depende da decisão geral sobre o Catecismo como fonte ou como documento que cita.
-
-### As ofensas contra a castidade
-
-**2351.** A luxúria é o desejo desordenado ou o gozo desregrado do prazer venéreo. O prazer sexual é moralmente desordenado quando é procurado por si mesmo, dissociado dos fins da procriação e da união.
-
-**2352.** Por masturbação deve entender-se a excitação voluntária dos órgãos genitais para obter dela prazer venéreo. «Na verdade, tanto o magistério da Igreja — no decurso de uma tradição constante — como o senso moral dos fiéis sustentam sem hesitação e com firmeza que a masturbação é um ato intrínseca e gravemente desordenado». «Qualquer que seja o motivo de agir, o uso deliberado da faculdade sexual fora da reta relação conjugal contradiz essencialmente a sua finalidade». O deleite sexual é então procurado fora da relação sexual «que a ordem moral exige, a que realiza o sentido integral da mútua doação e da procriação humana no contexto do verdadeiro amor».
-
-Para formar um juízo equitativo sobre a responsabilidade moral dos sujeitos e orientar retamente a ação pastoral, serão ponderados a imaturidade afetiva, a força dos hábitos contraídos, o estado de angústia e outros elementos psíquicos ou sociais, que podem diminuir, talvez até reduzir ao mínimo, a culpabilidade moral.
-
-**2353.** A fornicação é a união carnal, fora do matrimônio, entre um homem e uma mulher livres. É gravemente contrária à dignidade das pessoas e da sexualidade humana, naturalmente ordenada ao bem dos cônjuges e à geração e educação dos filhos. É, além disso, grave escândalo quando há corrupção de jovens.
-
-**2354.** A pornografia consiste em subtrair à intimidade dos agentes atos sexuais, reais ou simulados, para os exibir deliberadamente a outras pessoas. Ofende a castidade porque perverte o ato conjugal, dom íntimo mútuo dos cônjuges. Atenta gravemente contra a dignidade dos que a ela se entregam (atores, comerciantes, espectadores), pois um se torna para o outro objeto de prazer vulgar e de lucro ilícito. Mergulha uns e outros na ilusão de um mundo fictício. É culpa grave. As autoridades civis devem proibir a produção e a distribuição de coisas pornográficas.
-
-**2355.** A prostituição atenta contra a dignidade da pessoa que se prostitui, reduzida ao prazer venéreo que dela se obtém. Quem paga peca gravemente contra si mesmo: quebra a castidade a que o seu Batismo o obriga, e mancha o seu corpo, templo do Espírito Santo. A prostituição constitui um flagelo social. Afeta geralmente as mulheres, mas também os homens, os meninos ou os adolescentes (nestes dois últimos casos, o pecado duplica-se com o escândalo). Embora seja sempre gravemente pecaminoso entregar-se à prostituição, a miséria, a chantagem e a pressão social podem atenuar a imputabilidade da culpa.
-
-**2356.** O estupro designa a entrada à força, com violência, na intimidade sexual de uma pessoa. Atenta contra a justiça e a caridade. O estupro viola profundamente o direito de cada um ao respeito, à liberdade, à integridade física e moral. Causa dano grave, que pode marcar a vítima por toda a vida. É sempre um ato intrinsecamente mau. Ainda mais grave é o estupro cometido por parentes (cf. incesto) ou por educadores contra crianças que lhes são confiadas.
-
-**2357.** A homossexualidade designa as relações entre homens ou mulheres que experimentam atração sexual exclusiva ou predominante por pessoas do mesmo sexo. Através dos séculos e das culturas, tomou formas muito diversas. A sua origem psíquica permanece em grande parte inexplicada. A Tradição, apoiada na Sagrada Escritura, que a apresenta como grave depravação, declarou sempre que «os atos de homossexualidade são, por sua própria natureza intrínseca, desordenados». São contrários à lei natural. Fecham o ato sexual ao dom da vida. Não procedem de uma verdadeira complementaridade afetiva e sexual. Em nenhum caso poderiam receber aprovação.
-
-**2358.** Não é pequeno o número de homens e mulheres que apresentam tendências homossexuais profundamente radicadas. Esta propensão, objetivamente desordenada, constitui, para a maior parte deles, uma provação. Devem ser acolhidos com respeito, compaixão e delicadeza. A respeito deles, evite-se todo sinal de discriminação injusta. Estas pessoas são chamadas a realizar a vontade de Deus na sua vida e, se são cristãs, a unir ao sacrifício da cruz do Senhor as dificuldades que podem encontrar em razão da sua condição.
-
-**2359.** As pessoas homossexuais são chamadas à castidade. Pelas virtudes do domínio de si, que educam a liberdade interior, por vezes pelo apoio de uma amizade desinteressada, pela oração e pela graça sacramental, podem e devem aproximar-se, gradual e firmemente, da perfeição cristã.
-
-### A fecundidade do matrimônio
-
-**2366.** A fecundidade é um dom, um fim do matrimônio, porque o amor conjugal tende naturalmente a ser fecundo. O filho não vem acrescentar-se de fora ao mútuo amor dos cônjuges; surge no próprio coração desse mútuo dom, de que é fruto e coroamento. Assim a Igreja, que «se põe do lado da vida», ensina que «é necessário que todo uso do matrimônio permaneça por si destinado a procriar a vida humana». «Esta doutrina, muitas vezes exposta pelo magistério da Igreja, apoia-se numa conexão indissolúvel, estabelecida por Deus, que o homem não pode romper por iniciativa própria, entre o significado unitivo e o significado procriador, que estão ambos presentes no ato conjugal».
-
-**2367.** Os cônjuges, chamados a dar a vida, participam do poder criador e da paternidade de Deus. «No dever de transmitir a vida humana e de a educar, que deve ser considerado como missão própria deles, os cônjuges sabem-se cooperadores do amor de Deus Criador e como que seus intérpretes. Por isso cumprirão o seu múnus com responsabilidade humana e cristã».
-
-**2368.** Um aspecto particular desta responsabilidade refere-se à regulação da procriação. Os cônjuges, por motivos justos, podem querer espaçar os nascimentos dos seus filhos. Cabe-lhes verificar que o seu desejo não nasce do cego amor de si (do «egoísmo»), mas é conforme à justa generosidade de uma paternidade responsável. Além disso, regularão o seu modo de agir segundo critérios objetivos de moralidade:
-
-«A índole moral da maneira de agir, quando se trata de compor o amor conjugal com a responsável transmissão da vida, não depende só da sincera intenção e da avaliação dos motivos, mas deve ser determinada por critérios objetivos, tirados da natureza da pessoa e dos seus atos, que guardam o sentido integral da mútua doação e da procriação humana no contexto do verdadeiro amor; o que não se pode fazer sem que a virtude da castidade conjugal seja cultivada com ânimo sincero».
-
-**2369.** «Se se conservam ambas as razões essenciais, a da unidade e a da procriação, o uso do matrimônio conserva inteiramente o sentido de mútuo e verdadeiro amor e a sua ordenação à altíssima função da paternidade».
-
-**2370.** A continência periódica, os métodos de regulação da procriação fundados na auto-observação e no recurso aos períodos infecundos, são conformes aos critérios objetivos de moralidade. Estes métodos respeitam o corpo dos cônjuges, promovem a ternura entre eles e favorecem a educação da autêntica liberdade. Ao contrário, é intrinsecamente mau todo «ato que, quando a relação conjugal é prevista, ou realizada, ou conduzida às suas consequências naturais, se proponha, como fim a obter ou como meio a empregar, impedir a procriação»:
-
-«À linguagem natural, que declara a recíproca e plena doação dos cônjuges, a impedição da concepção opõe uma linguagem objetivamente contraditória, a saber, a de nenhuma plena doação de si ao outro: daí procede não só a recusa certa e definida da abertura à vida, mas também a simulação da verdade interior do próprio amor conjugal, que se dirige, segundo toda a pessoa, a doar-se. [...] A diferença antropológica e ao mesmo tempo moral que há entre a impedição da concepção e a observância dos intervalos de tempo [...] implica duas espécies de pessoa e de sexualidade que não podem conciliar-se entre si».
-
-**2371.** «Saibam todos, porém, que a vida dos homens e o múnus de a transmitir não se restringem a este século, nem podem ser medidos e entendidos só por ele, mas dizem sempre respeito ao destino eterno dos homens».
-
-**2372.** O Estado é responsável pela prosperidade dos cidadãos. Neste título, é legítimo que intervenha para ordenar o crescimento da população. Pode fazê-lo mediante informação objetiva e respeitosa, mas de modo algum por via imperiosa e constrangedora. Não pode legitimamente substituir-se à iniciativa dos cônjuges, que são os primeiros responsáveis pela procriação e pela educação dos seus filhos. Neste domínio, falta-lhe autoridade para intervir com meios contrários à lei moral.
-
----
-
 ## Documentos recentes sobre as uniões homossexuais, o matrimônio e a vida: Congregação para a Doutrina da Fé (2003), Francisco, *Amoris laetitia* (2016) e Dicastério para a Doutrina da Fé, *Dignitas infinita* (2024)
 
 <!-- ordem: 2003 -->
@@ -7615,47 +7094,5 @@ _O papa admoesta todos os fiéis a que ninguém ouse vexar, despojar ou reduzir 
 **2745** […] Entendemos que pertence à Nossa solicitude pastoral que procuremos afastar inteiramente os fiéis do comércio desumano dos negros ou de quaisquer outros homens. […] Houve depois, do próprio número dos fiéis, quem, torpemente cegado pela cobiça de lucro sórdido, em terras distantes e remotas não hesitou em reduzir à servidão índios, negros ou outros infelizes, ou em auxiliar, com comércio estabelecido e ampliado, o indigno crime daqueles que tinham sido feitos cativos por outros. Muitos Romanos Pontífices, de gloriosa memória, Nossos predecessores, não deixaram de censurar gravemente, conforme o seu ofício, tal modo de proceder, como nocivo à salvação espiritual deles próprios e infamante para o nome cristão; e viam seguir-se daí também que as nações infiéis se obstinassem cada vez mais em odiar a nossa verdadeira religião. (Recordam-se os documentos indicados na nota acima.)
 
 **2746** Essas sanções e cuidados dos Nossos predecessores, com a boa ajuda de Deus, aproveitaram não pouco para proteger os índios e os outros acima ditos da crueldade dos invasores e da cobiça dos mercadores cristãos; não, porém, de modo que esta Santa Sé pudesse alegrar-se do pleno êxito dos seus esforços, pois, ao contrário, o comércio dos negros, embora de algum modo diminuído, é ainda exercido por muitos cristãos. Por isso Nós, desejando afastar tal vergonha de todas as terras dos cristãos […], admoestamos e conjuramos vivamente no Senhor, por autoridade apostólica, todos os cristãos de qualquer condição, a que ninguém ouse daqui em diante vexar ou espoliar dos seus bens, ou reduzir à servidão, ou prestar auxílio ou favor a outros que tais coisas façam contra eles, ou exercer aquele comércio desumano em que os negros, reduzidos de qualquer modo à servidão, como se não fossem homens, mas puros e simples animais, são, sem distinção alguma, contra os direitos da justiça e da humanidade, comprados, vendidos e entregues a trabalhos às vezes duríssimos, para os suportar até o esgotamento…
-
----
-
-## Catecismo da Igreja Católica, nn. 2482–2492 (a mentira e o respeito da verdade)
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte III, seção II, 8.º mandamento, nn. 2482–2487 (a mentira) e 2488–2492 (o respeito da verdade; o segredo); edição típica latina de 1997. DH a conferir.*
-
-*Autoridade: exposição do magistério ordinário, promulgada por João Paulo II; não define, mas apresenta a doutrina comum da Igreja.*
-
-_A mentira é por natureza condenável, a sua gravidade mede-se pela verdade que deforma e pelo dano que causa, e o direito à comunicação da verdade não é absoluto_
-
-> **Por que entrar.** Depois de 1679 o magistério não voltou a falar da mentira senão aqui; e a correção de 1997 na definição (n. 2482), que retirou a cláusula «a quem tem direito de conhecer a verdade», é ela mesma um dado doutrinal.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita, tomada na parte I.
-
-### A mentira (nn. 2482–2487)
-
-**2482** «É manifestamente mentira uma afirmação falsa proferida com a vontade de enganar.» O Senhor denuncia na mentira uma obra diabólica: «Vós sois do pai, o Diabo […]. Não há verdade nele. Quando fala a mentira, fala do que lhe é próprio, porque é mentiroso e pai da mentira» (Jo 8,44).
-
-**2483** A mentira é a ofensa mais direta contra a verdade. Mentir é falar ou agir contra a verdade para induzir em erro. A mentira, ferindo a relação do homem com a verdade e com o próximo, prejudica a relação fundamental do homem e da sua palavra com o Senhor.
-
-**2484** A gravidade da mentira mede-se segundo a natureza da verdade que ela deforma, segundo as circunstâncias, as intenções de quem a comete e os danos que sofrem as suas vítimas. Se a mentira em si constitui somente pecado venial, torna-se mortal quando lesa gravemente as virtudes da justiça e da caridade.
-
-**2485** A mentira é por sua natureza condenável. É profanação da palavra, que tem por fim comunicar a outros a verdade conhecida. O propósito deliberado de induzir o próximo em erro, com afirmações contrárias à verdade, constitui falta contra a justiça e a caridade. A culpabilidade é maior quando a intenção de enganar corre o risco de ter consequências funestas para aqueles que são afastados da verdade.
-
-**2486** A mentira (por ser violação da virtude da veracidade) é verdadeira violência feita a outro. Fere-o na sua capacidade de conhecer, que é condição de todo juízo e de toda decisão. Contém em germe a divisão dos espíritos e todos os males que ela suscita. A mentira é funesta para toda sociedade; entre os homens, mina a confiança e rasga o tecido das relações sociais.
-
-**2487** Toda falta cometida contra a justiça e a verdade exige o dever de reparação, ainda que o seu autor tenha sido perdoado. Quando é impossível reparar publicamente a falta, é preciso fazê-lo em segredo; se não se pode indenizar diretamente quem sofreu o dano, é preciso dar-lhe satisfação moral, por razão de caridade. Este dever de reparação refere-se também às faltas cometidas contra a reputação de outrem. Esta reparação, moral e às vezes material, deve ser avaliada segundo a medida do dano causado. Obriga em consciência.
-
-### O respeito da verdade (nn. 2488–2492)
-
-**2488** O direito à comunicação da verdade não é absoluto. Cada um deve conformar a sua vida ao preceito evangélico do amor fraterno. Isto exige, nos casos concretos, ponderar se convém ou não revelar a verdade a quem a pede.
-
-**2489** A caridade e o respeito da verdade devem determinar a resposta a todo pedido de informação ou de comunicação. O bem e a segurança de outros, o respeito da vida privada, o bem comum são razões suficientes para calar o que não deve ser conhecido ou para usar de linguagem prudente. O dever de evitar o escândalo muitas vezes impõe estrita discrição. Ninguém é obrigado a revelar a verdade a quem não tem direito de conhecê-la.
-
-**2490** O segredo do sacramento da Reconciliação é sagrado e não pode ser revelado sob nenhum pretexto. «O sigilo sacramental é inviolável; por isso é absolutamente proibido ao confessor trair o penitente, por palavras ou de qualquer outro modo e por qualquer causa.»
-
-**2491** Os segredos profissionais — os que são guardados, por exemplo, por políticos, militares, médicos, juristas — ou as confidências feitas sob o selo do segredo devem ser guardados, exceto nos casos excepcionais em que a guarda do segredo causaria danos gravíssimos a quem o confiou, a quem o recebeu ou a um terceiro, e só se poderiam evitar pela divulgação da verdade. As informações privadas, ainda que não confiadas sob selo de segredo, não devem ser divulgadas em prejuízo de outros sem motivo grave e proporcionado.
-
-**2492** Cada um deve guardar a justa reserva quanto à vida privada das pessoas. Os responsáveis pela comunicação devem manter uma justa proporção entre as exigências do bem comum e o respeito dos direitos particulares. A invasão da informação na vida privada de pessoas dedicadas à atividade política ou pública é condenável na medida em que atenta contra a sua intimidade e liberdade.
 
 ---

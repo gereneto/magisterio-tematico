@@ -892,34 +892,6 @@ _O artigo cristológico do Credo de Paulo VI costura Niceia e o Quicumque: o Ver
 
 ---
 
-## Catecismo da Igreja Católica, nn. 456–460
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 1997. Nn. 456–460: por que o Verbo se fez carne. Não consta no DH. O texto foi redigido em francês; traduz-se aqui da edição típica latina. As citações dos Padres são de Gregório de Nissa (Oratio catechetica 15), no n. 457, e de Irineu (Adversus haereses III,19,1), Atanásio (De incarnatione 54,3) e Tomás de Aquino (ofício de Corpus Christi, lição 1 das matinas), no n. 460.*
-
-*Autoridade: catecismo aprovado pelo Papa, que o declarou norma segura para o ensino da fé. Não define: expõe e resume a doutrina, e é por ele que os textos patrísticos do princípio desta parte entram no corpus.*
-
-_Os quatro motivos da encarnação: salvar-nos, reconciliando-nos com Deus; dar-nos a conhecer o seu amor; ser o nosso modelo de santidade; tornar-nos participantes da natureza divina_
-
-> **Por que entrar.** Os nn. 456–460 são o único texto magisterial que trata de frente do motivo da encarnação, e é por eles que entram Atanásio, Irineu e Gregório de Nissa. Depende da decisão geral sobre o Catecismo, que o corpus ainda não usa.
->
-> **Por que não.** O Catecismo resume, não define; e, se valer só como guia, estes números saem e os Padres que eles citam ficam também em avaliação.
-
-**456.** Com o símbolo niceno-constantinopolitano respondemos, confessando: Por nós, homens, e pela nossa salvação, desceu dos céus, e encarnou-se pelo Espírito Santo, de Maria Virgem, e se fez homem.
-
-**457.** O Verbo fez-se carne para nos salvar, reconciliando-nos com Deus: Deus amou-nos e enviou o seu Filho como propiciação pelos nossos pecados. O Pai enviou o Filho como salvador do mundo. Ele apareceu para tirar os pecados.
-
-A nossa natureza, enferma, precisava de médico; o homem caído, de quem o levantasse; o que tinha perdido a vida, de quem o vivificasse; o que se tinha afastado da participação do bem, de quem o reconduzisse ao bem. Quem estava encerrado nas trevas carecia da presença da luz; o cativo buscava um redentor, o prisioneiro um defensor, o que estava oprimido pelo jugo da escravidão, um libertador. Serão estas coisas pequenas e indignas de mover Deus a descer para visitar a natureza humana, quando a humanidade se achava em estado tão infeliz e miserável?
-
-**458.** O Verbo fez-se carne para que assim conhecêssemos o amor de Deus: Nisto se manifestou o amor de Deus para conosco: Deus enviou ao mundo o seu Filho unigênito, para que vivamos por ele. Pois Deus amou tanto o mundo que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna.
-
-**459.** O Verbo fez-se carne para ser o nosso modelo de santidade: Tomai sobre vós o meu jugo e aprendei de mim... Eu sou o caminho, a verdade e a vida; ninguém vem ao Pai senão por mim. E o Pai, no monte da Transfiguração, ordena: Escutai-o. Ele é, de fato, o modelo das bem-aventuranças e a norma da Lei nova: Amai-vos uns aos outros como eu vos amei. Este amor implica a oferta efetiva de si mesmo no seguimento dele.
-
-**460.** O Verbo fez-se carne para nos tornar participantes da natureza divina: Pois foi para isto que o Verbo de Deus se fez homem, e o Filho de Deus, filho do homem: para que o homem, misturado com o Verbo de Deus e recebendo a adoção, se torne filho de Deus. Pois ele se fez homem para que nós nos tornássemos deuses. O Filho unigênito de Deus, querendo que fôssemos participantes da sua divindade, assumiu a nossa natureza, para que, feito homem, fizesse dos homens deuses.
-
----
-
 ## Congregação para a Doutrina da Fé, notificação sobre *Jesus Symbol of God*, de Roger Haight
 
 <!-- ordem: 2004 -->
@@ -1843,40 +1815,6 @@ Posta a salvo esta verdade dogmática, é fácil concluir que o conjunto dos hom
 ### Os novos Nestórios
 
 Mas, se, como dizemos, em todo tempo, ao longo dos séculos, a verdadeira Igreja de Jesus Cristo guardou com o maior cuidado esta doutrina genuína e incorrupta acerca da unidade pessoal e da divindade do seu Fundador, o mesmo, infelizmente, não acontece entre os que andam errantes, para sua desgraça, fora do único redil de Cristo. Pois, sempre que alguém se subtrai obstinadamente ao magistério infalível da Igreja, lamentamos ver desfalecer pouco a pouco nele a doutrina certa e verdadeira acerca de Jesus Cristo. E, de fato, se perguntarmos o que pensam hoje de Cristo tantas e tão variadas denominações religiosas, sobretudo as que surgiram a partir dos séculos XVI e XVII, que ainda se adornam com o nome cristão e que, no começo da sua separação, professavam com firmeza Cristo Deus e homem, teremos respostas diferentes e contraditórias entre si. Poucos, de fato, dentre eles guardaram a reta doutrina e a fé plena acerca da pessoa do nosso Redentor; outros, se de algum modo afirmam algo semelhante, parecem guardar só o cheiro de perfumes que se evaporaram, já privados da sua substância: apresentam Jesus Cristo como um homem dotado de carismas divinos, unido de modo misterioso à divindade mais do que os outros, muito próximo de Deus, mas estão longe da profissão íntegra e sincera da fé católica. Outros, enfim, não reconhecendo nada de divino em Cristo, professam que é um mero homem, adornado, sim, de dotes excelentes da alma e do corpo, mas sujeito também a erros e à fragilidade humana. Daqui se vê claramente que todos estes, como Nestório, querem com temerária ousadia dissolver Cristo, e por isso, segundo o testemunho do apóstolo João, não são de Deus.
-
----
-
-## Catecismo da Igreja Católica, nn. 464–469
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 2, art. 3, § 1, ponto III, Verdadeiro Deus e verdadeiro homem: nn. 464–469, inteiros, sem as notas. Traduzido do latim da edição típica (1997). Nas citações dos concílios gregos, o latim* subsistentia*, que ali traduz* hypóstasis*, vai como hipóstase. Não consta no DH.*
-
-*Autoridade: catecismo aprovado por João Paulo II pela constituição* Fidei depositum *(1992) como norma segura para o ensino da fé. Não define nada: resume e cita os concílios.*
-
-_Em seis parágrafos, a Igreja percorre as heresias e os concílios, dos docetas a Constantinopla II, e tira a regra que os resume: tudo o que há na humanidade de Cristo deve ser atribuído à sua pessoa divina como ao seu sujeito próprio_
-
-> **Por que entrar.** É a síntese autorizada das partes I a III em seis parágrafos, e o n. 468 dá, numa frase, a regra que Éfeso e Constantinopla II defenderam; serviria de fecho à parte.
->
-> **Por que não.** Só cita e resume os textos que a parte já traz. E depende da decisão geral, ainda pendente, sobre o Catecismo: se vale como fonte ou só como documento que cita as fontes.
-
-**464.** O acontecimento único e de todo singular da encarnação do Filho de Deus não significa que Jesus Cristo seja em parte Deus e em parte homem, nem que seja o resultado de uma mistura confusa do divino e do humano. Ele fez-se verdadeiramente homem, permanecendo verdadeiramente Deus. Jesus Cristo é verdadeiro Deus e verdadeiro homem. A Igreja teve de defender e esclarecer esta verdade de fé, no decurso dos primeiros séculos, diante das heresias que a corrompiam.
-
-**465.** As primeiras heresias negaram, não tanto a divindade de Cristo, quanto a sua verdadeira humanidade (docetismo gnóstico). Desde os tempos apostólicos, a fé cristã insistiu na verdadeira encarnação do Filho de Deus, que veio na carne. Mas, a partir do século III, a Igreja teve de afirmar contra Paulo de Samósata, num concílio reunido em Antioquia, que Jesus Cristo é Filho de Deus por natureza, e não por adoção. O primeiro concílio ecumênico, o de Niceia, em 325, confessou no seu símbolo que o Filho de Deus é gerado, não feito, de uma só substância com o Pai (o que os gregos chamam homooúsion), e condenou Ário, que afirmava que o Filho de Deus saiu do nada e que é de outra substância ou essência que não a do Pai.
-
-**466.** A heresia nestoriana via em Cristo uma pessoa humana unida à pessoa divina do Filho de Deus. Contra ela, são Cirilo de Alexandria e o terceiro concílio ecumênico, reunido em Éfeso em 431, confessaram que o Verbo, unindo a si segundo a hipóstase uma carne animada por uma alma racional, […] se fez homem. A humanidade de Cristo não tem outro sujeito senão a pessoa divina do Filho de Deus, que a assumiu e a fez sua desde a concepção. Por isso o concílio de Éfeso proclamou em 431 que Maria, pela concepção humana do Filho de Deus no seu seio, se tornou verdadeiramente Mãe de Deus: Mãe de Deus […], não porque a natureza do Verbo e a sua divindade tenham recebido da santa Virgem o princípio da sua existência, mas porque dela tomou aquele sagrado corpo, dotado de alma inteligente, ao qual o Verbo de Deus se uniu segundo a hipóstase, e por isso se diz que nasceu segundo a carne.
-
-**467.** Os monofisitas afirmavam que a natureza humana, como tal, deixara de existir em Cristo ao ser assumida pela pessoa divina do Filho de Deus. Opondo-se a esta heresia, o quarto concílio ecumênico, em Calcedônia, no ano de 451, confessou:
-
-Seguindo, pois, os santos Padres, ensinamos todos a uma voz que se há de confessar um só e o mesmo Filho, nosso Senhor Jesus Cristo, o mesmo perfeito na divindade e o mesmo perfeito na humanidade, verdadeiramente Deus e verdadeiramente homem, o mesmo de alma racional e de corpo, consubstancial ao Pai segundo a divindade e o mesmo consubstancial a nós segundo a humanidade, semelhante a nós em tudo, exceto no pecado; gerado do Pai antes dos séculos segundo a divindade, e o mesmo, nos últimos dias, por nós e pela nossa salvação, nascido de Maria Virgem, Mãe de Deus, segundo a humanidade.
-
-Um só e o mesmo Cristo, Filho, Senhor, unigênito, que se há de reconhecer em duas naturezas, sem confusão, sem mudança, sem divisão, sem separação, sem que de modo algum se suprima a diferença das naturezas por causa da união, mas antes salva a propriedade de cada natureza, e concorrendo ambas numa só pessoa e hipóstase.
-
-**468.** Depois do concílio de Calcedônia, alguns fizeram da natureza humana de Cristo uma espécie de sujeito pessoal. Contra eles, o quinto concílio ecumênico, em Constantinopla, no ano de 553, confessou que há uma só hipóstase [ou pessoa] […], que é [nosso] Senhor Jesus Cristo, um da santa Trindade. Tudo, portanto, na humanidade de Cristo deve ser atribuído à sua pessoa divina como ao seu sujeito próprio, não só os milagres, mas também os padecimentos e a própria morte: confessamos que nosso Senhor Jesus Cristo, crucificado na carne, é Deus verdadeiro, Senhor da glória e um da santa Trindade.
-
-**469.** Assim a Igreja confessa que Jesus é inseparavelmente verdadeiro Deus e verdadeiro homem. É verdadeiramente o Filho de Deus que se fez homem, nosso irmão, sem por isso deixar de ser Deus, nosso Senhor:
-
-Permaneceu o que era, e assumiu o que não era, canta a liturgia romana. E a liturgia de são João Crisóstomo proclama e canta: Ó Filho unigênito e Verbo de Deus, que és imortal, e que, pela nossa salvação, te dignaste encarnar-te da santa Mãe de Deus e sempre virgem Maria; que, sem mudança, te fizeste homem e foste crucificado; ó Cristo Deus, que pela tua morte venceste a morte, que és um da santa Trindade, glorificado com o Pai e o Espírito Santo, salva-nos!
 
 ---
 
@@ -3194,30 +3132,6 @@ Os que, porém, se tinham levantado como rebeldes contra a pureza da tradição 
 
 ---
 
-## Catecismo da Igreja Católica, nn. 475 e 612
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 15 de agosto de 1997. Os nn. 475 e 612, sem as notas. Traduzido do latim da edição típica. Não consta no DH.*
-
-*Autoridade: catecismo da Igreja universal, que o Papa apresentou como norma segura para o ensino da fé. Não define por si; resume a doutrina que expõe, aqui a definição de 681.*
-
-_A vontade humana de Cristo quer humanamente, em obediência ao Pai, o que o Verbo decidiu divinamente para a nossa salvação; e no Getsêmani, aceitando que se faça a vontade do Pai, aceita a morte como redentora_
-
-> **Por que entrar.** O n. 612 liga numa frase o dogma de 681 à redenção, e é a ponte para a parte VIII.
->
-> **Por que não.** O n. 475 resume a definição de fé, que já está na parte. E a entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte ou só como documento que cita.
-
-### N. 475
-
-Do mesmo modo, a Igreja confessou, no sexto concílio ecumênico, que Cristo possui duas vontades e duas operações naturais, divinas e humanas, não opostas, mas cooperantes, de tal modo que o Verbo feito carne, em obediência ao Pai, quis humanamente tudo o que ele mesmo, com o Pai e o Espírito Santo, decidira divinamente para a nossa salvação. A Igreja reconhece que a sua vontade humana segue, e não resiste nem se opõe, antes se submete à sua vontade divina e todo-poderosa.
-
-### N. 612
-
-O cálice da Nova Aliança, que antecipara na Ceia oferecendo-se a si mesmo, Jesus recebe-o depois das mãos do Pai na sua agonia no Getsêmani, feito obediente até a morte. Jesus ora: Meu Pai, se é possível, passe de mim este cálice… Exprime assim o horror que a morte representa para a sua natureza humana. Esta, com efeito, como a nossa, está destinada à vida eterna; além disso, diferentemente da nossa, está perfeitamente isenta do pecado, que causa a morte; mas sobretudo foi assumida pela pessoa divina do Príncipe da vida, do Vivente. Aceitando com a sua vontade humana que se faça a vontade do Pai, aceita a sua morte enquanto redentora, para levar ele mesmo os nossos pecados no seu corpo sobre o madeiro.
-
----
-
 # Parte V — Filho por natureza, não por adoção
 
 Contra o adocionismo: o homem Jesus não é Filho adotivo de Deus.
@@ -4082,60 +3996,6 @@ A iconografia de Cristo abrange toda a fé na verdade da encarnação e no seu s
 
 ---
 
-## Catecismo da Igreja Católica, nn. 476–478, 1159–1162 e 2129–2132
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992; edição típica latina, 1997. Nn. 476–478 (parte I, sobre a encarnação), 1159–1162 (parte II, sobre as sagradas imagens na liturgia) e 2129–2132 (parte III, sobre o primeiro mandamento). Sem as notas de rodapé; as citações são do Missal Romano, prefácio II do Natal (477), de Niceia II (477, 1160, 1161, 2132), de João Damasceno, Contra os caluniadores das imagens I,16 e I,27 (1159 e 1162), de Basílio (2132) e de Tomás de Aquino, Suma teológica II-II, q. 81, a. 3, ad 3 (2132). Original latino. Não consta no DH.*
-
-*Autoridade: catecismo aprovado e publicado por João Paulo II como norma segura para o ensino da fé. Não define por si; resume o que a Igreja ensina, e vale o que valem as fontes que cita.*
-
-_O corpo de Cristo era circunscrito, e por isso o seu rosto pode ser pintado; o seu Coração é o símbolo do amor com que ama cada um; a imagem sagrada representa sobretudo Cristo, porque a encarnação inaugurou uma nova economia das imagens; e o culto das imagens não contraria o primeiro mandamento, porque a honra passa ao modelo_
-
-> **Por que entrar.** Junta num só lugar os três temas da parte — a adoração única, as imagens e o Coração de Jesus —, e é por ele que João Damasceno entra nesta parte.
->
-> **Por que não.** Resume Niceia II, Trento e a *Haurietis aquas*, que a parte já traz; e a sua entrada depende da decisão de princípio sobre o Catecismo, como fonte ou só como guia.
-
-### Nn. 476–478 — O rosto e o Coração do Verbo encarnado
-
-**476** Porque o Verbo se fez carne assumindo uma verdadeira humanidade, o corpo de Cristo era circunscrito. Por esta razão, o rosto humano de Jesus pode ser pintado. A Igreja, no sétimo concílio ecumênico, reconheceu como legítimo que ele seja representado em santas imagens.
-
-**477** Ao mesmo tempo, a Igreja sempre reconheceu que no corpo de Jesus Deus, invisível no que é seu, apareceu visível no que é nosso. Com efeito, as particularidades individuais do corpo de Cristo exprimem a pessoa divina do Filho de Deus. Ele fez seus os traços do seu corpo humano, de tal modo que, pintados numa imagem sagrada, podem ser venerados, porque o fiel que venera a imagem venera nela a subsistência de quem nela está pintado.
-
-_Venera traduz, aqui e no n. 2132, o latim adorat, que verte o grego proskynei de Niceia II: a veneração de honra, não a adoração devida só a Deus_
-
-**478** Jesus, na sua vida, na sua agonia e na sua paixão, conheceu-nos e amou-nos a todos e a cada um, e entregou-se por cada um de nós: o Filho de Deus amou-me e entregou-se por mim. Amou-nos a todos com um coração humano. Por esta razão, o sagrado Coração de Jesus, traspassado pelos nossos pecados e para a nossa salvação, é considerado o principal indício e símbolo […] daquele amor com que o divino Redentor ama continuamente o Pai eterno e todos os homens.
-
-### Nn. 1159–1162 — A imagem sagrada na celebração
-
-**1159** A imagem sagrada, o ícone litúrgico, representa principalmente Cristo. Não pode representar o Deus invisível e incompreensível; a encarnação do Filho de Deus inaugurou uma nova economia das imagens:
-
-Outrora Deus, que não tem corpo nem figura, não podia de modo algum ser representado por imagem. Mas agora, depois que Deus se deixou ver na carne e conviveu com os homens, faço a imagem de Deus naquilo em que ele se deu a ver. […] Nós, porém, de rosto descoberto, contemplamos a glória do Senhor.
-
-**1160** Pela imagem, a iconografia cristã transcreve a mensagem evangélica que a Sagrada Escritura transmite pela palavra. Imagem e palavra esclarecem-se mutuamente:
-
-Para dizê-lo em resumo, guardamos intactas todas as tradições da Igreja estabelecidas para nós, por escrito ou sem escrito; uma delas é também a figuração da pintura de imagens, que concorda com a narração da pregação evangélica, para certeza da encarnação verdadeira, e não imaginária, do Deus Verbo, e que nos traz igual proveito. Porque as coisas que se indicam mutuamente têm também, sem dúvida, significações mútuas.
-
-**1161** Todos os sinais da celebração litúrgica se referem a Cristo; também as sagradas imagens da santa Mãe de Deus e dos santos. Elas significam, com efeito, Cristo, que nelas é glorificado. Manifestam a nuvem de testemunhas que continuam a participar na salvação do mundo e às quais estamos unidos, sobretudo na celebração sacramental. Pelos seus ícones revela-se à nossa fé o homem, criado à imagem de Deus e finalmente transfigurado à sua semelhança, e revelam-se também os anjos, eles também recapitulados em Cristo:
-
-Seguindo […] o magistério divinamente inspirado dos nossos santos Padres e a tradição da Igreja católica (pois sabemos que ela é do Espírito Santo, que nela habita), definimos com toda a certeza e cuidado que, assim como a figura da preciosa e vivificante cruz, se exponham as veneráveis e santas imagens, tanto as de cores e de mosaico como as de outra matéria conveniente, nas santas igrejas de Deus, nos vasos e nas vestes sagrados, nas paredes e em painéis, nas casas e nos caminhos: tanto a imagem de Deus e Salvador nosso Jesus Cristo como a da nossa Senhora imaculada, a santa Mãe de Deus, e as dos veneráveis anjos e de todos os santos e varões piedosos.
-
-**1162** A beleza e as cores das imagens estimulam a minha oração. As flores da pintura movem o olhar e, como um prado, deleitam a minha vista, e vão instilando na alma a glória de Deus. A contemplação dos santos ícones, unida à meditação da palavra de Deus e ao canto dos hinos litúrgicos, entra na harmonia dos sinais da celebração, para que o mistério celebrado se imprima na memória do coração e se exprima depois na vida nova dos fiéis.
-
-### Nn. 2129–2132 — As imagens e o primeiro mandamento
-
-**2129** A ordem divina implicava a proibição de toda representação de Deus feita pela mão do homem. O Deuteronômio explica: Não vistes figura alguma no dia em que o Senhor vos falou no Horeb, do meio do fogo; não suceda que, corrompidos, façais para vós uma figura esculpida, uma imagem — de qualquer coisa que seja. Deus, absolutamente transcendente, revelou-se a Israel. Ele é tudo, mas ao mesmo tempo é grande acima de todas as suas obras. É o princípio e o autor da beleza.
-
-**2130** No Antigo Testamento, porém, Deus ordenou ou permitiu a instituição de imagens que conduzissem simbolicamente à salvação pelo Verbo encarnado: assim a serpente de bronze, a arca da aliança e os querubins.
-
-**2131** O sétimo concílio ecumênico, em Niceia (787), apoiando-se no mistério do Verbo encarnado, justificou contra os iconoclastas o culto dos ícones: os de Cristo, mas também os da Mãe de Deus, dos anjos e de todos os santos. Pela sua encarnação, o Filho de Deus inaugurou uma nova economia das imagens.
-
-**2132** O culto cristão das imagens não é contrário ao primeiro mandamento, que proíbe os ídolos. Com efeito, a honra da imagem passa ao modelo, e quem venera a imagem venera nela a subsistência de quem nela está pintado. A honra tributada às santas imagens é uma veneração respeitosa, e não a adoração que só a Deus convém:
-
-Às imagens não se presta culto religioso enquanto consideradas em si mesmas, como coisas, mas enquanto são imagens que conduzem ao Deus encarnado. O movimento que se dirige à imagem enquanto imagem não para nela, mas tende para aquilo de que ela é imagem.
-
----
-
 ## Francisco, *Dilexit nos*, nn. 48–58
 
 <!-- ordem: 2024 -->
@@ -4549,36 +4409,6 @@ Para realizar esta missão salvífica, Jesus quis reunir os homens em vista do R
 ### Proposição 4
 
 A consciência que Cristo tinha de ser enviado pelo Pai para a salvação do mundo e para convocar todos os homens no povo de Deus implica, de modo misterioso, o amor de todos os homens, de tal maneira que todos podemos dizer: o Filho de Deus amou-me e entregou-se a si mesmo por mim.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 471–474
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 2, art. 3, § 1, IV, A alma e o conhecimento humano de Cristo, nn. 471–474. Traduzido da edição típica latina (1997); a redação original é francesa (1992). Não consta no DH.*
-
-*Autoridade: promulgado por João Paulo II pela constituição apostólica* Fidei depositum *(11 de outubro de 1992) como norma segura para o ensino da fé. É compêndio, e não definição: a sua autoridade é a dos documentos que resume.*
-
-_A alma humana do Filho de Deus tem um conhecimento verdadeiramente humano, que cresce e se exerce nas condições da história; esse conhecimento exprime a vida divina da sua pessoa e goza da plenitude da ciência dos desígnios eternos que ele veio revelar_
-
-> **Por que entrar.** Sem ele, o leitor fica sem saber como a Igreja fala hoje do assunto: é o único texto magisterial recente que trata a questão de frente, e muda a linguagem — não fala de visão beatífica — sem desdizer o decreto de 1918. A entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte.
->
-> **Por que não.** É compêndio, e não definição; vale a ressalva geral sobre o Catecismo.
-
-### A alma e o conhecimento humano de Cristo
-
-**471.** Apolinário de Laodiceia afirmava que em Cristo o Verbo tinha tomado o lugar da alma ou do espírito. Contra este erro, a Igreja confessou que o Filho eterno assumiu também uma alma humana racional.
-
-**472.** Esta alma humana, que o Filho de Deus assumiu, está dotada de um verdadeiro conhecimento humano. Enquanto tal, este conhecimento não podia ser de si ilimitado: exercia-se nas condições históricas da sua existência no espaço e no tempo. Por isso o Filho de Deus, fazendo-se homem, pôde aceitar progredir em sabedoria, em idade e em graça, e até ter de indagar sobre aquilo que, na condição humana, se aprende pela experiência. Isto correspondia à realidade do seu esvaziamento voluntário na forma de servo.
-
-**473.** Mas, ao mesmo tempo, este conhecimento verdadeiramente humano do Filho de Deus exprimia a vida divina da sua pessoa. O Filho de Deus conhecia todas as coisas, e conhecia-as também por meio do homem de que se revestira: não por natureza, mas enquanto este estava unido ao Verbo. […] A natureza humana, enquanto unida ao Verbo, conhecia todas as coisas, e manifestava em si o que é divino e próprio da majestade.
-
-_As palavras citadas são de Máximo Confessor, Quaestiones et dubia 66_
-
-É este, antes de tudo, o caso do conhecimento íntimo e imediato que o Filho de Deus feito homem tem do seu Pai. O Filho mostrava também, no seu conhecimento humano, a penetração divina que tinha dos pensamentos secretos do coração dos homens.
-
-**474.** O conhecimento humano de Cristo, pela sua união com a Sabedoria divina na pessoa do Verbo encarnado, gozava da plenitude da ciência dos desígnios eternos que tinha vindo revelar. O que neste campo reconhece ignorar, declara noutro lugar que não tem a missão de o revelar.
 
 ---
 
@@ -5730,44 +5560,6 @@ Se, portanto, é lícito e útil considerar os vários aspectos do mistério de 
 
 ---
 
-## Catecismo da Igreja Católica, nn. 613–618
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 2, art. 4, § 2, IV: A morte de Cristo é o sacrifício único e definitivo. Nn. 613–618; os subtítulos são do Catecismo. Traduzido do texto latino da edição típica (1997). Não consta no DH.*
-
-*Autoridade: catecismo publicado por João Paulo II com a constituição* Fidei depositum *(1992), como norma segura para o ensino da fé. Não define por si: expõe a doutrina, citando a Escritura, os concílios e os Padres.*
-
-_A morte de Cristo é o sacrifício pascal e o da nova aliança, único e definitivo, que o Filho feito homem oferece livremente e por amor, satisfazendo ao Pai pelos nossos pecados; e a cruz do único mediador associa a si os que ele veio salvar_
-
-> **Por que entrar.** É a síntese mais completa da soteriologia num texto magisterial: nenhum concílio tratou a redenção de frente, e o esquema do Vaticano I sobre a satisfação ficou por votar.
->
-> **Por que não.** Depende da decisão geral, ainda pendente, sobre o Catecismo: se entra como fonte ou serve só como documento que cita.
-
-### A morte de Cristo é o sacrifício único e definitivo
-
-**613** A morte de Cristo é ao mesmo tempo o sacrifício pascal, que realiza a redenção definitiva dos homens por meio do Cordeiro que tira o pecado do mundo, e o sacrifício da Nova Aliança, que restitui o homem à comunhão com Deus, reconciliando-o com ele pelo sangue derramado por muitos para a remissão dos pecados.
-
-**614** Este sacrifício de Cristo é único: consuma e ultrapassa todos os sacrifícios. É antes de tudo dom do próprio Deus Pai: é o Pai que entrega o seu Filho para nos reconciliar consigo. É ao mesmo tempo oferta do Filho de Deus feito homem, que livremente e por amor oferece a sua vida ao seu Pai pelo Espírito Santo, para reparar a nossa desobediência.
-
-### Jesus substitui a nossa desobediência pela sua obediência
-
-**615** Como pela desobediência de um só homem muitos foram constituídos pecadores, assim pela obediência de um só muitos serão constituídos justos. Pela sua obediência até a morte, Jesus realizou a substituição do Servo sofredor, que oferece a sua vida em sacrifício de expiação, levando o pecado de muitos, a quem justifica carregando as suas iniquidades. Jesus reparou as nossas faltas e satisfez ao Pai pelos nossos pecados.
-
-### Na cruz, Jesus consuma o seu sacrifício
-
-**616** É o amor até o fim que confere ao sacrifício de Cristo o valor de redenção e de reparação, de expiação e de satisfação. Ele conheceu-nos e amou-nos a todos na oferta da sua vida. O amor de Cristo nos constrange, ao considerarmos que, se um só morreu por todos, então todos morreram. Nenhum homem, ainda que fosse o mais santo de todos, era capaz de tomar sobre si os pecados de todos os homens e de se oferecer em sacrifício por todos. A existência em Cristo da pessoa divina do Filho, que ultrapassa e ao mesmo tempo abraça todas as pessoas humanas, e que o constitui cabeça de toda a humanidade, torna possível o seu sacrifício redentor por todos.
-
-**617** Pela sua santíssima paixão no lenho da cruz mereceu-nos a justificação, ensina o concílio de Trento, sublinhando o caráter único do sacrifício de Cristo como autor da salvação eterna. E a Igreja venera a cruz cantando: Salve, ó cruz, esperança única!
-
-### A nossa participação no sacrifício de Cristo
-
-**618** A cruz é o sacrifício único de Cristo, único mediador entre Deus e os homens. Mas, porque na sua pessoa divina encarnada ele se uniu de certo modo a todo homem, oferece a todos a possibilidade de se associarem, de um modo que Deus conhece, ao mistério pascal. Chama os seus discípulos a tomar a sua cruz e segui-lo, porque também ele padeceu por nós, deixando-nos o exemplo, para que sigamos os seus passos. Quer, com efeito, associar ao seu sacrifício redentor aqueles mesmos que são os seus primeiros beneficiários. Isto realiza-se de modo supremo na pessoa da sua Mãe, associada mais intimamente que ninguém ao mistério do seu sofrimento redentor.
-
-Esta é a única e verdadeira escada do paraíso, e fora da cruz não há outra por onde se suba ao céu.
-
----
-
 ## Congregação para a Doutrina da Fé, *Dominus Iesus*, nn. 11 e 13–15
 
 <!-- ordem: 2000 -->
@@ -6476,72 +6268,6 @@ _Sepultado, Cristo ressuscitou ao terceiro dia pelo seu próprio poder, elevando
 
 ---
 
-## Catecismo da Igreja Católica, nn. 626, 632–635, 639–647 e 663
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 1997. Recorte: n. 626 (o Filho de Deus no sepulcro), nn. 632–635 (a descida aos infernos), nn. 639–647 (a ressurreição, acontecimento histórico e transcendente) e n. 663 (a sessão à direita do Pai). Não consta no DH. O texto foi redigido em francês; traduz-se aqui da edição típica latina. As citações são de João Damasceno (De fide orthodoxa III,27), no n. 626; do Catecismo Romano (I,6,3), no n. 633; da antiga homilia para o Sábado Santo, no n. 635; do Exsultet da vigília pascal, no n. 647; e de João Damasceno (De fide orthodoxa IV,2), no n. 663. No n. 633, as notas remetem ao sínodo romano de 745, a Bento XII e Clemente VI e a Toledo IV.*
-
-*Autoridade: catecismo aprovado pelo Papa, que o declarou norma segura para o ensino da fé. Não define: expõe e resume a doutrina.*
-
-_Na morte, a pessoa do Filho continuou a assumir a alma e o corpo separados; desceu à mansão dos mortos para libertar os justos, e não os condenados; a ressurreição é acontecimento real, com manifestações historicamente verificadas, e ao mesmo tempo transcende a história; e estar sentado à direita do Pai é a glória da divindade, de que participa a carne do Filho_
-
-> **Por que entrar.** Os nn. 639–647 respondem pelo lado positivo à *Lamentabili* 36–37, o que o decreto de 1907, por ser lista de erros, não faz: depois dele, não há outro texto magisterial que trate de frente da historicidade da ressurreição. Os nn. 626 e 633 reúnem, além disso, o que os textos antigos desta parte dizem da descida.
->
-> **Por que não.** Vale a ressalva geral sobre o Catecismo, que o corpus ainda não usa: resume, não define, e depende da decisão do editor sobre se entra como fonte ou serve só de guia.
-
-### No sepulcro
-
-_Entre a morte e a ressurreição, o corpo e a alma, separados um do outro, continuaram unidos à única pessoa do Verbo_
-
-**626.** Uma vez que o Príncipe da vida, que foi morto, é o mesmo que o Vivente que ressuscitou, é necessário que a pessoa do Filho de Deus tenha continuado a assumir a sua alma e o seu corpo, separados entre si pela morte:
-
-Ainda que, pois, Cristo tenha sofrido a morte como homem, e a sua santa alma tenha sido arrancada do corpo imaculado, a divindade, contudo, não se separou de modo algum de nenhum dos dois, isto é, nem da alma nem do corpo; e nem por isso a pessoa única se dividiu em duas. Pois o corpo e a alma tiveram desde o princípio, ao mesmo tempo, a existência na pessoa do Verbo; e, ainda que na morte tenham sido separados, cada um deles teve sempre a única pessoa do Verbo, na qual subsistia.
-
-### A descida aos infernos
-
-_Cristo desceu, com a alma, à mansão dos mortos, não para libertar os condenados nem destruir o inferno, mas para libertar os justos que o tinham precedido_
-
-**632.** As frequentes afirmações do Novo Testamento segundo as quais Jesus ressuscitou dos mortos pressupõem que, antes da ressurreição, ele permaneceu na mansão dos mortos. É este o primeiro sentido que a pregação apostólica deu à descida de Jesus aos infernos: Jesus conheceu a morte como todos os homens, e foi ter com eles, com a sua alma, à mansão dos mortos. Mas desceu lá como Salvador, proclamando a boa-nova aos espíritos que ali estavam retidos.
-
-**633.** A Escritura chama infernos, Sheol ou Hades, à mansão dos mortos, a que Cristo morto desceu, porque os que ali se encontram estão privados da visão de Deus. Tal é, de fato, enquanto esperam o Redentor, a condição de todos os mortos, ímpios ou justos; o que não significa que a sua sorte seja a mesma, como Jesus mostra na parábola do pobre Lázaro, recebido no seio de Abraão. Foram, pois, as almas destes justos, que esperavam o Salvador no seio de Abraão, que Cristo Senhor libertou ao descer aos infernos. Jesus não desceu aos infernos para libertar os condenados, nem para destruir o inferno da condenação, mas para libertar os justos que o tinham precedido.
-
-**634.** E o evangelho foi anunciado também aos mortos... A descida aos infernos é o cumprimento, até a plenitude, do anúncio evangélico da salvação. É a última fase da missão messiânica de Jesus: condensada no tempo, mas imensamente vasta no seu significado real, que é a extensão da obra redentora a todos os homens de todos os tempos e de todos os lugares, porque todos os que se salvaram se tornaram participantes da redenção.
-
-**635.** Cristo desceu, pois, à profundeza da morte, para que os mortos ouçam a voz do Filho de Deus, e os que a ouvirem vivam. Jesus, o Príncipe da vida, destruiu pela morte aquele que tinha o império da morte, isto é, o diabo, e libertou os que, pelo temor da morte, estavam sujeitos à servidão durante toda a vida. Desde então, Cristo ressuscitado tem as chaves da morte e do inferno, e ao nome de Jesus dobra-se todo joelho, no céu, na terra e nos infernos.
-
-Hoje, um grande silêncio sobre a terra; um grande silêncio, e depois solidão; um grande silêncio, porque o Rei dorme; a terra temeu e aquietou-se, porque Deus adormeceu na carne e despertou os que dormiam desde os séculos. … Vai, na verdade, buscar o primeiro pai, como a ovelha perdida. Quer, sem dúvida, visitar os que estão sentados nas trevas e na sombra da morte; vai, sem dúvida, Deus, e filho dele, libertar das suas dores Adão cativo e, cativa com ele, Eva. … Eu sou o teu Deus, que por ti me fiz teu filho. … Desperta, tu que dormes: pois não te fiz para que fiques preso no inferno. Levanta-te dentre os mortos: eu sou a vida dos mortos.
-
-### A ressurreição, acontecimento histórico e transcendente
-
-_O sepulcro vazio e as aparições atestam um fato real, que as testemunhas não inventaram; mas o corpo ressuscitado passa a outra vida, e a ressurreição mesma transcende a história_
-
-**639.** O mistério da ressurreição de Cristo é um acontecimento real, que teve manifestações historicamente verificadas, como atesta o Novo Testamento. Já por volta do ano 56 são Paulo pôde escrever aos coríntios: Transmiti-vos, antes de tudo, o que também recebi: que Cristo morreu pelos nossos pecados, segundo as Escrituras; e que foi sepultado; e que ressuscitou ao terceiro dia, segundo as Escrituras; e que apareceu a Cefas, e depois aos Doze. O Apóstolo fala aqui da tradição viva da ressurreição, que tinha aprendido depois da sua conversão às portas de Damasco.
-
-**640.** Por que buscais entre os mortos aquele que vive? Não está aqui, mas ressuscitou. Entre os acontecimentos da Páscoa, o primeiro elemento que se encontra é o sepulcro vazio. Em si mesmo, não é prova direta: a ausência do corpo de Cristo no sepulcro poderia explicar-se de outro modo. Apesar disso, o sepulcro vazio constituiu para todos um sinal essencial. A sua descoberta pelos discípulos foi o primeiro passo para reconhecerem o próprio fato da ressurreição. É o caso, primeiro, das santas mulheres, e depois de Pedro. O discípulo que Jesus amava afirma que, entrando no sepulcro e descobrindo os panos de linho postos ali, viu e creu. Isto supõe que ele verificou, pelo estado do sepulcro vazio, que a ausência do corpo de Jesus não podia ser obra humana, e que Jesus não tinha simplesmente voltado à vida terrena, como fora o caso de Lázaro.
-
-**641.** Maria Madalena e as santas mulheres, que vinham acabar de ungir o corpo de Jesus, sepultado às pressas por causa da chegada do sábado, na tarde da Sexta-feira santa, foram as primeiras a encontrar o Ressuscitado. Assim, as mulheres foram as primeiras mensageiras da ressurreição de Cristo junto dos próprios Apóstolos. É a estes que Jesus aparece depois, primeiro a Pedro, e em seguida aos Doze. Pedro, pois, chamado a confirmar a fé dos seus irmãos, vê o Ressuscitado antes deles, e é sobre o seu testemunho que a comunidade exclama: O Senhor ressuscitou verdadeiramente e apareceu a Simão.
-
-**642.** Tudo o que aconteceu naqueles dias pascais compromete cada um dos Apóstolos — e Pedro em particular — na construção da era nova que começou na manhã da Páscoa. Como testemunhas do Ressuscitado, eles permanecem as pedras de fundação da sua Igreja. A fé da primeira comunidade dos crentes funda-se sobre o testemunho de homens determinados, que os cristãos conheciam e que, em grande parte, ainda viviam entre eles. Estas testemunhas da ressurreição de Cristo são, antes de tudo, Pedro e os Doze, mas não só eles: Paulo fala de mais de quinhentas pessoas às quais Jesus apareceu de uma só vez, além de Tiago e de todos os Apóstolos.
-
-**643.** Diante destes testemunhos, é impossível interpretar a ressurreição de Cristo fora da ordem física, e não a reconhecer como um fato histórico. Os fatos mostram que a fé dos discípulos foi submetida à prova radical da paixão e da morte de cruz do seu Mestre, por ele anunciada de antemão. O abalo provocado pela paixão foi tão grande que os discípulos, pelo menos alguns deles, não creram logo no anúncio da ressurreição. Os evangelhos, longe de nos mostrarem uma comunidade tomada de exaltação mística, apresentam-nos os discípulos abatidos (tristes) e consternados. Por isso não creram nas santas mulheres que voltavam do sepulcro, e as palavras delas pareceram-lhes um delírio. Quando Jesus se manifestou aos Onze na tarde da Páscoa, censurou-lhes a incredulidade e a dureza de coração, porque não tinham crido nos que o tinham visto ressuscitado.
-
-**644.** Mesmo postos diante da realidade de Jesus ressuscitado, os discípulos ainda duvidam, tão impossível lhes parecia a coisa: julgavam ver um espírito. Como ainda não cressem, de alegria, e estivessem admirados… Tomé passará pela mesma prova da dúvida, e, por ocasião da última aparição na Galileia, que Mateus narra, alguns duvidaram. Por isso, a hipótese segundo a qual a ressurreição teria sido um efeito da fé, ou da credulidade, dos Apóstolos carece de fundamento. Muito pelo contrário, a fé deles na ressurreição nasceu — sob a ação da graça divina — da experiência direta da realidade de Jesus ressuscitado.
-
-**645.** Jesus ressuscitado estabelece com os seus discípulos relações diretas, pelo tato e pela participação na refeição. Convida-os assim a reconhecer que não é um espírito, mas sobretudo a verificar que o corpo ressuscitado com que se apresenta a eles é o mesmo que foi torturado e crucificado, pois traz ainda as marcas da sua paixão. Contudo, este corpo autêntico e real possui ao mesmo tempo as propriedades novas de um corpo glorioso: já não está situado no espaço e no tempo, mas pode tornar-se presente livremente onde e quando quer, porque a sua humanidade já não pode ser retida na terra e pertence somente ao domínio divino do Pai. Também por esta razão Jesus ressuscitado é soberanamente livre de aparecer como quer: sob a aparência de um jardineiro, ou sob outra figura, diferente da que era familiar aos discípulos, precisamente para lhes suscitar a fé.
-
-**646.** A ressurreição de Cristo não foi um regresso à vida terrena, como foi o caso das ressurreições que ele tinha operado antes da Páscoa: a da filha de Jairo, a do jovem de Naim, a de Lázaro. Esses fatos eram acontecimentos milagrosos, mas as pessoas em quem o milagre se fez recuperavam, pelo poder de Jesus, uma vida terrena ordinária. Um dia, haviam de morrer de novo. A ressurreição de Cristo é essencialmente diferente. No seu corpo ressuscitado, ele passa do estado de morte a outra vida, para além do tempo e do espaço. O corpo de Jesus é, na ressurreição, cheio do poder do Espírito Santo; participa da vida divina no estado da sua glória, de modo que Paulo pôde dizer de Cristo que ele é o homem celeste.
-
-**647.** Ó noite verdadeiramente feliz — canta o Exsultet da Páscoa —, a única que mereceu conhecer o tempo e a hora em que Cristo ressurgiu dos infernos. De fato, ninguém foi testemunha ocular do próprio acontecimento da ressurreição, e nenhum evangelista o descreve. Ninguém pôde dizer como ela se deu fisicamente. A sua essência mais íntima, a passagem a outra vida, foi ainda menos perceptível aos sentidos. Acontecimento histórico, que pode ser verificado pelo sinal do sepulcro vazio e pela realidade dos encontros dos Apóstolos com Cristo ressuscitado, a ressurreição não deixa de estar, naquilo em que transcende e ultrapassa a história, no coração do mistério da fé. Por isso, Cristo ressuscitado não se manifesta ao mundo, mas aos seus discípulos, àqueles que tinham subido com ele da Galileia a Jerusalém, e que agora são suas testemunhas diante do povo.
-
-### À direita do Pai
-
-_A direita do Pai não é um lugar, mas a glória da divindade, em que a carne do Filho foi assumida_
-
-**663.** Desde então, Cristo está sentado à direita do Pai: Por direita do Pai entendemos a glória e a honra da divindade, na qual o Filho de Deus, que existia antes dos séculos como Deus e consubstancial ao Pai, feito carne nos últimos tempos, está sentado também de modo corpóreo, assumida a sua carne nessa mesma glória.
-
----
-
 # Parte X — A realeza de Cristo
 
 Parte em avaliação: Cristo, Senhor e Rei.
@@ -6813,39 +6539,5 @@ _As palavras sobre o reino da verdade e da vida são do prefácio da missa de Cr
 Pois o próprio Verbo de Deus, por meio de quem todas as coisas foram feitas, se fez carne, para que, homem perfeito, salvasse a todos e recapitulasse todas as coisas. O Senhor é o fim da história humana, o ponto para onde convergem os desejos da história e da civilização, o centro do gênero humano, a alegria de todos os corações e a plenitude das suas aspirações. Ele é aquele que o Pai ressuscitou dos mortos, exaltou e colocou à sua direita, constituindo-o juiz dos vivos e dos mortos. Vivificados e reunidos no seu Espírito, caminhamos como peregrinos para a consumação da história humana, que corresponde plenamente ao desígnio do seu amor: Restaurar em Cristo todas as coisas, as que estão nos céus e as que estão na terra.
 
 Diz o próprio Senhor: Eis que venho em breve, e a minha recompensa está comigo, para dar a cada um segundo as suas obras. Eu sou o alfa e o ômega, o primeiro e o último, o princípio e o fim.
-
----
-
-## Catecismo da Igreja Católica, nn. 668–672 e 2105
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 1997. Nn. 668–672, do artigo sobre a vinda de Cristo para julgar os vivos e os mortos; e n. 2105, do primeiro mandamento, que remete em nota à* Immortale Dei *de Leão XIII e à* Quas primas. *Não consta no DH. O texto foi redigido em francês; traduz-se aqui da edição típica latina. Os subtítulos são do próprio Catecismo.*
-
-*Autoridade: catecismo aprovado pelo Papa, que o declarou norma segura para o ensino da fé. Não define: expõe e resume a doutrina.*
-
-_Cristo já reina pela Igreja, mas ainda não lhe estão submetidas todas as coisas; e o dever de prestar a Deus culto autêntico diz respeito ao homem individual e socialmente, pelo qual a Igreja manifesta a realeza de Cristo sobre toda a criação e sobre as sociedades humanas_
-
-> **Por que entrar.** Mostra que a doutrina de 1925 continua recebida depois da *Dignitatis humanae*, e diz em que sentido Cristo já reina e ainda não reina plenamente. Depende da decisão geral sobre o Catecismo, que o corpus ainda não usa.
->
-> **Por que não.** Os nn. 668–672 encostam no eixo 12 (o já e ainda não), e o n. 2105 no eixo 10, parte V (a liberdade religiosa); e o Catecismo resume, não define.
-
-### Cristo já reina pela Igreja…
-
-**668.** Cristo morreu e voltou à vida para ser Senhor dos mortos e dos vivos. A ascensão de Cristo ao céu significa a participação da sua humanidade no poder e na autoridade do próprio Deus. Jesus Cristo é Senhor: possui todo o poder nos céus e na terra. Ele está acima de todo principado, potestade, virtude e dominação, porque o Pai tudo sujeitou debaixo dos seus pés. Cristo é o Senhor do universo e da história. Nele a história do homem, e até a criação inteira, encontram a sua recapitulação, o seu cumprimento transcendente.
-
-**669.** Enquanto Senhor, Cristo é também a Cabeça da Igreja, que é o seu corpo. Elevado ao céu e glorificado, tendo assim cumprido plenamente a sua missão, permanece na terra na sua Igreja. A redenção é a fonte da autoridade que Cristo, pela virtude do Espírito Santo, exerce sobre a Igreja. O reino de Cristo, já presente em mistério, está na Igreja, que constitui o germe e o início deste reino na terra.
-
-**670.** Desde a ascensão, o desígnio de Deus entrou no seu cumprimento. Estamos já na última hora. Já chegou até nós o fim dos séculos, e a renovação do mundo está irrevogavelmente estabelecida e, de certo modo real, antecipada neste século: pois a Igreja já na terra está marcada por uma santidade verdadeira, ainda que imperfeita. O reino de Cristo já manifesta a sua presença pelos sinais milagrosos que acompanham o seu anúncio pela Igreja.
-
-### …até que todas as coisas lhe estejam sujeitas
-
-**671.** Todavia, o reino de Cristo, já presente na sua Igreja, ainda não está consumado com poder e grande glória pela vinda do Rei à terra. O reino é ainda atacado pelos poderes maus, embora estes já tenham sido vencidos na raiz pela Páscoa de Cristo. Até que todas as coisas lhe tenham sido submetidas, até que haja novos céus e nova terra, em que habita a justiça, a Igreja peregrina, nos seus sacramentos e nas suas instituições, que pertencem a este tempo, leva a figura deste mundo que passa, e vive ela mesma entre as criaturas que gemem e sofrem as dores do parto até agora e esperam a revelação dos filhos de Deus. Por esta razão os cristãos oram, sobretudo na Eucaristia, para apressar o regresso de Cristo, dizendo-lhe: Vem, Senhor.
-
-**672.** Antes da sua ascensão, Cristo tinha afirmado que ainda não era a hora do estabelecimento glorioso do reino messiânico esperado por Israel, que, segundo os Profetas, devia trazer a todos os homens a ordem definitiva da justiça, do amor e da paz. O tempo presente é, segundo o Senhor, o tempo do Espírito e do testemunho, mas é também um tempo ainda marcado pela aflição presente e pela prova do mal, que não poupará a Igreja e inaugura o combate dos últimos dias. É tempo de espera e de vigilância.
-
-### O dever social de religião
-
-**2105.** O dever de prestar a Deus um culto autêntico diz respeito ao homem individual e socialmente. É esta a doutrina católica tradicional sobre o dever moral dos homens e das sociedades para com a verdadeira religião e a única Igreja de Cristo. A Igreja, evangelizando sem cessar os homens, trabalha para que eles possam informar do espírito cristão a mentalidade e os costumes, as leis e as estruturas da comunidade em que vivem. O dever social dos cristãos é respeitar e despertar em cada homem o amor da verdade e do bem. A Igreja pede-lhes que deem a conhecer o culto da única verdadeira religião, que subsiste na Igreja católica e apostólica. Os cristãos são chamados a ser a luz do mundo. Assim a Igreja manifesta a realeza de Cristo sobre toda a criação e, em particular, sobre as sociedades humanas.
 
 ---

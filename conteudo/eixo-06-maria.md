@@ -358,26 +358,6 @@ Nesta investigação teve importância capital o Concílio de Éfeso, celebrado 
 
 ---
 
-## *Catecismo da Igreja Católica* 466 e 495
-
-<!-- ordem: 1992 -->
-
-*Catecismo promulgado por João Paulo II com a constituição apostólica* Fidei depositum, *11 de outubro de 1992; edição típica latina, 1997. O n. 495, sob o título A maternidade divina de Maria, e, antes dele, o n. 466, do parágrafo sobre a encarnação, que lhe dá o fundamento. Traduzido da edição típica latina (texto de vatican.va).*
-
-*Autoridade: catecismo da Igreja universal, que João Paulo II declarou norma segura para o ensino da fé. Não define por si: expõe a fé definida, e aqui resume Éfeso.*
-
-_Aquele que Maria concebeu como homem do Espírito Santo não é outro senão o Filho eterno do Pai, porque a humanidade de Cristo não tem outro sujeito senão a pessoa do Filho: por isso a Igreja confessa que ela é verdadeiramente Mãe de Deus_
-
-> **Por que entrar.** É a formulação normativa atual do dogma, em três linhas, e o n. 466 diz numa frase por que o título é cristológico.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, que o corpus ainda não usou como trecho; e os dois números só resumem Éfeso, que já está nesta parte.
-
-**466.** A heresia nestoriana via em Cristo uma pessoa humana unida à pessoa divina do Filho de Deus. Contra ela, são Cirilo de Alexandria e o terceiro concílio ecumênico, reunido em Éfeso no ano de 431, confessaram que o Verbo, unindo a si segundo a hipóstase uma carne animada de alma racional, … se fez homem. A humanidade de Cristo não tem outro sujeito senão a pessoa divina do Filho de Deus, que a assumiu e a fez sua desde a concepção. Por isso o concílio de Éfeso proclamou, em 431, que Maria, pela concepção humana do Filho de Deus no seu seio, se tornou verdadeiramente Mãe de Deus: Deípara…, não porque a natureza do Verbo ou a sua divindade tenha tomado da santa Virgem o princípio da sua origem, mas porque dela tirou aquele corpo sagrado, perfeito pela alma inteligente, ao qual o Verbo de Deus, unido segundo a hipóstase, se diz nascido segundo a carne.
-
-**495.** Maria, chamada nos Evangelhos a Mãe de Jesus (Jo 2,1; 19,25), é aclamada, já antes do nascimento do seu Filho, sob o impulso do Espírito, como a Mãe do meu Senhor (Lc 1,43). Com efeito, aquele que ela concebeu como homem do Espírito Santo, e que se tornou verdadeiramente seu Filho segundo a carne, não é outro senão o Filho eterno do Pai, a segunda pessoa da Santíssima Trindade. A Igreja professa que Maria é verdadeiramente Mãe de Deus (Theotókos).
-
----
-
 ## João Paulo II e Mar Dinkha IV, Declaração cristológica comum
 
 <!-- ordem: 1994 -->
@@ -1290,48 +1270,6 @@ Afirmar a realidade da concepção virginal de Cristo não significa que, a resp
 
 ---
 
-## *Catecismo da Igreja Católica* 499–500 e 502–507
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 2, art. 3, § 2, nn. 499–500 (Maria, sempre virgem) e 502–507 (a maternidade virginal de Maria no desígnio de Deus). Traduzido da edição típica latina (1997); a redação original é francesa (1992). O n. 501 (a maternidade espiritual) fica para a parte V. Não consta no DH.*
-
-*Autoridade: promulgado por João Paulo II pela constituição apostólica* Fidei depositum *(11 de outubro de 1992) como norma segura para o ensino da fé. É compêndio, e não definição: a sua autoridade é a dos documentos que resume.*
-
-_A virgindade real e perpétua de Maria, também no parto, e a resposta sobre os irmãos de Jesus; depois, as razões pelas quais Deus quis que o Filho nascesse de uma virgem: a única exposição magisterial do porquê da virgindade_
-
-> **Por que entrar.** os nn. 502–507 são a única exposição magisterial das razões da virgindade, que nenhum outro documento reúne; e as notas dos nn. 499–500 dão a lista dos textos antigos que o magistério atual tem por normativos (Leão, Pelágio I, Latrão de 649, Toledo XVI, Paulo IV).
->
-> **Por que não.** é compêndio, e não definição, e depende da decisão geral, ainda pendente, sobre o Catecismo como fonte; quase tudo nele é citação do que já está nesta parte.
-
-### Maria, sempre virgem
-
-**499.** A meditação mais profunda da sua fé na maternidade virginal levou a Igreja a professar a virgindade real e perpétua de Maria, também no parto do Filho de Deus feito homem. Com efeito, o nascimento de Cristo *não diminuiu, mas consagrou a integridade virginal* de sua mãe. A liturgia da Igreja celebra Maria como a *Aeiparthenos*, a sempre Virgem.
-
-**500.** A isto objeta-se às vezes que a Escritura faz menção de irmãos e irmãs de Jesus. A Igreja sempre entendeu que estas passagens não designam outros filhos da Virgem Maria: com efeito, Tiago e José, *irmãos* de Jesus (Mt 13,55), são filhos de uma Maria discípula de Cristo, que é designada significativamente como *a outra Maria* (Mt 28,1). Trata-se de parentes próximos, segundo uma expressão conhecida do Antigo Testamento.
-
-### A maternidade virginal de Maria no desígnio de Deus
-
-**502.** O olhar da fé, em conexão com o conjunto da revelação, pode descobrir as razões misteriosas pelas quais Deus, no seu desígnio salvífico, quis que o seu Filho nascesse de uma virgem. Estas razões referem-se tanto à pessoa e à missão redentora de Cristo como ao acolhimento desta missão por parte de Maria, em favor de todos os homens.
-
-**503.** A virgindade de Maria manifesta a iniciativa absoluta de Deus na encarnação. Jesus não tem por Pai senão Deus. *Nunca foi alheio ao Pai por causa do homem que assumiu. […] Um só e o mesmo é Filho de Deus e do homem: por natureza, Filho do Pai segundo a divindade; por natureza, filho da mãe segundo a humanidade; mas, em uma e outra, Filho próprio do Pai.*
-
-_As palavras citadas são do símbolo do sínodo de Friuli (796 ou 797)_
-
-**504.** Jesus foi concebido do Espírito Santo no seio da Virgem Maria porque é o novo Adão, que inaugura a nova criação: *O primeiro homem, da terra, é terreno; o segundo homem é do céu* (1Cor 15,47). A humanidade de Cristo, desde a sua concepção, é repleta do Espírito Santo, porque Deus *não lhe dá o Espírito por medida* (Jo 3,34). *Da sua plenitude*, própria daquele que é a cabeça da humanidade redimida, *recebemos […] graça por graça* (Jo 1,16).
-
-**505.** Jesus, o novo Adão, inaugura pela sua concepção virginal o novo nascimento dos filhos de adoção no Espírito Santo, pela fé. *Como se fará isso?* (Lc 1,34). A participação na vida divina procede *não do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus* (Jo 1,13). O acolhimento desta vida é virginal, porque ela é inteiramente dada ao homem pelo Espírito Santo. O sentido esponsal da vocação humana em relação a Deus cumpre-se perfeitamente na maternidade virginal de Maria.
-
-**506.** Maria é virgem porque a sua virgindade é o sinal da sua fé, que nenhuma dúvida adulterou, e da sua entrega indivisa à vontade de Deus. É a sua fé que lhe concede tornar-se Mãe do Salvador: *Mais feliz é, pois, Maria por receber a fé de Cristo do que por conceber a carne de Cristo.*
-
-_As palavras citadas são de Agostinho,_ De sancta virginitate _3,3_
-
-**507.** Maria é ao mesmo tempo virgem e mãe porque é a figura e a realização perfeitíssima da Igreja: *A Igreja […], pela palavra de Deus fielmente recebida, torna-se também ela mãe: pela pregação e pelo batismo gera para uma vida nova e imortal os filhos concebidos do Espírito Santo e nascidos de Deus. E também ela é virgem, que guarda íntegra e pura a fé dada ao Esposo.*
-
-_As palavras citadas são da_ Lumen gentium _64_
-
----
-
 ## João Paulo II, catequese de 28 de agosto de 1996, sobre a virgindade perpétua
 
 <!-- ordem: 1996 -->
@@ -1946,32 +1884,6 @@ Quando lemos que o mensageiro diz a Maria as palavras cheia de graça, entendemo
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 490–493
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 2, art. 3, § 2, na subdivisão A Imaculada Conceição, nn. 490–493. Traduzido da edição típica latina (1997); a redação original é francesa (1992). Não consta no DH.*
-
-*Autoridade: promulgado por João Paulo II pela constituição apostólica* Fidei depositum *(11 de outubro de 1992) como norma segura para o ensino da fé. É compêndio, e não definição: a sua autoridade é a dos documentos que resume.*
-
-_Cheia de graça para poder dar à anunciação o livre assentimento da fé, Maria foi remida desde a conceição de modo mais sublime, escolhida em Cristo antes da fundação do mundo, e permaneceu pura de todo pecado pessoal a vida inteira_
-
-> **Por que entrar.** O n. 493 acrescenta a isenção de todo pecado pessoal, que a bula de 1854 não define, e o título oriental de toda santa. A entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte.
->
-> **Por que não.** O concílio de Trento, sessão VI, cân. 23, já afirma a isenção de todo pecado pessoal, e o resto é citação de textos que estão nesta parte.
-
-**490.** Para ser Mãe do Salvador, Maria foi dotada por Deus de dons dignos de tão grande missão. O anjo Gabriel, no momento da Anunciação, saúda-a como cheia de graça. Na verdade, era necessário que ela fosse inteiramente conduzida pela graça de Deus, para poder dar o livre assentimento da sua fé ao anúncio da sua vocação.
-
-**491.** No decurso dos séculos, a Igreja tomou consciência de que Maria, cumulada de graça por Deus, foi remida desde a sua conceição. É o que confessa o dogma da Imaculada Conceição, proclamado em 1854 pelo papa Pio IX:
-
-a beatíssima Virgem Maria, no primeiro instante da sua conceição, por singular graça e privilégio de Deus onipotente, em vista dos méritos de Jesus Cristo, Salvador do gênero humano, foi preservada imune de toda mancha da culpa original.
-
-**492.** Estes esplendores de uma santidade inteiramente singular, de que foi enriquecida desde o primeiro instante da sua conceição, vêm-lhe todos de Cristo: ela é remida de modo mais sublime, em vista dos méritos do seu Filho. O Pai abençoou-a, mais do que a qualquer outra pessoa criada, com toda a bênção espiritual nos céus em Cristo (Ef 1,3). Escolheu-a nele antes da fundação do mundo, para ser santa e imaculada na sua presença, no amor (Ef 1,4).
-
-**493.** Os Padres da tradição oriental chamam a Mãe de Deus a toda santa (Panaghia), e celebram-na como imune de toda mancha de pecado, como que plasmada pelo Espírito Santo e formada nova criatura. Pela graça de Deus, Maria permaneceu pura de todo pecado pessoal ao longo de toda a sua vida.
-
----
-
 ## João Paulo II, audiência geral de 12 de junho de 1996
 
 <!-- ordem: 1996 -->
@@ -2417,28 +2329,6 @@ _Nenhuma explicação da sorte do homem depois da morte é aceitável se faz des
 Esta sagrada Congregação, a quem compete promover e defender a doutrina da fé, propõe-se aqui recordar o que a Igreja ensina em nome de Cristo, sobretudo acerca do que se passa entre a morte do cristão e a ressurreição universal. …
 
 **6.** A Igreja, ao propor a sua doutrina sobre a sorte do homem depois da morte, exclui qualquer explicação pela qual se desvanecesse por completo o significado da Assunção da Virgem Maria naquilo que pertence unicamente a ela: isto é, no sentido de que a glorificação corporal da Virgem antecipa a glorificação que está destinada a todos os outros eleitos.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 966 e 974
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II pela constituição apostólica* Fidei depositum, *de 11 de outubro de 1992; texto típico latino de 1997. Primeira parte, segunda seção, cap. 3, art. 9, § 6, Maria, Mãe de Cristo, Mãe da Igreja: n. 966, sob o título* … também na sua Assunção …, *e n. 974, do resumo final do parágrafo. Sem as notas: a do n. 966 remete à Lumen gentium 59 e à definição de 1950 (DH 3903), e dá a fonte do tropário, a liturgia bizantina da festa da Dormição. Traduzido do texto típico latino. Não consta no DH.*
-
-*Autoridade: catecismo promulgado pelo Papa como norma segura para o ensino da fé. Não define por si; expõe com autoridade a doutrina da Igreja.*
-
-_O Catecismo repete a definição com as palavras da Lumen gentium 59 e diz o seu sentido — participação singular na ressurreição do Filho e antecipação da ressurreição dos outros cristãos —, e acrescenta o tropário bizantino da Dormição, que une num só verso a virgindade no parto e a dormição_
-
-> **Por que entrar.** O tropário liga a parte II e esta com as palavras da liturgia oriental, como fazia o Damasceno; e o n. 966 diz numa frase o sentido da Assunção para os outros cristãos.
->
-> **Por que não.** Nada acrescenta no plano doutrinal ao que dizem a bula e o concílio. A entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte.
-
-**966** Enfim, a Virgem Imaculada, preservada imune de toda mancha da culpa original, terminado o curso da vida terrena, foi assunta em corpo e alma à glória celeste e exaltada pelo Senhor como Rainha do universo, para se conformar mais plenamente ao seu Filho, Senhor dos senhores e vencedor do pecado e da morte. A Assunção da santa Virgem é uma participação singular na ressurreição do seu Filho e uma antecipação da ressurreição dos outros cristãos:
-
-No teu parto guardaste a virgindade, na tua dormição não abandonaste o mundo, ó Mãe de Deus: alcançaste a fonte da Vida, tu que concebeste o Deus vivo e que, pelas tuas preces, livrarás da morte as nossas almas.
-
-**974** A Santíssima Virgem Maria, terminado o curso da sua vida terrena, foi assunta em corpo e alma à glória celeste, onde já participa da glória da ressurreição do seu Filho, antecipando a ressurreição de todos os membros do seu Corpo.
 
 ---
 
@@ -3368,52 +3258,6 @@ Também nesta fase a mediação materna de Maria não deixa de estar subordinada
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 963–970
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 3, art. 9, § 6, Maria, Mãe de Cristo, Mãe da Igreja: nn. 963–970 (a introdução e a seção I, A maternidade de Maria em relação à Igreja). Traduzido da edição típica latina (1997); a redação original é francesa (1992). O n. 966 aparece também na parte IV. Não consta no DH.*
-
-*Autoridade: promulgado por João Paulo II pela constituição apostólica* Fidei depositum *(11 de outubro de 1992) como norma segura para o ensino da fé. É compêndio, e não definição: aqui a sua autoridade é a da* Lumen gentium, *que cita quase a cada linha.*
-
-_O Catecismo reúne em oito números o que a Lumen gentium diz de Maria e da Igreja: unida ao Filho até a cruz, presente no Cenáculo, assunta, mãe na ordem da graça, invocada como medianeira sem prejuízo do único Mediador_
-
-> **Por que entrar.** Mostra que seleção do capítulo VIII da *Lumen gentium* o próprio magistério considera essencial. A entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte.
->
-> **Por que não.** É um centão da *Lumen gentium*, que já entra por extenso nesta mesma parte.
-
-**963.** Depois de termos falado da função da bem-aventurada Virgem no mistério de Cristo e do Espírito, convém agora considerar o seu lugar no mistério da Igreja. A Virgem Maria… é reconhecida e honrada como verdadeira Mãe de Deus e do Redentor…; mais ainda, é verdadeiramente Mãe dos membros (de Cristo)…, porque cooperou pela caridade para que nascessem na Igreja os fiéis, que são membros daquela Cabeça. Maria…, Mãe de Cristo, Mãe também… da Igreja.
-
-_As citações são da Lumen gentium 53, que por sua vez cita Agostinho, De sancta virginitate 6, e da alocução de Paulo VI de 21 de novembro de 1964_
-
-### Toda unida ao seu Filho…
-
-**964.** A função de Maria para com a Igreja é inseparável da sua união com Cristo, e deriva diretamente dela. Esta união de Maria com o Filho na obra da salvação manifesta-se desde o tempo da concepção virginal de Cristo até a morte dele. Na hora da paixão, é particularmente manifesta:
-
-A bem-aventurada Virgem avançou na peregrinação da fé, e manteve fielmente a sua união com o Filho até a cruz, junto da qual, não sem desígnio divino, esteve de pé; sofreu profundamente com o seu Unigênito e associou-se com ânimo materno ao seu sacrifício, consentindo com amor na imolação da vítima que dela nascera; e, finalmente, pelo mesmo Cristo Jesus, que morria na cruz, foi dada como mãe ao discípulo, com estas palavras: Mulher, eis o teu filho.
-
-**965.** Depois da ascensão do seu Filho, Maria assistiu com as suas preces as primícias da Igreja. Reunida com os apóstolos e com algumas mulheres, vemos… Maria também implorando com as suas preces o dom do Espírito, que já na anunciação a cobrira com a sua sombra.
-
-### …também na sua assunção…
-
-**966.** Finalmente, a Virgem Imaculada, preservada imune de toda mancha da culpa original, terminado o curso da vida terrena, foi assunta em corpo e alma à glória celeste, e exaltada pelo Senhor como Rainha do universo, para que se conformasse mais plenamente ao seu Filho, Senhor dos senhores e vencedor do pecado e da morte. A assunção da santa Virgem é uma participação singular na ressurreição do seu Filho e uma antecipação da ressurreição dos outros cristãos:
-
-No teu parto conservaste a virgindade, na tua dormição não abandonaste o mundo, ó Mãe de Deus: alcançaste a fonte da Vida, tu que concebeste o Deus vivo e que, pelas tuas preces, hás de livrar da morte as nossas almas.
-
-_É o tropário da festa da Dormição, na liturgia bizantina_
-
-### …ela é nossa mãe na ordem da graça
-
-**967.** A Virgem Maria, pela sua adesão plena à vontade do Pai, à obra redentora do seu Filho e a toda moção do Espírito Santo, é para a Igreja o modelo da fé e da caridade. Por isso ela é membro supereminente e inteiramente singular da Igreja, e constitui também a realização exemplar, o tipo, da Igreja.
-
-**968.** Mas a sua função para com a Igreja e para com toda a humanidade vai ainda mais longe. Ela cooperou de modo inteiramente singular na obra do Salvador, pela obediência, pela fé, pela esperança e pela caridade ardente, para restaurar a vida sobrenatural das almas. Por esta razão, ela é nossa mãe na ordem da graça.
-
-**969.** E esta maternidade de Maria na economia da graça perdura sem cessar, desde o consentimento que deu com fidelidade na anunciação e que manteve sem vacilar junto à cruz, até a consumação perpétua de todos os eleitos. Pois, assunta ao céu, não deixou esta função salvífica, mas continua, pela sua múltipla intercessão, a obter-nos os dons da salvação eterna… Por isso a bem-aventurada Virgem é invocada na Igreja com os títulos de advogada, auxiliadora, socorro e medianeira.
-
-**970.** A função materna de Maria para com os homens… de modo algum obscurece ou diminui a mediação única de Cristo; antes, mostra a sua força. Pois todo o influxo salutar da bem-aventurada Virgem… brota da superabundância dos méritos de Cristo; apoia-se na mediação dele, dela depende inteiramente, e dela haure toda a sua força. Nenhuma criatura, com efeito, pode jamais ser posta na mesma linha que o Verbo encarnado e Redentor. Mas, assim como o sacerdócio de Cristo é participado de vários modos, tanto pelos ministros como pelo povo fiel, e assim como a única bondade de Deus se difunde realmente nas criaturas de modos diversos, assim também a única mediação do Redentor não exclui, antes suscita nas criaturas uma cooperação variada, participada da única fonte.
-
----
-
 ## João Paulo II, catequese de 1 de outubro de 1997, *Maria medianeira*
 
 <!-- ordem: 1997 -->
@@ -4149,54 +3993,6 @@ _A encíclica observa, em nota, que a expressão grega de Jo 19,27, eis ta idia,
 **46.** Esta relação filial, esta atitude pela qual o filho se entrega à Mãe, não só teve o seu começo em Cristo, mas, pode-se dizer, é para ele que em último termo se dirige. Pode-se afirmar que Maria continua a repetir a todos as mesmas palavras que disse em Caná da Galileia: Fazei tudo o que ele vos disser. Com efeito, ele, Cristo, é o único Mediador entre Deus e os homens; ele é o caminho, a verdade e a vida; é ele que o Pai deu ao mundo, para que o homem não pereça, mas tenha a vida eterna. A Virgem de Nazaré tornou-se a primeira testemunha deste amor salvífico do Pai, e deseja continuar a ser, sempre e em toda parte, a sua humilde serva. Para cada cristão, para cada homem, Maria é aquela que primeiro acreditou, e precisamente com esta fé de Esposa e de Mãe quer agir eficazmente sobre todos os que a ela se confiam como filhos. É sabido que, quanto mais estes filhos perseveram nesta disposição e nela progridem, tanto mais Maria os aproxima das insondáveis riquezas de Cristo. E outro tanto eles reconhecem cada vez melhor a dignidade do homem em toda a sua plenitude, e o sentido supremo da sua vocação, porque Cristo manifesta plenamente o homem ao próprio homem.
 
 Esta dimensão mariana da vida cristã recebe uma luz particular quando se olha para a mulher e para a sua condição. A feminilidade encontra-se, com efeito, numa relação singular com a Mãe do Redentor, assunto que poderá ser tratado mais a fundo noutro lugar. Aqui queremos notar apenas que Maria de Nazaré projeta luz sobre a mulher enquanto tal, pelo próprio fato de Deus, no sublime acontecimento da encarnação do Filho, se ter servido do ministério livre e ativo de uma mulher. Pode-se afirmar, por isso, que a mulher, olhando para Maria, encontra nela o caminho para viver dignamente a sua feminilidade e realizar a sua verdadeira promoção. À luz de Maria, a Igreja vê no rosto de cada mulher como que o reflexo de uma beleza, espelho dos mais altos sentimentos de que o coração humano é capaz: o amor que se oferece inteiro; a força de resistir às maiores dores; a fidelidade sem limites e a operosidade incansável; a capacidade de unir a intuição penetrante à palavra que sustenta e conforta.
-
----
-
-## *Catecismo da Igreja Católica* 971 e 2673–2679
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II pela constituição apostólica* Fidei depositum, *de 11 de outubro de 1992; edição típica latina de 1997. Parte I, seção II, cap. 3, art. 9, § 6, n. 971, sobre o culto da santa Virgem; e parte IV, seção I, cap. 2, art. 2, O caminho da oração, nn. 2673–2679, Em comunhão com a santa Mãe de Deus. Traduzido da edição típica latina, sem as notas; a redação original é francesa. Não consta no DH.*
-
-*Autoridade: catecismo promulgado pelo papa como norma segura para o ensino da fé. Não define por si: a sua autoridade é a dos documentos que resume. O n. 971 é quase todo citação de* Lumen gentium *66 e da* Marialis cultus *56 e 42.*
-
-_O culto de Maria pertence à natureza do culto cristão, mas difere essencialmente da adoração; e a oração a Maria tem dois movimentos, louvar a Deus pelo que fez nela e confiar-lhe as nossas súplicas, que a Ave-Maria reúne e o Catecismo comenta frase por frase_
-
-> **Por que entrar.** Os nn. 2676–2677 são o único comentário do magistério à Ave-Maria, frase por frase. A entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte.
->
-> **Por que não.** O n. 971 é um centão da *Lumen gentium* e da *Marialis cultus*, que já entram por extenso, e o comentário à oração é catequese, não doutrina nova.
-
-### N. 971 — O culto da santa Virgem
-
-**971.** Todas as gerações me chamarão bem-aventurada. A piedade da Igreja para com a bem-aventurada Virgem Maria pertence à própria natureza do culto cristão. A bem-aventurada Virgem é com razão honrada pela Igreja com um culto especial. E, de fato, desde os tempos mais antigos a bem-aventurada Virgem é venerada com o título de Mãe de Deus, e sob a sua proteção se refugiam os fiéis, suplicando-lhe em todos os seus perigos e necessidades. … Este culto, … embora seja inteiramente singular, difere essencialmente do culto de adoração, que se presta ao Verbo encarnado, assim como ao Pai e ao Espírito Santo, e favorece-o em sumo grau; ele exprime-se nas festas litúrgicas dedicadas à Mãe de Deus e na oração mariana, como é o santo rosário, resumo de todo o Evangelho.
-
-### Nn. 2673–2675 — Em comunhão com a santa Mãe de Deus
-
-**2673.** Na oração, o Espírito Santo une-nos à pessoa do Filho único, na sua humanidade glorificada. Por ela e nela, a nossa oração filial entra em comunhão, na Igreja, com a Mãe de Jesus.
-
-**2674.** Depois do consentimento que deu na fé à anunciação, e que manteve sem hesitar junto à cruz, a maternidade de Maria estende-se desde então aos irmãos e às irmãs do seu Filho que ainda peregrinam e se encontram entre perigos e angústias. Jesus, o único mediador, é o caminho da nossa oração; Maria, Mãe dele e Mãe nossa, é toda transparente a ele: ela mostra o caminho (*Hodegetria*), é o sinal dele, segundo a iconografia tradicional no Oriente e no Ocidente.
-
-**2675.** Foi a partir desta singular cooperação de Maria com a ação do Espírito Santo que as Igrejas desenvolveram a oração à santa Mãe de Deus, dirigindo-a para a pessoa de Cristo, manifestada nos seus mistérios, como para o seu centro. Nos inúmeros hinos e antífonas em que esta oração se exprime, alternam-se habitualmente dois movimentos: um engrandece o Senhor pelas grandes coisas que fez à sua humilde serva e, por ela, a todos os homens; o outro confia à Mãe de Jesus as súplicas e os louvores dos filhos de Deus, porque ela conhece agora a humanidade que nela o Filho de Deus uniu a si como esposa.
-
-### Nn. 2676–2677 — A Ave-Maria
-
-**2676.** Este duplo movimento da oração a Maria encontrou uma expressão singular na oração da Ave-Maria:
-
-Ave, Maria (alegra-te, Maria). A saudação do anjo Gabriel abre a oração da Ave. É o próprio Deus que, pelo seu anjo, saúda Maria. A nossa oração ousa retomar a saudação a Maria com o olhar que Deus pôs na sua humilde serva, e alegrar-se com a alegria que ele encontra nela.
-
-Cheia de graça, o Senhor é contigo. As duas frases da saudação do anjo esclarecem-se uma à outra. Maria é cheia de graça porque o Senhor está com ela. A graça de que é cumulada é a presença daquele que é a fonte de toda graça. Alegra-te, filha de Jerusalém; o Senhor teu Deus está no meio de ti. Maria, em quem o próprio Senhor vem habitar, é em pessoa a filha de Sião, a Arca da Aliança, o lugar onde reside a glória do Senhor: ela é a morada de Deus com os homens. Cheia de graça, ela é toda dada àquele que vem habitar nela, e que ela vai dar ao mundo.
-
-Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre, Jesus. Depois da saudação do anjo, fazemos nossa a de Isabel. Cheia do Espírito Santo, Isabel é a primeira na longa série das gerações que declaram Maria bem-aventurada: Bem-aventurada aquela que creu. Maria é bendita entre as mulheres porque creu no cumprimento da palavra do Senhor. Abraão, pela sua fé, tornou-se aquele em quem serão abençoadas todas as famílias da terra. Pela sua fé, Maria tornou-se a Mãe dos crentes, graças à qual todas as nações da terra recebem aquele que é a própria bênção de Deus: bendito é o fruto do teu ventre, Jesus.
-
-**2677.** Santa Maria, Mãe de Deus, rogai por nós. Com Isabel, admiramo-nos: Donde me vem que a Mãe do meu Senhor venha a mim? Porque nos dá Jesus, seu Filho, Maria é Mãe de Deus e Mãe nossa; podemos confiar-lhe todos os nossos cuidados e os nossos pedidos; ela ora por nós como orou por si mesma: Faça-se em mim segundo a tua palavra. Confiando-nos à sua oração, entregamo-nos com ela à vontade de Deus: Seja feita a tua vontade.
-
-Rogai por nós, pecadores, agora e na hora da nossa morte. Pedindo a Maria que rogue por nós, reconhecemo-nos pobres pecadores e voltamo-nos para a Mãe de misericórdia, a Toda Santa. Entregamo-nos a ela agora, no dia de hoje da nossa vida. E a nossa confiança alarga-se para lhe entregar desde já a hora da nossa morte. Esteja ela presente então, como esteve na morte do seu Filho na cruz, e na hora da nossa passagem nos receba como nossa Mãe, para nos conduzir ao seu Filho, no paraíso.
-
-### Nn. 2678–2679 — A oração mariana no Ocidente e no Oriente
-
-**2678.** A piedade medieval do Ocidente desenvolveu a oração do rosário, como substituto popular da oração das Horas. No Oriente, a forma litânica, como o *Akáthistos* e a *Paráklesis*, permaneceu mais próxima do ofício coral nas Igrejas bizantinas, enquanto as tradições armênia, copta e siríaca preferiram os hinos e os cânticos populares à Mãe de Deus. Mas a Ave-Maria, os *theotokía*, os hinos de santo Efrém ou de são Gregório de Narek conservam uma tradição de oração que é fundamentalmente a mesma.
-
-**2679.** Maria é a orante perfeita, figura da Igreja. Quando lhe rezamos, aderimos com ela ao desígnio do Pai, que envia o seu Filho para salvar todos os homens. Como o discípulo amado, recebemos no que é nosso a Mãe de Jesus, feita Mãe de todos os viventes. Podemos orar com ela, e orar a ela. A oração da Igreja é como que levada pela oração de Maria, e está unida a ela na esperança.
 
 ---
 

@@ -45,8 +45,8 @@ Treze levantamentos, um por eixo (o eixo 9 em dois arquivos). Cada arquivo traz,
 
 Convém decidi-las uma vez, antes da montagem.
 
-1. **O Catecismo (1992) como fonte.** Duas perguntas distintas. (a) Entra como *trecho*? Parecer dos pesquisadores: só onde diz o que nenhum outro texto diz (listas curtas em cada arquivo — p. ex. nn. 246–248, 309–314, 1021–1022, 1261, 2006–2011, 2267). (b) Vale como «documento magisterial que cita», para o critério 2.3 dos Padres? Disso dependem uns vinte textos patrísticos (Gregório de Nazianzo, Atanásio, Irineu, Máximo, João Damasceno, Inácio…).
-2. **O Catecismo Romano (1566).** Se o de 1992 entrar, merece a mesma consideração; preenche o vazio entre Trento e o século XIX.
+1. **O Catecismo (1992) como fonte.** Duas perguntas distintas. (a) Entra como *trecho*? **Decidido (2026-12-07): não**, em nenhum eixo, inclusive o 11, porque ele mesmo resume o magistério; os 120 trechos saíram. (b) Vale como «documento magisterial que cita», para o critério 2.3 dos Padres? Disso dependem uns vinte textos patrísticos (Gregório de Nazianzo, Atanásio, Irineu, Máximo, João Damasceno, Inácio…).
+2. **O Catecismo Romano (1566).** O editor separou-o do de 1992 (2026-12-07): os 18 trechos continuam em avaliação, um a um; preenche o vazio entre Trento e o século XIX.
 3. **Doutores medievais pelo critério 2.3.** O critério fala de Padres; mas a *Dei Filius* aplica Tomás quase à letra, *Libertas* e *Veritatis splendor* citam a *Summa* sobre a lei natural, Florença toma de Anselmo o *relationis oppositio*, e a Imaculada depende de Escoto. Estender o critério, ou não.
 4. **Clemente Romano e Inácio de Antioquia.** O critério 2.2 exclui-os pelo nome; *Lumen gentium* 20 reproduz 1 Clem 44,2 quase à letra, e *Mysterium fidei*, *Ecclesia de Eucharistia* e o Catecismo citam Inácio literalmente. O critério precisa de retoque, qualquer que seja a decisão.
 5. **Documentos sem original latino ou grego.** Notas e cartas recentes de dicastério (*Gestis verbisque*, *Mater populi fidelis*, *Una caro*, *Samaritanus bonus*, *Dignitas infinita*, o esclarecimento de 1995 sobre o *Filioque*), discursos e catequeses papais em italiano, francês ou alemão. Entram? Traduzidos de que língua?
@@ -55,7 +55,7 @@ Convém decidi-las uma vez, antes da montagem.
 8. **Cânones disciplinares que decidem questão de fé.** Niceia 8 e 19, Latrão II 23, Latrão IV 21 (*Omnis utriusque sexus*), o preâmbulo do *Tametsi*. Sugestão: uma linha nova na tabela 2.5.
 9. **Quiercy e Valence; o *Indiculus*.** Quiercy e Valence devem ter a mesma sorte (nenhum tem confirmação romana; o Catecismo cita Quiercy). Sobre o *Indiculus*, já decidido como fora, há argumento novo: os cap. 5–6 são o único lugar em que sobrevivem fragmentos da *Tractoria* de Zósimo, e Trento VI, cap. 16, cita o cap. 9 quase à letra.
 10. **O apêndice dos símbolos inteiros.** Pedido por seis levantamentos (eixos 2, 4, 6, 7, 9 e 12). O símbolo apostólico não tem hoje lugar no corpus.
-11. **Magistério de interpretação disputada.** *Amoris laetitia* cap. VIII, o novo n. 2267 do Catecismo, as respostas aos *dubia* de 2023. Incluir faz o corpus tomar partido; omitir deixa o leitor sem o texto que ele vai procurar.
+11. **Magistério de interpretação disputada.** *Amoris laetitia* cap. VIII, o novo n. 2267 do Catecismo (como trecho, fora pela decisão 1a), as respostas aos *dubia* de 2023. Incluir faz o corpus tomar partido; omitir deixa o leitor sem o texto que ele vai procurar.
 
 ## 4. Correções já feitas, e a fazer
 

@@ -974,28 +974,6 @@ Franjo Card. Šeper, Prefeito. Jérôme Hamer, O.P., Secretário.
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1127–1129
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 1997. Nn. 1127–1129, do artigo sobre o mistério pascal nos sacramentos da Igreja (secção IV, Os sacramentos da salvação). Não consta no DH. O texto foi redigido em francês; traduz-se aqui da edição típica latina. As notas remetem a Trento VII, cânones 4–6 e 8, e a Tomás de Aquino,* Summa theologiae *III, q. 68, a. 8, de onde vem a frase citada no n. 1128.*
-
-*Autoridade: catecismo aprovado pelo Papa, que o declarou norma segura para o ensino da fé. Não define: expõe e resume a doutrina de Trento e do Vaticano II.*
-
-_A formulação atual da eficácia sacramental: os sacramentos conferem a graça que significam porque neles opera Cristo; agem ex opere operato, pela força da obra salvífica de Cristo, independentemente da santidade do ministro; mas o seu fruto depende das disposições de quem os recebe, e para os que creem são necessários à salvação_
-
-> **Por que entrar.** Os nn. 1127–1129 são a formulação atual mais limpa da eficácia sacramental e da necessidade dos sacramentos. Depende da decisão geral sobre o Catecismo, que ainda não está tomada.
->
-> **Por que não.** O projeto traduz as fontes que o Catecismo resume, e aqui elas estão todas no corpus (Trento VII, *Mediator Dei*, *Sacrosanctum Concilium* 59); incluí-lo em todas as partes duplicaria o corpus.
-
-**1127.** Os sacramentos, celebrados dignamente na fé, conferem a graça que significam. São eficazes porque neles opera o próprio Cristo: é ele quem batiza, é ele quem age nos seus sacramentos para comunicar a graça que o sacramento significa. O Pai ouve sempre a oração da Igreja do seu Filho, a qual, na epiclese de cada sacramento, exprime a sua fé no poder do Espírito. Assim como o fogo transforma em si tudo o que toca, assim o Espírito Santo transforma em vida divina o que se submete ao seu poder.
-
-**1128.** É este o sentido da afirmação da Igreja: os sacramentos agem *ex opere operato*, isto é, pelo próprio fato de a ação ser realizada; quer dizer, pela força da obra salvífica de Cristo, realizada uma vez por todas. Daqui se segue que o sacramento não se realiza pela justiça do homem que o dá ou que o recebe, mas pelo poder de Deus. Desde que um sacramento é celebrado segundo a intenção da Igreja, o poder de Cristo e do seu Espírito age nele e por meio dele, independentemente da santidade pessoal do ministro. Contudo, os frutos dos sacramentos dependem também das disposições de quem os recebe.
-
-**1129.** A Igreja afirma que, para os que creem, os sacramentos da Nova Aliança são necessários à salvação. A graça sacramental é a graça do Espírito Santo, dada por Cristo e própria de cada sacramento. O Espírito cura e transforma os que o recebem, conformando-os ao Filho de Deus. O fruto da vida sacramental é que o Espírito de adoção deifique os fiéis, unindo-os vitalmente ao Filho único, o Salvador.
-
----
-
 ## Francisco, *Desiderio desideravi*, nn. 2–13
 
 <!-- ordem: 2022 -->
@@ -7420,60 +7398,6 @@ Há além disso a razão de ordem pastoral. Se é verdade que, em razão das cir
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1440–1449 e 1461–1467
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 1997. Nn. 1440–1449 e 1461–1467, do artigo sobre o sacramento da penitência e da reconciliação (a fonte, a história e a forma do sacramento, e o ministro), sem as notas e sem os subtítulos; os nn. 1450–1460 (os atos do penitente) ficam de fora. O n. 1449 cita a fórmula da absolvição, e o n. 1467, o Código de 1983. Não consta no DH. O texto foi redigido em francês; traduz-se aqui da edição típica latina.*
-
-*Autoridade: catecismo aprovado pelo Papa, que o declarou norma segura para o ensino da fé. Não define: expõe a doutrina de Trento e do Vaticano II.*
-
-_Só Deus perdoa os pecados, e a reconciliação com Deus é inseparável da reconciliação com a Igreja; a estrutura fundamental do sacramento permanece através das mudanças da disciplina (pública, privada); o ministro é servo do perdão de Deus, e o sigilo sacramental não admite exceção_
-
-> **Por que entrar.** Os nn. 1447–1448 são o único texto magisterial que conta a história da penitência (pública, tarifada, privada) e diz o que permaneceu; e o n. 1467 é a formulação mais autorizada sobre o sigilo.
->
-> **Por que não.** O Catecismo é compêndio, e não fonte; e depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita, ainda não tomada. Recorte mínimo, se o trecho for reduzido: os nn. 1447–1448 e 1467.
-
-**1440.** O pecado é primariamente ofensa a Deus, ruptura da comunhão com ele. Ao mesmo tempo, causa dano à comunhão da Igreja. Por isso, a conversão traz ao mesmo tempo o perdão de Deus e a reconciliação com a Igreja, o que o sacramento da Penitência e da Reconciliação exprime e realiza liturgicamente.
-
-**1441.** Só Deus perdoa os pecados. Porque Jesus é o Filho de Deus, diz de si mesmo: «O Filho do homem tem poder na terra de perdoar os pecados» (Mc 2,10), e ele mesmo exerce este poder divino: «Teus pecados são perdoados» (Mc 2,5). Mais: ele, em virtude da sua autoridade divina, confere este poder aos homens, para que o exerçam em nome dele.
-
-**1442.** Cristo quis que a sua Igreja inteira, na sua oração, na sua vida e nas suas ações, fosse sinal e instrumento do perdão e da reconciliação que ele nos adquiriu ao preço do seu sangue. Confiou, porém, o exercício do poder de absolvição ao ministério apostólico. Este recebeu o «ministério da reconciliação» (2Cor 5,18). O Apóstolo é enviado em nome de Cristo, e o próprio Deus, por meio dele, exorta e pede: «Reconciliai-vos com Deus» (2Cor 5,20).
-
-**1443.** Jesus, no tempo da sua vida pública, não só perdoou pecados, mas também manifestou o efeito deste perdão: reintegrou na comunidade do povo de Deus os pecadores a quem concedia a remissão, comunidade da qual o pecado os afastara ou até excluíra. É sinal manifesto disso que Jesus admitiu os pecadores à sua mesa, e até se sentou à mesa deles, gesto que, de modo comovente, exprime ao mesmo tempo o perdão de Deus e o retorno ao seio do povo de Deus.
-
-**1444.** O Senhor, fazendo os Apóstolos participantes do seu próprio poder de perdoar os pecados, dá-lhes também a autoridade de reconciliar os pecadores com a Igreja. Esta dimensão eclesial do ofício deles exprime-se sobretudo nas solenes palavras de Cristo a Pedro: «A ti darei as chaves do Reino dos céus; e tudo o que ligares sobre a terra será ligado nos céus, e tudo o que desligares sobre a terra será desligado nos céus» (Mt 16,19). «Consta que o ofício de ligar e desligar, que foi dado a Pedro, foi atribuído também ao colégio dos Apóstolos unido à sua cabeça (cf. Mt 18,18; 28,16–20)».
-
-**1445.** As palavras ligar e desligar significam: aquele que excluirdes da vossa comunhão será excluído da comunhão com Deus; aquele que de novo receberdes na vossa comunhão, Deus o receberá também na sua. A reconciliação com a Igreja é inseparável da reconciliação com Deus.
-
-**1446.** Cristo instituiu este sacramento da Penitência para todos os membros pecadores da sua Igreja, primeiramente para aqueles que, depois do batismo, caíram em pecado grave e assim perderam a graça batismal e feriram a comunhão eclesial. A estes o sacramento da Penitência oferece nova possibilidade de se converterem e de reencontrarem a graça da justificação. Os Padres da Igreja apresentam este sacramento como «a segunda tábua depois do naufrágio da graça perdida».
-
-**1447.** No decurso dos séculos, a forma concreta segundo a qual a Igreja exerceu este poder recebido do Senhor variou muito. Nos primeiros séculos, a reconciliação dos cristãos que depois do batismo haviam cometido pecados particularmente graves (por exemplo, a idolatria, o homicídio ou o adultério) estava ligada a uma disciplina muito estrita, segundo a qual os penitentes deviam fazer penitência pública pelos seus pecados, por vezes durante muitos anos, antes de receberem a reconciliação. A esta «ordem dos penitentes» (que dizia respeito apenas a certos pecados graves) só raramente se era admitido, e, em algumas regiões, uma só vez na vida. Durante o século VII, os missionários irlandeses, inspirados na tradição monástica oriental, levaram à Europa continental a prática da penitência «privada», que não exige a realização pública e prolongada de obras penitenciais antes de se receber a reconciliação com a Igreja. Desde então o sacramento realiza-se de modo mais reservado, entre o penitente e o sacerdote. Esta nova prática previa a possibilidade de repetição, e assim abria o caminho à frequência regular deste sacramento. Permitia abranger numa só celebração sacramental a remissão dos pecados graves e dos pecados veniais. Nas suas grandes linhas, esta é a forma de penitência que a Igreja pratica até os nossos dias.
-
-**1448.** Através das mudanças que a disciplina e a celebração deste sacramento experimentaram no decurso dos séculos, percebe-se a mesma estrutura fundamental. Ela implica dois elementos igualmente essenciais: de um lado, os atos do homem que se converte sob a ação do Espírito Santo, isto é, a contrição, a confissão e a satisfação; de outro, a ação de Deus por meio da intervenção da Igreja. A Igreja, que por meio do bispo e dos seus presbíteros concede a remissão dos pecados em nome de Jesus Cristo e determina o modo da satisfação, também reza pelo pecador e faz penitência com ele. Assim o pecador é curado e restituído à comunhão eclesial.
-
-**1449.** A fórmula de absolvição de que usa a Igreja latina exprime os elementos essenciais deste sacramento: o Pai das misericórdias é a fonte de toda remissão. Ele realiza a reconciliação dos pecadores pela Páscoa do seu Filho e pelo dom do Espírito, pela oração e pelo ministério da Igreja:
-
-«Deus, Pai de misericórdias, que pela morte e ressurreição do seu Filho reconciliou consigo o mundo e derramou o Espírito Santo para a remissão dos pecados, te conceda, pelo ministério da Igreja, o perdão e a paz. E eu te absolvo dos teus pecados em nome do Pai, e do Filho, e do Espírito Santo».
-
-…
-
-**1461.** Porque Cristo confiou aos seus Apóstolos o ministério da Reconciliação, os bispos, sucessores deles, e os presbíteros, colaboradores dos bispos, continuam a exercer este ministério. Com efeito, os bispos e os presbíteros, em virtude do sacramento da Ordem, têm o poder de remitir todos os pecados «em nome do Pai e do Filho e do Espírito Santo».
-
-**1462.** A absolvição dos pecados reconcilia com Deus, mas também com a Igreja. O bispo, portanto, cabeça visível da Igreja particular, é, desde os tempos antigos, com justa razão considerado aquele que principalmente tem o poder e o ministério da reconciliação: ele é o moderador da disciplina penitencial. Os presbíteros, seus colaboradores, exercem-no na medida em que tenham recebido a faculdade, seja do seu bispo (ou do superior religioso), seja do Romano Pontífice, por direito da Igreja.
-
-**1463.** Certos pecados especialmente graves são punidos com a excomunhão, a pena eclesiástica mais severa de todas, que impede a recepção dos sacramentos e o exercício de certos atos eclesiásticos, e cuja absolvição, por conseguinte, não pode ser concedida, segundo o direito da Igreja, senão pelo Romano Pontífice, pelo bispo do lugar ou pelos sacerdotes a quem eles tenham conferido a autoridade. Em caso de perigo de morte, qualquer sacerdote, ainda que privado da faculdade de ouvir confissões, pode absolver de todo pecado e de toda excomunhão.
-
-**1464.** Os sacerdotes devem exortar os fiéis a aproximar-se do sacramento da Penitência e devem mostrar-se prontos a celebrar este sacramento todas as vezes que os cristãos razoavelmente o peçam.
-
-**1465.** O sacerdote, ao celebrar o sacramento da Penitência, cumpre o ministério do bom Pastor que busca a ovelha perdida, o do bom Samaritano que cura as feridas, o do Pai que espera o filho pródigo e o acolhe na sua volta, o do juiz justo que não faz acepção de pessoas e cujo juízo é ao mesmo tempo justo e misericordioso. Numa palavra, o sacerdote é sinal e instrumento do amor misericordioso de Deus para com o pecador.
-
-**1466.** O confessor não é senhor, mas ministro do perdão de Deus. O ministro deste sacramento deve unir-se à intenção e à caridade de Cristo. Deve ter comprovado conhecimento dos costumes cristãos, experiência das coisas humanas, respeito e suavidade para com aquele que caiu; deve amar a verdade, ser fiel ao Magistério da Igreja e conduzir pacientemente o penitente à cura e à plena maturidade. Deve rezar e fazer penitência por ele, confiando-o à misericórdia do Senhor.
-
-**1467.** Considerados a santidade e a grandeza deste ministério e o respeito devido às pessoas, a Igreja declara que todos os sacerdotes que ouvem confissões estão obrigados ao segredo absoluto sobre os pecados que os seus penitentes lhes tenham confessado, sob penas severíssimas. Nem podem fazer uso dos conhecimentos que a confissão lhes tenha dado sobre a vida dos penitentes. Este segredo, que não admite exceções, chama-se «sigilo sacramental», porque aquilo que o penitente manifestou ao sacerdote permanece «selado» pelo sacramento.
-
----
-
 ## João Paulo II, *Misericordia Dei*, proêmio e nn. 1, 3–4 e 7
 
 <!-- ordem: 2002 -->
@@ -8168,52 +8092,6 @@ _A definição da indulgência; parcial e plenária; a aplicação aos defuntos;
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1471–1479
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 1997. Nn. 1471–1479, do artigo sobre o sacramento da penitência e da reconciliação (secção X, As indulgências), com os subtítulos do próprio Catecismo; sem as notas. Os nn. 1471, 1474 e 1476–1477 citam à letra a* Indulgentiarum doctrina *(normas 1–2 e n. 5) e o Código de 1983, cân. 994. Não consta no DH. O texto foi redigido em francês; traduz-se aqui da edição típica latina.*
-
-*Autoridade: catecismo aprovado pelo Papa, que o declarou norma segura para o ensino da fé. Não define: resume a doutrina da* Indulgentiarum doctrina.
-
-_A indulgência ligada ao sacramento da penitência: a sua definição, a dupla consequência do pecado, a pena temporal entendida como fruto da própria natureza do pecado, e não como vingança de Deus, e a comunhão dos santos, que permite ao pecador purificar-se mais depressa_
-
-> **Por que entrar.** O n. 1472 explica a pena temporal não como vingança infligida por Deus de fora, mas como consequência que decorre da própria natureza do pecado, matiz que os textos antigos não têm; e o conjunto é a síntese mais breve da doutrina.
->
-> **Por que não.** No mais, resume a *Indulgentiarum doctrina*, que entra, e cita-a à letra; e depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita.
-
-**1471.** A doutrina e a prática das indulgências na Igreja estão estreitamente ligadas aos efeitos do sacramento da penitência.
-
-### O que são as indulgências?
-
-«A indulgência é a remissão, diante de Deus, da pena temporal pelos pecados já apagados quanto à culpa, que o fiel devidamente disposto, e em certas e determinadas condições, alcança por meio da Igreja, a qual, como ministra da redenção, dispensa e aplica com autoridade o tesouro das satisfações de Cristo e dos santos.»
-
-«A indulgência é parcial ou plenária, conforme livra em parte ou no todo da pena temporal devida pelos pecados.» «Qualquer fiel pode alcançar indulgências […] para si mesmo, ou aplicá-las aos defuntos.»
-
-### As penas do pecado
-
-**1472.** Para entender esta doutrina e esta prática da Igreja, é preciso ver que o pecado tem uma dupla consequência. O pecado grave priva-nos da comunhão com Deus, e por isso nos torna incapazes da vida eterna, cuja privação se chama «pena eterna» do pecado. Por outro lado, todo pecado, mesmo venial, traz consigo um apego doentio às criaturas, que precisa de purificação, seja aqui na terra, seja depois da morte, no estado que se chama purgatório. Esta purificação livra daquilo que se chama «pena temporal» do pecado. Estas duas penas não devem ser concebidas como uma espécie de vingança infligida por Deus de fora, mas antes como decorrentes da própria natureza do pecado. Uma conversão que procede de uma caridade fervorosa pode chegar à total purificação do pecador, de modo que não subsista pena alguma.
-
-**1473.** O perdão do pecado e a restauração da comunhão com Deus trazem consigo a remissão das penas eternas do pecado. Mas as penas temporais do pecado permanecem. O cristão, suportando com paciência os sofrimentos e as provações de todo gênero e, chegado o dia, encarando a morte com ânimo sereno, deve esforçar-se por aceitar como graça estas penas temporais do pecado; pelas obras de misericórdia e de caridade, e também pela oração e pelas diversas práticas de penitência, deve aplicar-se a despojar-se plenamente do «homem velho» e a revestir-se do «homem novo».
-
-### Na comunhão dos santos
-
-**1474.** O cristão que procura purificar-se do seu pecado e santificar-se com o auxílio da graça de Deus não se encontra sozinho. «A vida de cada um dos filhos de Deus, em Cristo e por Cristo, une-se por um vínculo admirável com a vida de todos os irmãos cristãos, na unidade sobrenatural do Corpo místico de Cristo, como numa só pessoa mística.»
-
-**1475.** Na comunhão dos santos, «há, sem dúvida, entre os fiéis — os que já gozam da pátria celeste, os que expiam as suas faltas no purgatório e os que ainda peregrinam na terra — um vínculo perene de caridade e um abundante intercâmbio de todos os bens». Neste admirável intercâmbio, a santidade de um aproveita aos outros muito mais do que o dano que o pecado de um pôde causar aos outros. Assim, o recurso à comunhão dos santos permite ao pecador contrito purificar-se mais depressa e mais eficazmente das penas do pecado.
-
-**1476.** A estes bens espirituais da comunhão dos santos chamamos também tesouro da Igreja, «o qual não é como uma soma de bens, à maneira das riquezas materiais que se acumulam ao longo dos séculos, mas é o preço infinito e inesgotável que têm diante de Deus as expiações e os méritos de Cristo Senhor, oferecidos para que a humanidade inteira seja libertada do pecado e chegue à comunhão com o Pai; é o próprio Cristo Redentor, em quem estão e têm vigor as satisfações e os méritos da sua redenção».
-
-**1477.** «Pertence, além disso, a este tesouro também o preço verdadeiramente imenso, incomensurável e sempre novo que têm diante de Deus as orações e as boas obras da bem-aventurada Virgem Maria e de todos os santos, que, seguindo pela graça dele os passos de Cristo Senhor, se santificaram a si mesmos e levaram a termo a obra recebida do Pai; de tal modo que, operando a própria salvação, contribuíram também para a salvação dos seus irmãos na unidade do Corpo místico.»
-
-### Alcançar de Deus a indulgência por meio da Igreja
-
-**1478.** A indulgência obtém-se por meio da Igreja, que, em virtude do poder de ligar e desligar que lhe foi concedido por Jesus Cristo, intervém em favor de um cristão e lhe abre o tesouro dos méritos de Cristo e dos santos, para obter do Pai das misericórdias a remissão das penas temporais que os seus pecados merecem. Assim a Igreja não quer só vir em auxílio deste cristão, mas também estimulá-lo a obras de piedade, de penitência e de caridade.
-
-**1479.** Como os fiéis defuntos que estão no caminho da purificação também são membros da mesma comunhão dos santos, podemos ajudá-los, entre outras coisas, alcançando indulgências por eles, para que sejam livres das penas temporais devidas pelos seus pecados.
-
----
-
 ## João Paulo II, *Incarnationis mysterium*, nn. 9–10
 
 <!-- ordem: 1998 -->
@@ -8639,62 +8517,6 @@ Para julgar da gravidade da doença, basta que se tenha um juízo prudente ou pr
 **15.** O sacerdote chamado para junto de um enfermo que já morreu reze a Deus por ele, para que o absolva dos pecados e o admita, na sua clemência, no seu reino; mas não lhe administre a unção. Se, porém, duvidar de que o enfermo esteja realmente morto, ministre-lhe este sacramento sob condição.
 
 Não se confira a unção dos enfermos aos que perseveram obstinadamente em pecado grave manifesto.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 1511–1523
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II em 11 de outubro de 1992; edição típica latina de 1997. Nn. 1511–1523, do artigo sobre a unção dos enfermos: o sacramento dos enfermos; quem o recebe e quem o confere; a celebração; os efeitos. Não consta no DH. O texto foi redigido em francês; traduz-se aqui da edição típica latina. As citações vêm de Trento (n. 1511), da* Sacram unctionem infirmorum *(n. 1513), da* Sacrosanctum Concilium *73 (n. 1514), de Tiago 5,15 (n. 1520) e da* Lumen gentium *11 (n. 1522).*
-
-*Autoridade: catecismo aprovado pelo Papa, que o declarou norma segura para o ensino da fé. Não define: expõe e resume a doutrina de Trento, do Vaticano II e do ritual de 1972.*
-
-_A unção é um dos sete sacramentos, destinado aos que a doença ou a velhice põem em perigo; só os sacerdotes a conferem; e os seus efeitos são o dom do Espírito que conforta, a união à paixão de Cristo, uma graça para toda a Igreja e a preparação para a última passagem_
-
-> **Por que entrar.** Os nn. 1520–1523 são a exposição mais ordenada dos efeitos do sacramento, que em Trento estão comprimidos num só período.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, ainda por tomar: como fonte própria ou só como índice das fontes, que aqui estão todas no corpus (Trento, *Sacrosanctum Concilium*, *Lumen gentium*, Paulo VI, o ritual).
-
-### O sacramento dos enfermos
-
-**1511.** A Igreja crê e confessa que, entre os sete sacramentos, há um sacramento especialmente destinado a confortar os que são provados pela doença: a unção dos enfermos.
-
-Esta sagrada unção dos enfermos foi instituída por Cristo nosso Senhor como verdadeiro e próprio sacramento do Novo Testamento, insinuado em Marcos, mas recomendado aos fiéis e promulgado por Tiago, apóstolo e irmão do Senhor.
-
-**1512.** Na tradição litúrgica, tanto no Oriente como no Ocidente, há desde a antiguidade testemunhos de unções de enfermos feitas com óleo bento. No decurso dos séculos, a unção dos enfermos foi conferida, de modo cada vez mais exclusivo, aos que se encontravam no extremo perigo da vida. Por isso recebeu o nome de extrema-unção. Apesar dessa evolução, a liturgia nunca deixou de pedir ao Senhor que o doente recuperasse a saúde, se isso conviesse à sua salvação.
-
-**1513.** A constituição apostólica *Sacram unctionem infirmorum*, de 30 de novembro de 1972, seguindo o concílio Vaticano II, estabeleceu que de agora em diante se observe no rito romano o seguinte:
-
-O sacramento da unção dos enfermos confere-se aos que estão perigosamente doentes, ungindo-os na fronte e nas mãos com óleo de oliveira ou, conforme a conveniência, com outro óleo de plantas, devidamente bento, e proferindo uma só vez estas palavras: Por esta santa unção e pela sua piíssima misericórdia, o Senhor te ajude com a graça do Espírito Santo, para que, liberto dos pecados, te salve e, propício, te alivie.
-
-### Quem recebe e quem confere este sacramento
-
-**1514.** A unção dos enfermos não é sacramento só daqueles que se encontram no extremo perigo da vida. Por isso, o tempo oportuno para recebê-la já certamente chegou quando o fiel começa a estar em perigo de morte por doença ou por velhice.
-
-**1515.** Se o doente que recebeu a unção recupera a saúde, pode receber de novo este sacramento, caso sobrevenha outra doença grave. Persistindo a mesma doença, este sacramento pode repetir-se, se a doença se agravar. É conveniente receber a unção dos enfermos antes de uma operação cirúrgica de certa importância. O mesmo vale para as pessoas de idade avançada cuja fragilidade se acentua.
-
-**1516.** Só os sacerdotes (bispos e presbíteros) são ministros da unção dos enfermos. É dever dos pastores instruir os fiéis sobre os benefícios deste sacramento. Os fiéis exortem os doentes a chamar o sacerdote para receberem este sacramento. Os doentes preparem-se para recebê-lo com boas disposições, com a ajuda do seu pastor e de toda a comunidade eclesial, que é convidada a rodear os doentes, de modo muito particular, com as suas orações e os seus cuidados fraternos.
-
-### Como se celebra este sacramento
-
-**1517.** A unção dos enfermos, como todos os sacramentos, é uma celebração litúrgica e comunitária, quer tenha lugar em família, quer no hospital, quer na igreja, para um só doente ou para um grupo inteiro de doentes. É muito conveniente que seja celebrada dentro da eucaristia, memorial da Páscoa do Senhor. Se as circunstâncias o aconselharem, a celebração do sacramento pode ser precedida pelo sacramento da penitência e seguida pelo da eucaristia. A eucaristia, enquanto sacramento da Páscoa de Cristo, deveria ser sempre o último sacramento da peregrinação terrena, o viático para a passagem à vida eterna.
-
-**1518.** A palavra e o sacramento formam uma unidade inseparável. A liturgia da palavra, precedida pelo ato penitencial, abre a celebração. As palavras de Cristo e o testemunho dos apóstolos despertam a fé do doente e da comunidade, para pedirem ao Senhor a força do seu Espírito.
-
-**1519.** A celebração do sacramento compreende principalmente os elementos seguintes: os presbíteros da Igreja impõem em silêncio as mãos sobre os doentes; oram sobre os doentes na fé da Igreja — esta é a epiclese própria deste sacramento —; depois fazem a unção com o óleo bento, se possível, pelo bispo.
-
-Estas ações litúrgicas indicam que graça este sacramento confere aos doentes.
-
-### Os efeitos da celebração deste sacramento
-
-**1520.** *Um dom particular do Espírito Santo.* A primeira graça deste sacramento é uma graça de conforto, de paz e de ânimo para vencer as dificuldades próprias do estado de doença grave ou da fragilidade da velhice. Esta graça é um dom do Espírito Santo, que renova a confiança e a fé em Deus e fortalece contra as tentações do maligno, isto é, contra a tentação do desânimo e da angústia diante da morte. Esta assistência do Senhor, pela força do seu Espírito, quer levar o doente à cura da alma, mas também à do corpo, se tal for a vontade de Deus. Além disso, se tiver cometido pecados, eles lhe serão perdoados.
-
-**1521.** *A união à paixão de Cristo.* Pela graça deste sacramento, o doente recebe a força e o dom de se unir mais intimamente à paixão de Cristo: é de certo modo consagrado para dar fruto pela configuração com a paixão redentora do Salvador. O sofrimento, consequência do pecado original, recebe um sentido novo: torna-se participação na obra salvífica de Jesus.
-
-**1522.** *Uma graça eclesial.* Os fiéis que recebem este sacramento, associando-se livremente à paixão e à morte de Cristo, contribuem para o bem do povo de Deus. A Igreja, celebrando este sacramento na comunhão dos santos, intercede pelo bem do doente. E o doente, por sua vez, pela graça deste sacramento, contribui para a santificação da Igreja e para o bem de todos os homens, pelos quais a Igreja sofre e se oferece a Deus Pai por Cristo.
-
-**1523.** *Uma preparação para a última passagem.* Se o sacramento da unção dos enfermos se confere a todos os que sofrem doenças e enfermidades graves, com mais razão se confere aos que estão postos no termo da vida, de modo que foi também chamado sacramento dos que partem. A unção dos enfermos completa a nossa conformação com a morte e a ressurreição de Cristo, que o batismo tinha começado. Completa as santas unções que marcam toda a vida cristã: a do batismo tinha selado em nós a vida nova; a da confirmação tinha-nos fortalecido para o combate desta vida. Esta última unção fortifica o fim da nossa vida como com uma defesa sólida para os últimos combates antes da entrada na casa do Pai.
 
 ---
 
@@ -10001,66 +9823,6 @@ A verdade do presbítero, tal como se tira da palavra de Deus (isto é, do próp
 Neste sentido escreveram os padres sinodais: «Enquanto representa Cristo cabeça, pastor e esposo da Igreja, o sacerdote é posto não só na Igreja, mas também diante da Igreja. O sacerdócio, juntamente com a palavra de Deus e os sinais sacramentais a que serve, pertence aos elementos constitutivos da Igreja. O ministério do presbítero é inteiramente para a Igreja e para a promoção do exercício do sacerdócio comum de todo o povo de Deus, e está ordenado não só à Igreja particular, mas também à Igreja universal, em comunhão com o bispo, com Pedro e sob Pedro. Pelo sacerdócio do bispo, o sacerdócio de segunda ordem une-se à constituição apostólica da Igreja. Por isso o sacerdote, como os apóstolos, desempenha o ofício de embaixador de Cristo. É sobre este fundamento que se apoia o ânimo missionário de todo sacerdote».
 
 O ministério ordenado começa, pois, com a própria Igreja e, nos bispos e também nos presbíteros, em relação e comunhão com eles, refere-se de modo peculiar ao ministério primordial dos apóstolos, em cuja «sucessão» são realmente chamados, ainda que isso se realize por outras formas.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 1546–1554 e 1581–1584
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, edição típica latina de 1997, nn. 1546–1553 (o sacerdócio ministerial), 1554 (os três graus) e 1581–1584 (o caráter indelével), sem as notas. Fica de fora a exposição de cada grau (nn. 1555–1580). Original latino. DH não se aplica.*
-
-*Autoridade: exposição sistemática da fé, promulgada por João Paulo II em 1992 (constituição apostólica* Fidei depositum*) e, na edição típica latina, em 1997. Não é por si mesma um ato de definição: recolhe a doutrina de documentos anteriores, aqui sobretudo o Vaticano II.*
-
-_O sacerdócio ministerial difere do sacerdócio comum dos fiéis em essência, e não só em grau; o ordenado age na pessoa de Cristo cabeça e em nome de toda a Igreja; a ordem imprime um caráter indelével e se dá em três graus, dos quais só o episcopado e o presbiterato são sacerdócio no sentido próprio_
-
-> **Por que entrar.** O n. 1554 tira a consequência de *Lumen gentium* 28–29 para a palavra *sacerdos* (só bispos e presbíteros), e o n. 1581, na redação da edição típica de 1997, é a base da *Omnium in mentem*.
->
-> **Por que não.** Depende da regra geral sobre o Catecismo (fonte ou documento que cita), ainda por decidir pelo editor; os textos de base já estão no Vaticano II.
-
-### O sacerdócio ministerial (nn. 1546–1553)
-
-**1546.** Cristo, sumo sacerdote e único mediador, fez da Igreja um reino de sacerdotes para Deus, seu Pai. Toda a comunidade dos fiéis, como tal, é sacerdotal. Os fiéis exercem o seu sacerdócio batismal pela participação, cada um segundo a sua própria vocação, na missão de Cristo, sacerdote, profeta e rei. Pelos sacramentos do batismo e da confirmação, os fiéis são «consagrados […] para serem sacerdócio santo».
-
-**1547.** O sacerdócio ministerial ou hierárquico dos bispos e presbíteros e o sacerdócio comum de todos os fiéis, embora «um […] e outro, cada um a seu modo peculiar, participem do único sacerdócio de Cristo», diferem contudo em essência, embora «se ordenem um ao outro». Em que sentido? Enquanto o sacerdócio comum dos fiéis se realiza pelo crescimento da graça batismal, da vida de fé, esperança e caridade, da vida segundo o Espírito, o sacerdócio ministerial está a serviço do sacerdócio comum, refere-se ao crescimento da graça batismal de todos os cristãos. É um dos meios pelos quais Cristo não cessa de edificar e conduzir a sua Igreja. Por isso se transmite por um sacramento próprio, o sacramento da ordem.
-
-*Na pessoa de Cristo cabeça…*
-
-**1548.** No serviço eclesial do ministro ordenado, o próprio Cristo está presente à sua Igreja, como cabeça do seu corpo, pastor do seu rebanho, sumo sacerdote do sacrifício redentor, mestre da verdade. É isto que a Igreja exprime ao afirmar que o sacerdote, em virtude do sacramento da ordem, age na pessoa de Cristo cabeça:
-
-«O mesmo sacerdote é, pois, Cristo Jesus, cuja pessoa sagrada o seu ministro representa. Este, em razão da consagração sacerdotal que recebeu, é assemelhado ao sumo sacerdote e goza do poder de agir pela virtude e na pessoa do próprio Cristo».
-
-«Cristo, com efeito, é a fonte de todo o sacerdócio: o sacerdote da lei antiga era figura dele; o sacerdote da nova lei age na pessoa dele».
-
-**1549.** Pelo ministério ordenado, sobretudo dos bispos e presbíteros, a presença de Cristo, como cabeça da Igreja, torna-se visível na comunidade dos crentes. Segundo a bela expressão de santo Inácio de Antioquia, o bispo é *typos tou Patrós*, como imagem viva de Deus Pai.
-
-**1550.** Esta presença de Cristo no ministro não deve ser entendida como se ele estivesse protegido contra todas as fraquezas humanas, contra o espírito de domínio, contra os erros, até contra o pecado. A força do Espírito Santo não dá a mesma garantia a todos os atos do ministro. Enquanto nos sacramentos se dá esta garantia, de modo que o próprio pecado do ministro não pode impedir o fruto da graça, há muitos outros atos em que a marca humana do ministro deixa vestígios que nem sempre são sinal de fidelidade ao Evangelho, e que, por conseguinte, podem prejudicar a fecundidade apostólica da Igreja.
-
-**1551.** Este sacerdócio é ministerial. «O encargo […] que o Senhor confiou aos pastores do seu povo é um verdadeiro serviço». Refere-se plenamente a Cristo e aos homens. Depende plenamente de Cristo e do seu único sacerdócio, e foi instituído em favor dos homens e da comunidade da Igreja. O sacramento da ordem comunica um «poder sagrado», que não é outro senão o de Cristo. O exercício dessa autoridade deve, pois, medir-se pelo modelo de Cristo, que por amor se fez o último e o servo de todos. «Com razão o Senhor disse que o cuidado do rebanho é prova de amor para com ele».
-
-*… «em nome de toda a Igreja»*
-
-**1552.** O sacerdócio ministerial não tem somente o múnus de representar Cristo, cabeça da Igreja, diante da assembleia dos fiéis; age também em nome de toda a Igreja, quando apresenta a Deus a oração da Igreja e sobretudo quando oferece o sacrifício eucarístico.
-
-**1553.** «Em nome de toda a Igreja» não significa que os sacerdotes sejam delegados da comunidade. A oração e a oblação da Igreja são inseparáveis da oração e da oblação de Cristo, sua cabeça. É sempre o culto de Cristo na sua Igreja e por ela. Toda a Igreja, corpo de Cristo, ora e se oferece «por ele, com ele e nele», na unidade do Espírito Santo, a Deus Pai. O corpo inteiro, cabeça e membros, ora e se oferece, e por isso aqueles que, no corpo, são especialmente os seus ministros são chamados ministros não só de Cristo, mas também da Igreja. Porque o sacerdócio ministerial representa Cristo, pode representar a Igreja.
-
-### Os três graus do sacramento da ordem (n. 1554)
-
-**1554.** «O ministério eclesiástico, divinamente instituído, é exercido em diversas ordens por aqueles que desde a antiguidade se chamam bispos, presbíteros e diáconos». A doutrina católica, expressa na liturgia, no magistério e na prática constante da Igreja, reconhece que há dois graus de participação ministerial no sacerdócio de Cristo: o episcopado e o presbiterado. O diaconado destina-se a ajudá-los e a servi-los. Por isso a palavra *sacerdote* designa, no uso de hoje, os bispos e os presbíteros, mas não os diáconos. Contudo, a doutrina católica ensina que os graus de participação sacerdotal (o episcopado e o presbiterado) e o grau de serviço (o diaconado) se conferem todos os três por um ato sacramental que se chama «ordenação», isto é, pelo sacramento da ordem:
-
-«Todos respeitem os diáconos como a Jesus Cristo, e também o bispo, que é figura do Pai, e os presbíteros como o senado de Deus e o conselho dos apóstolos. Sem eles não se pode falar de Igreja».
-
-### O caráter indelével (nn. 1581–1584)
-
-**1581.** Este sacramento configura o ordenando a Cristo por uma graça especial do Espírito Santo, para que seja instrumento de Cristo em favor da sua Igreja. Pela ordenação recebe-se a capacidade de agir como enviado de Cristo, cabeça da Igreja, no seu tríplice múnus de sacerdote, profeta e rei.
-
-**1582.** Como no batismo e na confirmação, esta participação no múnus de Cristo é dada uma vez para sempre. O sacramento da ordem confere também ele um caráter espiritual indelével e não pode ser repetido nem conferido por tempo limitado.
-
-**1583.** O validamente ordenado pode, certamente, por motivos graves, ser dispensado das obrigações e dos encargos ligados à ordenação, ou ser proibido de os exercer, mas não pode, em sentido estrito, tornar-se de novo leigo, porque o caráter impresso pela ordenação permanece para sempre. A vocação e a missão recebidas no dia da sua ordenação o assinalam de modo permanente.
-
-**1584.** Porque é Cristo quem, em última instância, age e opera a salvação pelo ministro ordenado, a indignidade deste não impede que Cristo aja. Santo Agostinho o afirma com firmeza:
-
-«O ministro soberbo conta-se com o diabo; mas não se contamina o dom de Cristo, que por ele flui puro, que por ele passa limpo e chega à terra fértil. […] A virtude espiritual do sacramento é, com efeito, como a luz: é recebida pura por aqueles que são iluminados e, ainda que passe por impuros, não se mancha».
 
 ---
 
@@ -11545,76 +11307,6 @@ Do mesmo modo, o respeito devido ao sacramento do matrimônio, aos próprios cô
 Agindo desta maneira, a Igreja professa a sua fidelidade a Cristo e à sua verdade; ao mesmo tempo comporta-se com ânimo materno para com estes seus filhos, especialmente os que, sem culpa sua, foram abandonados pelo cônjuge legítimo.
 
 Com firme confiança, a Igreja crê que também os que se afastaram do mandamento do Senhor e ainda vivem neste estado poderão obter de Deus a graça da conversão e da salvação, se perseverarem na oração, na penitência e na caridade.
-
----
-
-## Catecismo da Igreja Católica, nn. 1601, 1623, 1638–1640 e 1644–1651
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (texto típico latino de 1997). Seleção: o n. 1601 (a definição), o n. 1623 (os ministros), os nn. 1638–1640 (o vínculo) e os nn. 1644–1651 (unidade, indissolubilidade, fidelidade, divorciados recasados). Original latino, de vatican.va. Não consta no DH.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada pelo Papa João Paulo II com a constituição apostólica* Fidei depositum*; resume o magistério anterior, em que se apoia (cân. 1055 § 1, Concílio de Trento, Vaticano II, Familiaris consortio).*
-
-_O matrimônio, aliança de toda a vida elevada por Cristo a sacramento, tem como ministros os próprios esposos na tradição latina; o vínculo do matrimônio rato e consumado nunca pode ser dissolvido, e a Igreja não tem poder para se pronunciar contra esta disposição da sabedoria divina_
-
-> **Por que entrar.** Os nn. 1623 e 1640 dizem duas coisas que nenhum outro documento desta parte diz com a mesma nitidez: quem é o ministro do sacramento e que a Igreja não tem poder sobre o vínculo do matrimônio rato e consumado.
->
-> **Por que não.** Depende da regra geral sobre o Catecismo como fonte, ainda por decidir; o Catecismo retoma, quase palavra por palavra, textos já presentes nesta parte (cân. 1055, *Gaudium et spes*, *Familiaris consortio*).
-
-### N. 1601
-
-«A aliança matrimonial, pela qual o homem e a mulher constituem entre si um consórcio de toda a vida, ordenado por sua índole natural ao bem dos cônjuges e à geração e educação da prole, foi elevada por Cristo Senhor à dignidade de sacramento entre os batizados».
-
-### N. 1623
-
-Segundo a tradição latina, os esposos, como ministros da graça de Cristo, conferem um ao outro o sacramento do matrimônio, manifestando o seu consentimento diante da Igreja. Nas tradições das Igrejas orientais, os sacerdotes — bispos ou presbíteros — são testemunhas do consentimento mútuo prestado pelos esposos, mas também a sua bênção é necessária para a validade do sacramento.
-
-### N. 1638
-
-«Do matrimônio válido nasce entre os cônjuges um vínculo por sua natureza perpétuo e exclusivo; além disso, no matrimônio cristão os cônjuges são fortalecidos e como que consagrados por um sacramento peculiar para os deveres e a dignidade do seu estado».
-
-### N. 1639
-
-O consentimento pelo qual os cônjuges se dão e se recebem mutuamente é selado pelo próprio Deus. Do seu pacto «nasce uma instituição firme por ordenação divina, também perante a sociedade». O pacto dos esposos é inserido na Aliança de Deus com os homens: «O genuíno amor conjugal é assumido no amor divino».
-
-### N. 1640
-
-O vínculo matrimonial é, portanto, estabelecido pelo próprio Deus, de modo que o matrimônio rato e consumado entre batizados nunca pode ser dissolvido. Este vínculo, que resulta do ato humano livre dos esposos e da consumação do matrimônio, é uma realidade já irrevogável e dá origem a uma aliança garantida pela fidelidade de Deus. Não pertence ao poder da Igreja pronunciar-se contra esta disposição da sabedoria divina.
-
-### N. 1644
-
-O amor dos cônjuges, por sua própria natureza, exige a unidade e a indissolubilidade da sua comunidade pessoal, que abrange toda a sua vida: «O que Deus uniu, o homem não separe» (Mt 19,6). Os cônjuges são chamados «a crescer continuamente na sua comunhão através da fidelidade cotidiana à promessa matrimonial da recíproca doação total». Esta comunhão humana é confirmada, purificada e aperfeiçoada pela comunhão em Jesus Cristo, dada pelo sacramento do matrimônio. Torna-se mais profunda pela vida da fé comum e pela Eucaristia recebida em comum.
-
-### N. 1645
-
-«Pelo reconhecimento da igual dignidade pessoal da mulher e do homem, na mútua e plena dileção, a unidade do matrimônio, confirmada pelo Senhor, brilha com clareza». A poligamia é contrária a esta igual dignidade e ao amor conjugal, que é único e exclusivo.
-
-### N. 1646
-
-O amor conjugal, por sua própria natureza, exige dos cônjuges uma fidelidade inviolável. Isto decorre do dom que os cônjuges fazem de si mesmos um ao outro. O amor quer ser definitivo. Não pode ser «até nova decisão». Esta «íntima união, como mútua doação de duas pessoas, bem como o bem dos filhos, exigem a plena fidelidade dos cônjuges e urgem a sua indissolúvel unidade».
-
-### N. 1647
-
-O motivo mais profundo encontra-se na fidelidade de Deus à sua Aliança, de Cristo à Igreja. Pelo sacramento do matrimônio, os cônjuges são tornados capazes de representar esta fidelidade e de dar testemunho dela. Pelo sacramento, a indissolubilidade do matrimônio recebe um sentido novo e mais profundo.
-
-### N. 1648
-
-Pode parecer difícil, e até impossível, ligar-se por toda a vida a uma pessoa humana. Por isso mesmo é de máxima importância proclamar a Boa-Nova: que Deus nos ama com amor definitivo e irrevogável, que os cônjuges participam deste amor, que os conduz e sustenta, e que podem, pela sua fidelidade, ser testemunhas do amor fiel de Deus. Os cônjuges que, com a graça de Deus, dão este testemunho, muitas vezes em condições muito difíceis, merecem a gratidão e o apoio da comunidade eclesial.
-
-### N. 1649
-
-Existem, contudo, situações em que a coabitação matrimonial se torna praticamente impossível, por razões muito diversas. Nesses casos, a Igreja admite a separação física dos cônjuges e o fim da coabitação. Os cônjuges não deixam de ser marido e mulher diante de Deus; não são livres para contrair uma nova união. Nesta difícil situação, a melhor solução seria, se possível, a reconciliação. A comunidade cristã é chamada a ajudar estas pessoas a viver cristãmente a sua situação, na fidelidade ao vínculo do seu matrimônio, que permanece indissolúvel.
-
-### N. 1650
-
-Hoje, em muitos países, são numerosos os católicos que recorrem ao divórcio segundo as leis civis e contraem civilmente uma nova união. A Igreja, por fidelidade à palavra de Jesus Cristo («Quem repudiar a sua mulher e se casar com outra comete adultério contra ela; e se ela repudiar o seu marido e se casar com outro, comete adultério»: Mc 10,11-12), sustenta que não pode reconhecer como válida esta nova união, se o primeiro matrimônio foi válido. Se os divorciados contraíram novas núpcias civis, encontram-se numa situação que transgride objetivamente a Lei de Deus. Por isso não podem aceder à comunhão eucarística enquanto durar esta situação. Pela mesma razão, não podem exercer certas responsabilidades eclesiais. A reconciliação pelo sacramento da penitência só pode ser concedida aos que se arrependem de ter violado o sinal da Aliança e da fidelidade a Cristo, e se comprometem a viver em plena continência.
-
-### N. 1651
-
-Em relação aos cristãos que vivem nesta situação e que muitas vezes conservam a fé e desejam educar cristãmente os seus filhos, os sacerdotes e toda a comunidade devem mostrar uma atenta solicitude, para que não se considerem separados da Igreja, de cuja vida podem e devem participar como batizados:
-
-«Sejam exortados a ouvir a palavra de Deus, a assistir ao sacrifício da Missa, a perseverar na oração, a contribuir com obras de caridade e iniciativas da comunidade em favor da justiça, a educar os filhos na fé cristã, a cultivar o espírito e as obras de penitência, para assim implorarem, dia após dia, a graça de Deus».
 
 ---
 

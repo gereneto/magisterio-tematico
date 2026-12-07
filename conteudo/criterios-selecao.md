@@ -28,6 +28,8 @@ Entram no corpus:
 
 **As partes disciplinares dos concílios.** Dos concílios entram apenas as peças doutrinais. Ficam de fora os cânones de disciplina, as questões de jurisdição, as decisões locais e datadas. De Niceia entra o símbolo e o anátema, não os vinte cânones; de Calcedônia entra o *horos*, não os trinta cânones nem o cânon 28.
 
+**O *Catecismo da Igreja Católica* (1992).** Ele mesmo é um resumo do magistério; por isso não entra como trecho. Entram os textos que ele resume e cita.
+
 **A doutrina social.** Vasta desde a *Rerum novarum*, mas sem definições dogmáticas. Admiti-la mudaria o critério.
 
 ### 2.3. Critério específico para os Padres
@@ -99,7 +101,7 @@ A ordem entre os eixos é **sistemática**, não histórica — segue a estrutur
 8. **Autoridade** — estrutura e magistério; serve o que a precede
 9. **Sacramentos** — por que meios a graça é dada
 10. **Lei e moral** — como o homem justificado age; segue-se da graça e dos sacramentos
-11. **Oração** — como o homem justificado fala com Deus; o Catecismo, parte IV, é fonte neste eixo
+11. **Oração** — como o homem justificado fala com Deus
 12. **Escatologia** — a morte e o estado das almas; parusia, ressurreição, juízo, céu e inferno
 
 (Esse é o ponto de partida, poderei desmembrar esses eixos ou criar novos eixos ao longo do projeto)

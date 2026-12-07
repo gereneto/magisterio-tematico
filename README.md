@@ -10,18 +10,18 @@ Cada eixo divide-se em partes temáticas, e cada parte tem o seu índice. Cada t
 
 | Eixo | Situação |
 |---|---|
-| 1 — Revelação | 8 partes, 284 trechos (142 em avaliação) |
-| 2 — Trindade | 8 partes, 260 trechos (125 em avaliação) |
-| 3 — Antropologia | 8 partes, 210 trechos (106 em avaliação) |
-| 4 — Cristo | 10 partes, 251 trechos (98 em avaliação) |
-| 5 — Graça | 8 partes, 171 trechos (64 em avaliação) |
-| 6 — Maria | 6 partes, 169 trechos (89 em avaliação) |
+| 1 — Revelação | 8 partes, 278 trechos (136 em avaliação) |
+| 2 — Trindade | 8 partes, 252 trechos (117 em avaliação) |
+| 3 — Antropologia | 8 partes, 202 trechos (98 em avaliação) |
+| 4 — Cristo | 10 partes, 243 trechos (90 em avaliação) |
+| 5 — Graça | 8 partes, 164 trechos (57 em avaliação) |
+| 6 — Maria | 6 partes, 163 trechos (83 em avaliação) |
 | 7 — Igreja | 8 partes, 221 trechos (92 em avaliação) |
 | 8 — Autoridade | 7 partes, 186 trechos (94 em avaliação) |
-| 9 — Sacramentos | 11 partes, 407 trechos (196 em avaliação) |
-| 10 — Lei e moral | 9 partes, 239 trechos (141 em avaliação) |
-| 11 — Oração | 8 partes, 235 trechos (105 em avaliação) |
-| 12 — Escatologia | 10 partes, 184 trechos (101 em avaliação) |
+| 9 — Sacramentos | 11 partes, 401 trechos (190 em avaliação) |
+| 10 — Lei e moral | 9 partes, 230 trechos (132 em avaliação) |
+| 11 — Oração | 8 partes, 183 trechos (105 em avaliação) |
+| 12 — Escatologia | 10 partes, 174 trechos (91 em avaliação) |
 
 Os critérios de seleção e de tradução estão em [`conteudo/criterios-selecao.md`](conteudo/criterios-selecao.md) e publicados em `criterios.html`.
 

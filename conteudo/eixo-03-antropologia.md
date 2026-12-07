@@ -1062,44 +1062,6 @@ Pode-se dizer também que, mediante este poder criador (a onipotência), Deus es
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 295–299
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 1, art. 1, § 4, O mistério da criação, nn. 295–299. Traduzido da edição típica latina (1997); a redação original é francesa (1992). Não consta no DH.*
-
-*Autoridade: promulgado por João Paulo II pela constituição apostólica* Fidei depositum *(11 de outubro de 1992) como norma segura para o ensino da fé. É compêndio, e não definição: a sua autoridade é a dos documentos que resume.*
-
-_Deus cria com sabedoria e amor, livremente e do nada, um mundo ordenado e bom: a exposição mais completa da doutrina da criação num documento recente_
-
-> **Por que entrar.** é o único texto magisterial recente que expõe a doutrina da criação por inteiro, e os nn. 296–298 são a melhor exposição da criação do nada. A entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte.
->
-> **Por que não.** é compêndio, e não definição, e quase tudo nele é citação do que já está no dossiê; abrir a porta ao Catecismo muda a escala do projeto.
-
-### Deus cria com sabedoria e amor
-
-**295.** Cremos que Deus criou o mundo segundo a sua sabedoria. O mundo não é efeito de nenhuma necessidade, nem de um destino cego, nem do acaso. Cremos que procede da vontade livre de Deus, que quis fazer as criaturas participantes do seu ser, da sua sabedoria e da sua bondade: Tu criaste todas as coisas, e por tua vontade existiam e foram criadas. Quão numerosas são as tuas obras, Senhor! Tudo fizeste com sabedoria. O Senhor é bom para com todos, e a sua misericórdia se estende sobre todas as suas obras.
-
-### Deus cria do nada
-
-**296.** Cremos que Deus não precisa, para criar, de coisa alguma preexistente nem de nenhum auxílio. Nem a criação é uma emanação necessária da substância divina. Deus cria livremente do nada:
-
-Que haveria de grande se Deus fizesse o mundo de uma matéria já dada? Entre nós, o artífice, quando recebe de alguém a matéria, faz dela o que lhe apraz. Mas o poder de Deus mostra-se nisto: em fazer do nada tudo o que quer.
-
-_As palavras citadas são de Teófilo de Antioquia, A Autólico II,4_
-
-**297.** A Escritura atesta a fé na criação do nada como verdade cheia de promessa e de esperança. Assim a mãe dos sete filhos os exorta ao martírio:
-
-Não sei como aparecestes no meu ventre; não fui eu que vos dei o espírito e a vida, nem fui eu que ordenei os membros de cada um de vós. Mas o Criador do mundo, que formou o nascimento do homem e concebeu a origem de todas as coisas, vos restituirá com misericórdia o espírito e a vida, assim como agora vos desprezais a vós mesmos por amor das suas leis. … Peço-te, filho, que olhes para o céu e para a terra e para tudo o que neles há, e que, vendo tudo isso, entendas que Deus não os fez das coisas que existiam; e assim também é feito o gênero humano.
-
-**298.** Porque Deus pode criar do nada, pode também, pelo Espírito Santo, dar a vida da alma aos pecadores, criando neles um coração puro, e a vida do corpo aos mortos, pela ressurreição, ele que dá vida aos mortos e chama as coisas que não são como se fossem. E, porque pela sua Palavra pôde fazer que a luz brilhasse das trevas, pode também dar a luz da fé aos que não o conhecem.
-
-### Deus cria um mundo ordenado e bom
-
-**299.** Se Deus cria com sabedoria, a criação é ordenada: Tudo dispuseste com medida, número e peso. Criada no Verbo eterno e por meio do Verbo eterno, que é a imagem do Deus invisível, ela é destinada e dirigida ao homem, imagem de Deus, chamado ele próprio a uma relação pessoal com Deus. A nossa inteligência, que participa da luz do Intelecto divino, pode entender o que Deus nos diz por meio da criação, certamente não sem grande esforço, e num espírito de humildade e de reverência diante do Criador e da sua obra. Nascida da bondade divina, a criação participa dessa bondade: E Deus viu que era bom… muito bom. Pois Deus quis a criação como um dom destinado ao homem, como uma herança que lhe era destinada e confiada. A Igreja teve de defender muitas vezes a bondade da criação, incluída a bondade do mundo material.
-
----
-
 ## Comissão Teológica Internacional, *Comunhão e serviço*, nn. 62–63 e 67–69
 
 <!-- ordem: 2004 -->
@@ -1533,42 +1495,6 @@ A opinião dos amigos de Jó manifesta uma convicção que se encontra muitas ve
 O livro de Jó não fere os fundamentos da ordem moral transcendente, assente na justiça, tais como os propõe toda a Revelação, no Antigo e no Novo Testamento. Mas, ao mesmo tempo, este livro adverte com a maior firmeza que os princípios desta ordem não podem aplicar-se de modo exclusivo e superficial. Se é verdade que o sofrimento tem sentido de pena quando está ligado à culpa, não é verdade, ao contrário, que todo sofrimento nasça da culpa e tenha caráter de pena. O justo Jó é disto, no Antigo Testamento, prova particular. A Revelação, que é a própria palavra de Deus, põe com toda a clareza o problema do sofrimento do homem inocente: o sofrimento sem culpa. Jó não foi castigado; não havia razões para lhe infligir uma pena, embora tenha sido provado com extrema dureza. Pelo começo do livro vê-se que Deus permitiu esta provação por instigação de Satanás. Este, com efeito, pôs em dúvida diante do Senhor a justiça de Jó: Acaso Jó teme a Deus em vão? … Abençoaste as obras das suas mãos, e os seus bens cresceram sobre a terra? Mas estende um pouco a tua mão e toca em tudo o que ele possui, e verás se não te amaldiçoa em face. Se o Senhor consente que Jó seja provado pelo sofrimento, fá-lo para demonstrar a sua justiça. O sofrimento tem caráter de prova.
 
 O livro de Jó não esgota este tema na Revelação. De certo modo, com efeito, prenuncia a paixão de Cristo. Mas, mesmo sozinho, é argumento suficiente para que a resposta à pergunta sobre o sentido do sofrimento não se ligue, sem exceção alguma, à ordem moral fundada só na justiça. Se esta resposta tem uma razão e uma força fundamentais e transcendentes, parece, ao mesmo tempo, não só pouco satisfatória em casos semelhantes ao sofrimento de Jó, mas também, e sobretudo, restringir e empobrecer o conceito de justiça que encontramos na Revelação.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 309–314
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II pela constituição apostólica* Fidei depositum, *de 11 de outubro de 1992; texto típico latino de 1997. Primeira parte, segunda seção, capítulo 1, artigo 1, parágrafo 4, ponto V, sob o título* A providência e o escândalo do mal, *nn. 309–314, sem as notas. Traduzido do texto típico latino. Não consta no DH.*
-
-*Autoridade: catecismo promulgado pelo Papa como norma segura para o ensino da fé. Não define por si; expõe com autoridade a doutrina da Igreja.*
-
-_Por que existe o mal, se Deus cuida de todas as criaturas? O Catecismo responde com o conjunto da fé: o mundo criado em estado de caminho, a liberdade que pode desviar-se, e Deus, que de modo algum causa o mal moral, mas o permite e sabe tirar dele o bem_
-
-> **Por que entrar.** o escândalo do mal não tem outro tratamento magisterial comparável: é onde esta parte mais precisa do Catecismo, que diz aqui o que nenhum outro documento do dossiê diz.
->
-> **Por que não.** depende da decisão geral sobre o Catecismo, ainda pendente: é compêndio, e não definição; quase tudo nele é citação do que já está no dossiê; e abrir-lhe a porta muda a escala do projeto.
-
-**309.** Se Deus Pai todo-poderoso, Criador do mundo ordenado e bom, cuida de todas as suas criaturas, por que existe o mal? A esta pergunta, tão urgente quanto inevitável, tão dolorosa quanto misteriosa, nenhuma resposta apressada bastará. É o conjunto da fé cristã que constitui a resposta a esta pergunta: a bondade da criação, o drama do pecado, o amor paciente de Deus, que vem ao encontro do homem com as suas alianças, com a encarnação redentora do seu Filho, com o dom do Espírito, com a convocação da Igreja, com a força dos sacramentos, com o chamado à vida bem-aventurada, a que as criaturas livres são convidadas de antemão a consentir, mas de que podem também de antemão, por um mistério terrível, subtrair-se. Não há nenhum traço da mensagem cristã que não seja, em parte, resposta à pergunta do mal.
-
-**310.** Por que Deus não criou um mundo tão perfeito que nele não pudesse existir mal algum? Segundo o seu poder infinito, Deus poderia sempre criar alguma coisa melhor. Contudo, na sua sabedoria e bondade infinitas, Deus quis livremente criar um mundo em estado de caminho para a sua perfeição última. Este devir comporta, no desígnio de Deus, com o aparecimento de certos seres o desaparecimento de outros, com o mais perfeito também o menos perfeito, com as construções da natureza também as destruições. Assim, com o bem físico existe também o mal físico, enquanto a criação não tiver alcançado a sua perfeição.
-
-**311.** Os anjos e os homens, criaturas inteligentes e livres, devem caminhar para o seu fim último por livre escolha e por amor de preferência. Por isso podem desviar-se. E de fato pecaram. Assim entrou no mundo o mal moral, incomparavelmente mais grave que o mal físico. Deus não é de modo algum, nem direta nem indiretamente, causa do mal moral. Permite-o, porém, respeitando a liberdade da sua criatura, e sabe, de modo misterioso, tirar dele o bem:
-
-Deus todo-poderoso …, sendo sumamente bom, de modo algum deixaria existir algum mal nas suas obras, se não fosse de tal modo todo-poderoso e bom que fizesse o bem até do mal.
-
-**312.** Assim, com o correr do tempo, pode descobrir-se que Deus, na sua providência todo-poderosa, é capaz de tirar o bem das consequências de um mal, mesmo moral, causado pelas suas criaturas: Não foi por conselho vosso que fui enviado para cá, mas pela vontade de Deus. … Vós pensastes o mal contra mim; mas Deus converteu-o em bem, para … salvar muitos povos. Do maior mal moral jamais cometido — a rejeição e a morte do Filho de Deus, causadas pelos pecados de todos os homens —, Deus, pela superabundância da sua graça, tirou o maior dos bens: a glorificação de Cristo e a nossa redenção. Nem por isso, porém, o mal se torna bem.
-
-**313.** Tudo coopera para o bem dos que amam a Deus. O testemunho dos santos não cessa de confirmar esta verdade.
-
-Assim, santa Catarina de Sena diz aos que se escandalizam com muita impaciência e se revoltam contra o que lhes acontece: Tudo é dado por amor e para prover à salvação do homem, e não por nenhum outro fim.
-
-E santo Tomás More, pouco antes do martírio, consola a filha: Nada pode acontecer que Deus não queira. E tudo o que ele quer, por pior que nos pareça, é na verdade o melhor.
-
-E a senhora Juliana de Norwich: Aprendi, pois, pela graça de Deus, que devia apegar-me firmemente à fé … e crer com fortaleza que todas as coisas, de todo gênero, hão de estar bem … Tu mesma verás que todas as coisas, de todo gênero, hão de estar bem (*Thou shalt see thyself that all manner of thing shall be well*).
-
-**314.** Cremos firmemente que Deus é Senhor do mundo e da história. Mas os caminhos da sua providência muitas vezes nos são desconhecidos. Só no fim, quando acabar o nosso conhecimento parcial, quando virmos Deus face a face, nos serão plenamente conhecidos os caminhos pelos quais, mesmo através dos dramas do mal e do pecado, Deus conduzirá a sua criação até o repouso daquele sábado definitivo, em vista do qual criou o céu e a terra.
 
 ---
 
@@ -2051,58 +1977,6 @@ _A queda dos anjos foi uma escolha livre, radical e irrevogável contra Deus; po
 **7.** Como efeito do pecado dos primeiros pais, este anjo caído conquistou em certa medida o domínio sobre o homem. É esta a doutrina constantemente confessada e anunciada pela Igreja, e que o Concílio de Trento confirmou ao tratar do pecado original: ela encontra expressão dramática na liturgia do batismo, quando se pede ao catecúmeno que renuncie ao demônio e às suas seduções. …
 
 **9.** Devemos, enfim, acrescentar que as impressionantes palavras do apóstolo João, O mundo inteiro jaz sob o poder do maligno, aludem também à presença de Satanás na história da humanidade, uma presença que se agrava à medida que o homem e a sociedade se afastam de Deus. O influxo do espírito maligno pode ocultar-se de modo mais profundo e eficaz: fazer-se ignorar corresponde aos seus interesses. A habilidade de Satanás no mundo é a de induzir os homens a negar a sua existência em nome do racionalismo e de qualquer outro sistema de pensamento que busca todas as escapatórias para não admitir a sua obra. Isto não significa, porém, que se elimine a vontade livre e a responsabilidade do homem, nem que se frustre a ação salvadora de Cristo. Trata-se antes de um conflito entre as forças obscuras do mal e as da redenção. …
-
----
-
-## *Catecismo da Igreja Católica*, nn. 328–336 e 391–395
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992; edição típica latina, 1997. Parte I, seção II, cap. 1, art. 1, § 5, I, Os anjos (nn. 328–336), e § 7, II, A queda dos anjos (nn. 391–395). Traduzido da edição típica latina. Não consta no DH.*
-
-*Autoridade: catecismo aprovado e promulgado por João Paulo II como norma segura para o ensino da fé. Expõe a doutrina, não a define; o seu grau de autoridade é o dos documentos que cita.*
-
-_A existência dos anjos é verdade de fé; são criaturas espirituais, pessoais e imortais, servidores de Cristo e guardas dos homens; alguns caíram por uma escolha livre e irrevogável, e o poder de Satanás, grande mas limitado, é permitido pela providência_
-
-> **Por que entrar.** O n. 328 é a única afirmação magisterial expressa de que a existência dos anjos é verdade de fé.
->
-> **Por que não.** Valem as razões gerais contra o Catecismo como fonte; o trecho depende da decisão geral sobre ele.
-
-### Os anjos
-
-_A existência dos anjos, verdade de fé; quem são; Cristo com todos os seus anjos; os anjos na vida da Igreja_
-
-**328.** A existência dos seres espirituais, não corporais, que a Sagrada Escritura habitualmente chama anjos, é verdade de fé. Tão claro é o testemunho da Escritura quanto clara é a unanimidade da Tradição.
-
-**329.** Santo Agostinho diz deles: Anjo […] é nome de ofício, não de natureza. Se perguntas o nome desta natureza, é espírito; se perguntas o ofício, é anjo: pelo que é, é espírito; pelo que faz, é anjo. Com todo o seu ser, os anjos são servidores e mensageiros de Deus. Porque veem sempre a face de meu Pai que está nos céus, são executores da sua palavra, atentos à voz da sua palavra.
-
-**330.** Enquanto criaturas puramente espirituais, têm inteligência e vontade: são criaturas pessoais e imortais. Superam em perfeição todas as criaturas visíveis. Atesta-o o esplendor da sua glória.
-
-**331.** Cristo é o centro do mundo angélico. Eles são os seus anjos: Quando o Filho do homem vier na sua glória, e todos os anjos com ele… São seus, porque foram criados por ele e para ele: Porque nele foram criadas todas as coisas nos céus e na terra, as visíveis e as invisíveis, tronos, dominações, principados, potestades. Tudo foi criado por ele e para ele. E são seus ainda mais porque os fez mensageiros do seu desígnio de salvação: Não são todos eles espíritos servidores, enviados para servir por causa daqueles que hão de herdar a salvação?
-
-**332.** Desde a criação e ao longo de toda a história da salvação, eles estão presentes, anunciando de longe ou de perto essa salvação e servindo o desígnio divino da sua realização: fecham o paraíso terrestre, protegem Lot, salvam Agar e o seu filho, detêm a mão de Abraão; a Lei é comunicada pelo seu ministério; conduzem o povo de Deus, anunciam nascimentos e vocações, assistem os profetas, para citar só alguns exemplos. Por fim, o anjo Gabriel anuncia o nascimento do Precursor e o do próprio Jesus.
-
-**333.** Da encarnação à ascensão, a vida do Verbo encarnado é cercada da adoração e do serviço dos anjos. Quando Deus introduz o primogênito no mundo, diz: E adorem-no todos os anjos de Deus. O cântico de louvor deles no nascimento de Cristo não deixou de ressoar no louvor da Igreja: Glória a Deus… Protegem a infância de Jesus, servem-no no deserto, confortam-no na agonia, quando ele poderia ter sido salvo por eles da mão dos inimigos, como outrora Israel. São também os anjos que evangelizam, anunciando a Boa-Nova da encarnação e da ressurreição de Cristo. Estarão presentes no regresso de Cristo, que anunciam, a serviço do seu juízo.
-
-**334.** Daí em diante, toda a vida da Igreja se beneficia da ajuda misteriosa e poderosa dos anjos.
-
-**335.** Na sua liturgia, a Igreja une-se aos anjos para adorar o Deus três vezes santo; invoca a sua assistência (assim na oração *In paradisum deducant te angeli…*, da liturgia dos defuntos, ou ainda no Hino querubínico da liturgia bizantina); e celebra de modo particular a memória de alguns anjos (São Miguel, São Gabriel, São Rafael, os Anjos da Guarda).
-
-**336.** Do seu início até a morte, a vida humana é cercada da sua guarda e da sua intercessão. Que cada fiel tem a seu lado um anjo, como pedagogo e pastor que lhe dirige a vida, ninguém o negará. Já aqui na terra, a vida cristã participa, na fé, da sociedade bem-aventurada dos anjos e dos homens unidos em Deus.
-
-### A queda dos anjos
-
-_Um anjo bom que se fez mau; uma escolha irrevogável, que por isso não é perdoada; um poder real, mas de criatura, e permitido pela providência_
-
-**391.** Por trás da escolha desobediente dos nossos primeiros pais há uma voz sedutora, oposta a Deus, que por inveja os faz cair na morte. A Escritura e a Tradição da Igreja veem neste ser um anjo caído, chamado Satanás ou Diabo. A Igreja ensina que ele foi primeiro um anjo bom, feito por Deus. O diabo e os outros demônios foram, sim, criados por Deus bons por natureza, mas eles, por si mesmos, se fizeram maus.
-
-**392.** A Escritura fala do pecado destes anjos. Esta queda consiste na escolha livre destes espíritos criados, que rejeitaram radical e irrevogavelmente a Deus e o seu Reino. Encontramos um reflexo desta rebelião nas palavras do Tentador aos nossos primeiros pais: Sereis como Deus. O diabo peca desde o princípio; é mentiroso e pai da mentira.
-
-**393.** É o caráter irrevogável da escolha dos anjos, e não uma falha da infinita misericórdia divina, que faz que o seu pecado não possa ser perdoado. Pois depois da queda não há para eles arrependimento, assim como não há para os homens depois da morte.
-
-**394.** A Escritura atesta a influência nefasta daquele a quem Jesus chama homicida desde o princípio, e que tentou até desviar Jesus da missão recebida do Pai. Para isto se manifestou o Filho de Deus: para desfazer as obras do diabo. A mais grave destas obras, pelas suas consequências, foi a sedução mentirosa que induziu o homem a desobedecer a Deus.
-
-**395.** O poder de Satanás, porém, não é infinito. Ele não é senão uma criatura, poderosa por ser puro espírito, mas sempre criatura: não pode impedir a edificação do Reino de Deus. Embora Satanás aja no mundo por ódio contra Deus e o seu Reino em Jesus Cristo, e embora a sua ação cause graves danos, de natureza espiritual e, indiretamente, até de natureza física, a cada homem e à sociedade, esta ação é permitida pela divina providência, que governa com força e suavidade a história do homem e do mundo. A permissão divina da atividade diabólica é um grande mistério; mas sabemos que tudo concorre para o bem dos que amam a Deus.
 
 ---
 
@@ -2902,38 +2776,6 @@ Esta Sagrada Congregação, a quem compete promover e defender a doutrina da fé
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 362–368
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II com a constituição apostólica* Fidei depositum*, 11 de outubro de 1992; edição típica latina, 15 de agosto de 1997. Parte I, seção II, cap. 1, art. 1, § 6, «O homem», II, «Uno de corpo e alma»: nn. 362–368. Traduzido da edição típica latina. Não consta no DH.*
-
-*Autoridade: catecismo universal, que a constituição de promulgação declara «norma segura para o ensino da fé». Não define; expõe a doutrina, e cada afirmação vale o que vale a fonte que a sustenta.*
-
-_A síntese das definições desta parte: a pessoa é ao mesmo tempo corporal e espiritual; a alma é a forma do corpo, e dos dois resulta uma só natureza; cada alma é criada imediatamente por Deus e é imortal; espírito e alma não são duas almas_
-
-> **Por que entrar.** Os nn. 362–367 são a síntese de todas as definições da parte (Vienne, Latrão V, *Humani generis*, o Credo do Povo de Deus, Constantinopla IV), com as remissões, e o n. 367 explica 1Ts 5,23.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita; se valer como documento que cita, basta ler as definições que ele resume.
-
-**362.** A pessoa humana, criada à imagem de Deus, é um ser ao mesmo tempo corporal e espiritual. A narrativa bíblica exprime esta realidade em linguagem simbólica, quando afirma: O Senhor Deus formou o homem, pó da terra, e soprou-lhe nas narinas o sopro da vida, e o homem tornou-se alma vivente. O homem inteiro, portanto, é querido por Deus.
-
-**363.** Na Sagrada Escritura, a palavra alma designa muitas vezes a vida humana, ou a pessoa humana inteira. Mas designa também o que há de mais íntimo no homem e de maior valor nele, aquilo pelo qual ele é mais particularmente imagem de Deus: alma significa o princípio espiritual no homem.
-
-**364.** O corpo do homem participa da dignidade de imagem de Deus: é corpo humano precisamente porque é animado pela alma espiritual, e é a pessoa humana inteira que está destinada a tornar-se, no corpo de Cristo, templo do Espírito.
-
-Uno de corpo e alma, o homem, pela sua própria condição corporal, reúne em si os elementos do mundo material, de modo que por ele estes atingem o seu cume e elevam a voz para louvar livremente o Criador. Não é lícito, portanto, ao homem desprezar a vida corporal; pelo contrário, está obrigado a ter por bom e digno de honra o seu corpo, como criado por Deus e destinado a ressuscitar no último dia.
-
-**365.** A unidade da alma e do corpo é tão profunda que se deve considerar a alma como a forma do corpo; isto é, é graças à alma espiritual que o corpo, constituído de matéria, é um corpo humano e vivo; o espírito e a matéria, no homem, não são duas naturezas unidas, mas a sua união forma uma única natureza.
-
-**366.** A Igreja ensina que cada alma espiritual é criada imediatamente por Deus — não é produzida pelos pais —; e ensina-nos também que é imortal: não perece quando se separa do corpo na morte, e será de novo unida ao corpo na ressurreição final.
-
-**367.** Por vezes encontra-se a alma distinguida do espírito. Assim São Paulo pede que todo o nosso ser, o espírito íntegro [...], a alma e o corpo, se conserve irrepreensível para a vinda do Senhor. A Igreja ensina que esta distinção não introduz uma dualidade na alma. Espírito significa que o homem, desde a sua criação, está ordenado ao seu fim sobrenatural, e que a sua alma é capaz de ser elevada gratuitamente à comunhão com Deus.
-
-**368.** A tradição espiritual da Igreja insiste também no coração, no sentido bíblico de profundidade íntima (nas entranhas), onde a pessoa se decide ou não se decide por Deus.
-
----
-
 ## João Paulo II, *Veritatis splendor*, nn. 48 e 50
 
 <!-- ordem: 1993 -->
@@ -3402,34 +3244,6 @@ A descrição bíblica do livro do Gênesis delineia a verdade sobre as consequ�
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 369–373
-
-<!-- ordem: 1992 -->
-
-*Catecismo promulgado por João Paulo II com a constituição apostólica* Fidei depositum, *11 de outubro de 1992; edição típica latina de 1997. Primeira parte, artigo 1, parágrafo 6, O homem, seção III, Homem e mulher os criou. Traduzido do latim da edição típica, sem as notas. Não consta no DH.*
-
-*Autoridade: o papa declarou-o norma segura para o ensino da fé. Não define por si; expõe a doutrina, e aqui resume* Mulieris dignitatem.
-
-_Homem e mulher são queridos por Deus em perfeita igualdade como pessoas e no seu ser próprio de homem e de mulher; Deus não é homem nem mulher; e os dois foram feitos um para o outro, como unidade a dois, para a comunhão e para a guarda da criação_
-
-> **Por que entrar.** É curto e completo, e resume em cinco números o que *Mulieris dignitatem* expõe por extenso; o n. 370 diz em duas frases que Deus não é homem nem mulher.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo; e, pela regra estreita que o levantamento propõe (o Catecismo entra só onde diz o que nenhum outro documento diz), este trecho ficaria de fora, porque repete *Mulieris dignitatem*.
-
-**369.** O homem e a mulher foram criados, isto é, foram queridos por Deus: por um lado, em perfeita igualdade enquanto pessoas humanas; por outro, no seu ser específico de homem e de mulher. Ser homem, ser mulher é uma realidade boa e querida por Deus: o homem e a mulher têm uma dignidade que não se pode perder, e que lhes vem imediatamente de Deus, seu Criador. O homem e a mulher são, com a mesma dignidade, à imagem de Deus. No seu ser homem e no seu ser mulher refletem a sabedoria e a bondade do Criador.
-
-**370.** Deus não é de modo nenhum à imagem do homem. Não é nem homem nem mulher. Deus é puro espírito, em quem não há lugar para a diferença dos sexos. Mas as perfeições do homem e da mulher refletem algo da infinita perfeição de Deus: as de uma mãe, e as de um pai e esposo.
-
-### Um para o outro: unidade a dois
-
-**371.** O homem e a mulher, criados juntos, são queridos por Deus um para o outro. A palavra de Deus dá-o a entender por diversos traços do texto sagrado. Não é bom que o homem esteja só; farei para ele uma ajuda semelhante a ele. Nenhum dos animais pode ser esse par do homem. A mulher que Deus forma da costela tirada do homem, e que ele mesmo conduz ao homem, provoca da parte do homem um grito de admiração, uma exclamação de amor e de comunhão: Esta, agora, é osso dos meus ossos e carne da minha carne! O homem descobre a mulher como outro eu, da mesma humanidade.
-
-**372.** O homem e a mulher foram feitos um para o outro: não que Deus os tivesse feito apenas pela metade, e incompletos; criou-os para uma comunhão de pessoas, na qual cada um pode ser ajuda para o outro, porque são ao mesmo tempo iguais enquanto pessoas (osso dos meus ossos…) e complementares enquanto masculino e feminino. No matrimônio, Deus une-os de tal modo que, formando uma só carne, possam transmitir a vida humana: Crescei e multiplicai-vos, e enchei a terra. Transmitindo aos seus descendentes a vida humana, o homem e a mulher, como esposos e pais, cooperam de modo único na obra do Criador.
-
-**373.** No desígnio de Deus, o homem e a mulher têm a vocação de submeter a terra como administradores de Deus. Esta soberania não deve ser um domínio arbitrário e destrutivo. À imagem do Criador, que ama tudo o que existe, o homem e a mulher são chamados a participar da providência divina para com as outras criaturas. Daí a sua responsabilidade pelo mundo que Deus lhes confiou.
-
----
-
 ## João Paulo II, *Carta às mulheres*, nn. 7–8
 
 <!-- ordem: 1995 -->
@@ -3871,34 +3685,6 @@ _Entre os fatos dos três primeiros capítulos do Gênesis cujo sentido históri
 _Corrompe a gratuidade da ordem sobrenatural quem diz que Deus não pode criar seres inteligentes sem os ordenar e chamar à visão beatífica: o chamado à visão de Deus é dom, e não exigência da natureza criada_
 
 Há também quem pergunte se os anjos são criaturas pessoais, e se a matéria difere essencialmente do espírito. Outros corrompem a verdadeira gratuidade da ordem sobrenatural, ao sustentarem que Deus não pode criar seres dotados de inteligência sem os ordenar e chamar à visão beatífica. E não é tudo: postas de lado as definições de Trento, perverte-se a noção de pecado original, e com ela a de pecado em geral, enquanto ofensa a Deus, e também a da satisfação oferecida por Cristo em nosso favor. …
-
----
-
-## *Catecismo da Igreja Católica*, nn. 374–379
-
-<!-- ordem: 1992 -->
-
-*Catecismo promulgado por João Paulo II com a constituição apostólica* Fidei depositum, *de 11 de outubro de 1992; traduzido da edição típica latina, de 1997. Primeira parte, seção 2, cap. 1, art. 1, § 6, IV: O homem no paraíso. Não consta no DH.*
-
-*Autoridade: texto de referência seguro e autêntico para o ensino da doutrina católica, segundo a constituição* Fidei depositum*. Não confere às doutrinas que expõe autoridade maior do que a das fontes que cita; aqui, Trento V, cân. 1.*
-
-_A santidade e a justiça originais eram participação da vida divina; enquanto o homem permanecesse na intimidade de Deus, não havia de morrer nem de sofrer, e vivia em harmonia consigo mesmo, com a mulher e com a criação_
-
-> **Por que entrar.** todo o magistério desta parte é negativo, feito de proposições condenadas e de anátemas; o Catecismo é a única exposição positiva do estado original.
->
-> **Por que não.** depende da decisão geral, ainda pendente, sobre o Catecismo: se entra como fonte, ou só como documento que cita; e o que diz aqui é síntese de fontes que a parte já traz.
-
-**374.** O primeiro homem não só foi criado bom, mas foi constituído na amizade com o seu Criador e em harmonia consigo mesmo e com a criação que o rodeava, e só a glória da nova criação em Cristo haveria de superar esta amizade e esta harmonia.
-
-**375.** A Igreja, interpretando autenticamente o simbolismo da linguagem bíblica à luz do Novo Testamento e da Tradição, ensina que os nossos primeiros pais, Adão e Eva, foram constituídos num estado de santidade e justiça original. Esta graça da santidade original era uma participação da vida divina.
-
-**376.** O esplendor desta graça fortalecia todas as dimensões da vida do homem. Enquanto permanecesse na intimidade divina, o homem não havia de morrer nem de sofrer. A harmonia interior da pessoa humana, a harmonia entre o homem e a mulher, e enfim a harmonia entre o primeiro casal e toda a criação constituíam o estado que se chama justiça original.
-
-**377.** O domínio do mundo, que Deus concedera ao homem desde o princípio, realizava-se antes de tudo no próprio homem, como domínio de si. O homem estava intacto e ordenado em todo o seu ser, porque livre da tríplice concupiscência, que o submete aos prazeres dos sentidos, à cobiça dos bens terrenos e à afirmação de si contra os ditames da razão.
-
-**378.** Sinal da familiaridade do homem com Deus é que Deus o tenha posto no jardim. Ali vive para o cultivar e o guardar (Gn 2,15): o trabalho não é castigo, mas colaboração do homem e da mulher com Deus no aperfeiçoamento da criação visível.
-
-**379.** Toda esta harmonia da justiça original, prevista para o homem no desígnio de Deus, será perdida pelo pecado dos nossos primeiros pais.
 
 ---
 
@@ -4570,32 +4356,6 @@ O concílio de Trento refere-se particularmente ao texto paulino de Romanos 5,12
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 402–406
-
-<!-- ordem: 1992 -->
-
-*Catecismo promulgado por João Paulo II com a constituição apostólica* Fidei depositum, *de 11 de outubro de 1992; edição típica latina de 1997. Primeira parte, segunda seção, cap. 1, art. 1, § 7, III, O pecado original: os nn. 402–406, As consequências do pecado de Adão para a humanidade. Traduzido do latim da edição típica. Não consta no DH.*
-
-*Autoridade: texto de referência para o ensino da fé, aprovado pelo papa como norma segura; não define por si mesmo, mas expõe a doutrina que as definições estabeleceram.*
-
-_Todos os homens estão implicados no pecado de Adão; o pecado original é contraído, e não cometido, um estado, e não um ato; não tem em ninguém caráter de culpa pessoal, e deixa a natureza ferida, mas não totalmente corrompida_
-
-> **Por que entrar.** Os nn. 404–405 dizem com precisão o que nenhum outro texto magisterial diz — que o pecado original se chama pecado por analogia, que é contraído e não cometido, estado e não ato, e que em nenhum descendente de Adão tem caráter de culpa pessoal —, e desfazem assim a objeção mais comum contra a doutrina. É, no eixo inteiro, o trecho do Catecismo que o levantamento mais recomenda.
->
-> **Por que não.** Depende da decisão geral, ainda pendente, sobre o Catecismo como fonte ou apenas como documento que cita; e boa parte do que diz resume textos que já estão nesta parte (Trento, a catequese de 1986).
-
-**402.** Todos os homens estão implicados no pecado de Adão. São Paulo afirma-o: Pela desobediência de um só homem, muitos foram constituídos pecadores, isto é, todos os homens: Como por um só homem o pecado entrou neste mundo, e pelo pecado a morte, e assim a morte passou a todos os homens, porque todos pecaram… À universalidade do pecado e da morte o Apóstolo opõe a universalidade da salvação em Cristo: Como pelo delito de um só veio para todos os homens a condenação, assim pela justiça de um só [Cristo] vem a justificação que dá a vida.
-
-**403.** A Igreja, seguindo são Paulo, sempre ensinou que a imensa miséria que oprime os homens, e a sua inclinação para o mal e para a morte, não são compreensíveis sem a sua ligação com o pecado de Adão e com o fato de que ele nos transmitiu um pecado com o qual todos nascemos atingidos e que é morte da alma. Por causa desta certeza de fé, a Igreja dá o batismo para a remissão dos pecados também às crianças, que não cometeram pecado pessoal.
-
-**404.** Como se tornou o pecado de Adão pecado de todos os seus descendentes? Todo o gênero humano está em Adão como um só corpo de um só homem. Por causa desta unidade do gênero humano, todos os homens estão implicados no pecado de Adão, como todos estão implicados na justiça de Cristo. A transmissão do pecado original é, contudo, um mistério que não podemos compreender plenamente. Mas sabemos pela revelação que Adão tinha recebido a santidade e a justiça originais não só para si, mas para toda a natureza humana: cedendo ao tentador, Adão e Eva cometem um pecado pessoal, mas este pecado afeta a natureza humana, que eles vão transmitir em estado decaído. É um pecado que será transmitido a toda a humanidade por propagação, isto é, pela transmissão de uma natureza humana privada da santidade e da justiça originais. Por isso o pecado original se chama pecado de modo analógico: é um pecado contraído, e não cometido; um estado, e não um ato.
-
-**405.** O pecado original, embora próprio de cada um, não tem, em nenhum descendente de Adão, caráter de culpa pessoal. É a privação da santidade e da justiça originais, mas a natureza humana não está totalmente corrompida: está ferida nas suas próprias forças naturais, sujeita à ignorância, ao sofrimento e ao império da morte, e inclinada ao pecado (esta inclinação para o mal chama-se concupiscência). O batismo, dando a vida da graça de Cristo, apaga o pecado original e volta o homem para Deus; mas as consequências para a natureza, enfraquecida e inclinada para o mal, permanecem no homem e chamam-no ao combate espiritual.
-
-**406.** A doutrina da Igreja sobre a transmissão do pecado original foi determinada sobretudo no século V, principalmente sob o impulso da reflexão de santo Agostinho contra o pelagianismo, e no século XVI, em oposição à Reforma protestante. Pelágio sustentava que o homem, pela força natural da sua vontade livre, sem o auxílio necessário da graça, podia levar uma vida moralmente boa; reduzia assim a influência da culpa de Adão à de um mau exemplo. Pelo contrário, os primeiros reformadores protestantes ensinavam que o homem, pelo pecado de origem, está radicalmente pervertido e a sua liberdade reduzida a nada; identificavam o pecado herdado por cada homem com a tendência para o mal (a concupiscência), que seria invencível. A Igreja pronunciou-se de modo especial sobre o sentido do dado revelado acerca do pecado original no concílio de Orange II, em 529, e no concílio de Trento, em 1546.
-
----
-
 # Parte VIII — O homem decaído
 
 A natureza ferida e não destruída; o livre-arbítrio enfraquecido e não extinto; a concupiscência, que não é pecado.
@@ -5009,34 +4769,6 @@ Por isso o homem está dividido em si mesmo. Por isso também toda a vida dos ho
 ### N. 17 — Da excelência da liberdade
 
 Mas o homem só pode voltar-se para o bem livremente. Esta liberdade, os nossos contemporâneos a estimam muito e a buscam com ardor, e com toda a razão. Muitas vezes, porém, cultivam-na de modo errado, como licença de fazer tudo o que agrade, mesmo o mal. A verdadeira liberdade, porém, é sinal eminente da imagem divina no homem. Deus quis, com efeito, deixar o homem na mão do seu próprio conselho, para que busque espontaneamente o seu Criador e, aderindo livremente a ele, chegue à perfeição plena e feliz. A dignidade do homem exige, portanto, que ele aja segundo uma escolha consciente e livre, isto é, movido e levado pessoalmente, de dentro, e não sob um impulso interno cego ou sob mera coação externa. O homem alcança essa dignidade quando, libertando-se de todo cativeiro das paixões, persegue o seu fim pela livre escolha do bem e procura para si, eficazmente e com diligente empenho, os meios aptos. Mas esta ordenação a Deus, a liberdade do homem, ferida pelo pecado, só pode torná-la plenamente ativa com a ajuda da graça de Deus. E cada um terá de prestar contas da própria vida diante do tribunal de Deus, segundo o bem ou o mal que tiver feito.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 405–409
-
-<!-- ordem: 1992 -->
-
-*Promulgado por João Paulo II com a constituição apostólica* Fidei depositum*, 11 de outubro de 1992; edição típica latina de 1997, da qual se traduz. Primeira parte, segunda seção, capítulo 1, parágrafo 7 (A queda), nn. 405–409. Os números anteriores, sobre a transmissão do pecado original, estão na parte VI. Não consta no DH.*
-
-*Autoridade: catecismo da Igreja universal, que o Papa declarou norma segura para o ensino da fé. Não define por si; expõe a doutrina com a autoridade dos documentos em que se apoia — aqui, Orange II, Trento e a* Gaudium et spes*.*
-
-_A natureza humana não está totalmente corrompida: está ferida e inclinada ao mal; o Catecismo conta como a Igreja chegou a dizê-lo, entre Pelágio e os Reformadores, e o que se perde quando se esquece_
-
-> **Por que entrar.** O n. 406 é o único texto magisterial que narra a história da doutrina — Pelágio, os Reformadores, Orange, Trento —, e o n. 405 resume numa frase o que a parte inteira ensina.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, se entra como fonte própria ou só como documento que cita outros; e quase tudo o que diz já está nos textos anteriores da parte.
-
-**405.** O pecado original, embora próprio de cada um, não tem em nenhum descendente de Adão caráter de culpa pessoal. É a privação da santidade e da justiça originais; mas a natureza humana não está totalmente corrompida: está ferida nas suas próprias forças naturais, submetida à ignorância, ao sofrimento e ao império da morte, e inclinada ao pecado (esta inclinação ao mal chama-se concupiscência). O batismo, dando a vida da graça de Cristo, apaga o pecado original e volta o homem para Deus; mas as consequências para a natureza, enfraquecida e inclinada ao mal, permanecem no homem e chamam-no ao combate espiritual.
-
-**406.** A doutrina da Igreja sobre a transmissão do pecado original foi determinada sobretudo no século V, principalmente sob o impulso da reflexão de santo Agostinho contra o pelagianismo, e no século XVI, em oposição à Reforma protestante. Pelágio sustentava que o homem, pela força natural da sua vontade livre, sem a ajuda necessária da graça, podia levar uma vida moralmente boa; reduzia assim a influência da culpa de Adão à de um mau exemplo. Pelo contrário, os primeiros reformadores protestantes ensinavam que o homem estava radicalmente pervertido pelo pecado de origem, e a sua liberdade reduzida a nada; identificavam o pecado herdado por cada homem com a tendência ao mal (a concupiscência), que seria insuperável. A Igreja pronunciou-se de modo especial sobre o sentido do dado revelado acerca do pecado original no segundo concílio de Orange, em 529, e no concílio de Trento, em 1546.
-
-**407.** A doutrina do pecado original — ligada à da redenção por Cristo — oferece um olhar de lúcido discernimento sobre a situação do homem e o seu agir no mundo. Pelo pecado dos primeiros pais, o diabo adquiriu certo domínio sobre o homem, ainda que este permaneça livre. O pecado original traz consigo a escravidão sob o poder daquele que, desde então, tem o império da morte, isto é, do diabo. Ignorar que o homem tem uma natureza ferida, inclinada ao mal, dá lugar a graves erros no campo da educação, da política, da ação social e dos costumes.
-
-**408.** As consequências do pecado original e de todos os pecados pessoais dos homens conferem ao mundo, no seu conjunto, uma condição pecadora, que se pode designar pela expressão de são João: o pecado do mundo. Com esta expressão significa-se também a influência negativa que exercem sobre as pessoas as situações comunitárias e as estruturas sociais que são fruto dos pecados dos homens.
-
-**409.** Esta trágica situação do mundo, que está todo posto no Maligno, faz da vida do homem uma luta:
-
-Toda a história dos homens é atravessada por um árduo combate contra as potências das trevas, combate começado desde a origem do mundo e que há de durar, como diz o Senhor, até o último dia. Inserido nesta luta, o homem deve combater sem cessar para aderir ao bem; e só à custa de grandes esforços, com a ajuda da graça de Deus, consegue alcançar a unidade em si mesmo.
 
 ---
 

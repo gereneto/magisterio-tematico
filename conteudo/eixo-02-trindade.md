@@ -626,48 +626,6 @@ Ele é aquele que é, como ele mesmo revelou a Moisés; e é amor, como nos ensi
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 200–202, 212–213 e 218–221
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte I, seção II, cap. 1, art. 1, «Creio em Deus», I, II e III, nn. 200–202, 212–213 e 218–221. Traduzido da edição típica latina (1997); a redação original é francesa (1992). Não consta no DH.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II com a constituição apostólica* Fidei depositum*. Não é definição: reúne e cita, em síntese, a Escritura, os concílios e os Padres.*
-
-_O Catecismo reúne num só lugar o que esta parte ensina: Deus é único, é Aquele que é, e o seu próprio ser é verdade e amor_
-
-> **Por que entrar.** reúne os textos bíblicos e conciliares desta parte, com a autoridade de constituição apostólica (*Fidei depositum*).
->
-> **Por que não.** depende da decisão geral sobre o Catecismo como fonte: o corpus até hoje não o traduz, e ele é compilação, como o *Indiculus*, que os critérios (2.5) deixaram de fora; o original é francês, e o latim é tradução.
-
-### Nn. 200–202 — Creio num só Deus
-
-**200.** Com estas palavras começa o Símbolo niceno-constantinopolitano. A confissão da unicidade de Deus, que tem raiz na Revelação divina da Antiga Aliança, é inseparável da confissão da existência de Deus e igualmente fundamental. Deus é Uno: não há senão um só Deus. «Que Deus é um só, em natureza, substância e essência [...], é o que a fé cristã crê e professa.»
-
-**201.** A Israel, seu eleito, Deus revelou-se como o Uno: «Ouve, Israel: o Senhor nosso Deus é o único Senhor. Amarás o Senhor teu Deus com todo o teu coração, com toda a tua alma e com toda a tua força» (Dt 6,4-5). Deus, pelos Profetas, chama Israel e todas as nações a converterem-se a ele, o Uno: «Convertei-vos a mim e sereis salvos, todos os confins da terra, porque eu sou Deus e não há outro. [...] Diante de mim se dobrará todo joelho, e toda língua jurará. "Só no Senhor", dirão, "estão a justiça e a força"» (Is 45,22-24).
-
-**202.** O próprio Jesus confirma que Deus é «o único Senhor» e que se deve amá-lo com todo o coração, com toda a alma, com todo o entendimento e com toda a força. Ao mesmo tempo, indica que ele próprio é «Senhor». É próprio da fé cristã professar que «Jesus é Senhor». Isto não é contrário à fé no Deus Uno. Crer no Espírito Santo, «Senhor e vivificante», não introduz nenhuma divisão no Deus Uno:
-
-«Firmemente cremos e simplesmente confessamos que um só é o verdadeiro Deus, eterno, imenso e imutável, incompreensível, todo-poderoso e inefável, Pai e Filho e Espírito Santo: três pessoas na verdade, mas uma essência, substância ou natureza inteiramente simples.»
-
-### Nn. 212–213 — Só Deus É
-
-**212.** No decurso dos séculos, a fé de Israel pôde explicar e aprofundar as riquezas contidas na revelação do Nome divino. Deus é um só, fora dele não há deuses. Ele transcende o mundo e a história. Ele fez o céu e a terra: «Eles perecerão, mas tu permaneces; e todos como veste envelhecerão [...]. Mas tu és o mesmo, e os teus anos não terão fim» (Sl 102,27-28). Nele «não há mudança nem sombra de variação» (Tg 1,17). Ele é «Aquele que é», desde sempre e para sempre, e assim permanece sempre fiel a si mesmo e às suas promessas.
-
-**213.** A revelação do Nome inefável «Eu sou aquele que sou» contém, pois, esta verdade: só Deus É. Neste sentido, já a tradução dos Setenta e, depois dela, a Tradição da Igreja entenderam o Nome divino: Deus é a plenitude do Ser e de toda perfeição, sem princípio e sem fim. Enquanto todas as criaturas dele receberam tudo o que são e têm, ele só é o seu próprio ser, e é por si mesmo tudo o que é.
-
-### Nn. 218–221 — Deus é amor
-
-**218.** No decurso da sua história, Israel pôde descobrir que Deus só teve um motivo para se revelar e para o escolher entre todos os povos a fim de que fosse seu: o seu amor gratuito. E Israel compreendeu, graças aos seus Profetas, que, também por amor, Deus não deixou de o salvar e de lhe perdoar a infidelidade e os pecados.
-
-**219.** O amor de Deus por Israel é comparado ao amor de um pai pelo seu filho. Este amor é mais forte do que o de uma mãe por seus filhos. Deus ama o seu povo mais do que o esposo a sua amada; este amor vencerá até as piores infidelidades; chegará ao dom mais precioso: «Assim amou Deus o mundo, que deu o seu Filho unigênito» (Jo 3,16).
-
-**220.** O amor de Deus é «eterno» (Is 54,8): «Os montes se afastarão, e as colinas se moverão, mas a minha misericórdia não se apartará de ti» (Is 54,10). «Com amor perpétuo te amei; por isso te atraí com misericórdia» (Jr 31,3).
-
-**221.** São João vai ainda mais longe quando atesta: «Deus é amor» (1Jo 4,8.16): o próprio Ser de Deus é amor. Enviando, na plenitude dos tempos, o seu Filho único e o Espírito de amor, Deus revela o seu segredo mais íntimo: ele mesmo é eternamente um intercâmbio de amor, Pai, Filho e Espírito Santo, e destinou-nos a participar dele.
-
----
-
 ## Congregação para a Doutrina da Fé, notificação sobre os escritos do P. Anthony de Mello
 
 <!-- ordem: 1998 -->
@@ -1105,34 +1063,6 @@ _O mistério da Trindade, chamado pelos doutores a substância do Novo Testament
 > **Por que não.** Tom oratório; o conteúdo positivo (como falar das pessoas sem as confundir nem separar) está no trecho seguinte da encíclica, já traduzido na parte VII.
 
 Antes de entrar no assunto proposto, convém e será útil tocar em algo do mistério da sacrossanta Tríade. Este, com efeito, é chamado pelos santos doutores a substância do Novo Testamento, isto é, o único e maior de todos os mistérios, por assim dizer fonte e cabeça de todos eles; para o conhecer e contemplar foram criados os anjos no céu e os homens na terra; e, prefigurado no Antigo Testamento, para o ensinar mais claramente, o próprio Deus desceu dos anjos aos homens: Deus, ninguém jamais o viu: o Filho unigênito, que está no seio do Pai, ele mesmo o deu a conhecer (Jo 1,18).
-
----
-
-## *Catecismo da Igreja Católica*, nn. 232–237
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica (1992; edição típica latina, 1997), primeira parte, seção 2, cap. 1, art. 1, § 2, I: nn. 232–237. Traduzido da edição típica latina; o original, do qual ela deriva, é francês. As notas de rodapé foram omitidas.*
-
-*Autoridade: exposição sistemática da doutrina, promulgada por João Paulo II (1992 e, na edição típica latina, 1997) como texto de referência; não é definição. Os nn. 232–233 remetem a Cesário de Arles e a Vigílio, e o n. 237, à Dei Filius.*
-
-_A Trindade é o mistério central da fé cristã; os Padres distinguem a *teologia*, o mistério da vida íntima de Deus, e a *economia*, as obras pelas quais ele se revela: uma esclarece a outra_
-
-> **Por que entrar.** O n. 236 dá ao leitor a chave da divisão deste eixo: as partes II a VII tratam da *teologia*; a parte VIII, da *economia*.
->
-> **Por que não.** Depende da decisão geral pendente sobre o Catecismo como fonte, e não como documento que cita as fontes: aqui valem as mesmas razões gerais contra.
-
-**232** Os cristãos são batizados em nome do Pai e do Filho e do Espírito Santo (Mt 28,19). Antes, respondem Creio a uma tríplice interrogação, que lhes pede que professem a sua fé no Pai, no Filho e no Espírito: A fé de todos os cristãos consiste na Trindade.
-
-**233** Os cristãos são batizados em nome do Pai e do Filho e do Espírito Santo, e não em nomes deles, porque é um só Deus, o Pai onipotente, e o seu Filho unigênito, e o Espírito Santo: a santíssima Trindade.
-
-**234** O mistério da santíssima Trindade é o mistério central da fé e da vida cristã. É o mistério de Deus em si mesmo. É, portanto, a fonte dos demais mistérios da fé, a luz que os ilumina. É a doutrina mais fundamental e essencial na hierarquia das verdades da fé. A história da salvação é o mesmo que a história do caminho e do modo pelo qual o Deus verdadeiro e uno, Pai, Filho e Espírito Santo, se revela aos homens e, afastados do pecado, os reconcilia consigo e os une a si.
-
-**235** Neste parágrafo se exporá brevemente como foi revelado o mistério da Trindade bem-aventurada (I); como a Igreja enunciou a doutrina da fé sobre este mistério (II); e como, enfim, Deus Pai, pelas missões divinas do Filho e do Espírito Santo, leva a efeito o seu desígnio benévolo de criação, de redenção e de santificação (III).
-
-**236** Os Padres da Igreja distinguem entre teologia e economia, designando com a primeira palavra o mistério da vida íntima de Deus-Trindade, e com a segunda todas as obras de Deus pelas quais ele se revela e comunica a sua vida. Pela economia nos é revelada a teologia; mas, inversamente, a teologia ilumina toda a economia. As obras de Deus revelam quem ele é em si mesmo; e, inversamente, o mistério do seu ser íntimo ilumina a inteligência de todas as suas obras. Assim se passa, por analogia, entre as pessoas humanas. A pessoa se manifesta no agir, e quanto melhor conhecemos uma pessoa, melhor entendemos o seu agir.
-
-**237** A Trindade é mistério da fé em sentido estrito, um dos mistérios escondidos em Deus, que, se não forem revelados por Deus, não podem ser conhecidos. Deus deixou, sem dúvida, alguns vestígios do seu ser trinitário na sua obra da criação e na sua Revelação ao longo do Antigo Testamento. Mas a intimidade do seu ser, como santa Trindade, constituía, antes da Encarnação do Filho de Deus e da missão do Espírito Santo, um mistério inacessível à só razão e também à fé de Israel.
 
 ---
 
@@ -2336,42 +2266,6 @@ Se à geração eterna do Verbo não se devem atribuir propriedades humanas, e a
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 238–242
-
-<!-- ordem: 1992 -->
-
-*Catecismo publicado por João Paulo II com a constituição apostólica Fidei depositum, 11 de outubro de 1992 (edição típica latina, 1997). Nn. 238–242 («Deus é Pai»), traduzidos do francês, língua em que foi redigido. Não consta no DH. Os nn. 2777–2785 (ousar chamar a Deus Pai) pertencem antes ao eixo 10.*
-
-*Autoridade: exposição da doutrina católica publicada pelo papa para toda a Igreja, declarada regra segura para o ensino da fé; não é definição, e cita os documentos em que a doutrina se funda.*
-
-_Em Israel, Deus é Pai como criador e pela aliança; Jesus revela que é Pai em sentido inaudito, eternamente Pai em relação ao Filho único, consubstancial a ele_
-
-> **Por que entrar.** É o texto magisterial mais completo sobre o Pai, e o seu aparato serviu de lista de conferência para esta parte.
->
-> **Por que não.** O Catecismo, como fonte, depende de uma decisão geral pendente: contá-lo como documento próprio ou apenas como quem cita outros.
-
-### N. 238
-
-A invocação de Deus como «Pai» é conhecida em muitas religiões. A divindade é muitas vezes considerada «pai dos deuses e dos homens». Em Israel, Deus é chamado Pai enquanto Criador do mundo (cf. Dt 32,6; Ml 2,10). Deus é Pai ainda mais por causa da aliança e do dom da Lei a Israel, seu «filho primogênito» (Ex 4,22). É chamado também Pai do rei de Israel (cf. 2Sm 7,14). É de modo muito especial «o Pai dos pobres», do órfão e da viúva, que estão sob a sua proteção amorosa (cf. Sl 68,6).
-
-### N. 239
-
-Ao designar Deus com o nome de «Pai», a linguagem da fé indica principalmente dois aspectos: que Deus é origem primeira de tudo e autoridade transcendente, e que é ao mesmo tempo bondade e solicitude amorosa para com todos os seus filhos. Esta ternura parental de Deus pode também ser expressa pela imagem da maternidade (cf. Is 66,13; Sl 131,2), que indica mais a imanência de Deus, a intimidade entre Deus e a sua criatura. A linguagem da fé haure assim na experiência humana dos pais, que são, de certo modo, os primeiros representantes de Deus para o homem. Mas esta experiência diz também que os pais humanos são falíveis e podem desfigurar o rosto da paternidade e da maternidade. Convém então lembrar que Deus transcende a distinção humana dos sexos. Não é nem homem nem mulher: é Deus. Transcende também a paternidade e a maternidade humanas (cf. Sl 27,10), sendo-lhes embora a origem e a medida (cf. Ef 3,14; Is 49,15): Ninguém é pai como Deus o é.
-
-### N. 240
-
-Jesus revelou que Deus é «Pai» num sentido inaudito: não o é somente enquanto Criador; é eternamente Pai em relação ao seu Filho único, que eternamente não é Filho senão em relação ao Pai: «Ninguém conhece o Filho senão o Pai, como ninguém conhece o Pai senão o Filho e aquele a quem o Filho quiser revelá-lo» (Mt 11,27).
-
-### N. 241
-
-Por isso os apóstolos confessam Jesus como «o Verbo que estava no princípio junto de Deus e que é Deus» (Jo 1,1), como «a imagem do Deus invisível» (Cl 1,15), como «o resplendor da sua glória e a efígie da sua substância» (Hb 1,3).
-
-### N. 242
-
-Na sua esteira, seguindo a tradição apostólica, a Igreja confessou em 325, no primeiro Concílio ecumênico, em Niceia, que o Filho é «consubstancial» ao Pai, isto é, um só Deus com ele. O segundo Concílio ecumênico, reunido em Constantinopla em 381, conservou essa expressão na sua formulação do Credo de Niceia e confessou «o Filho unigênito de Deus, gerado do Pai antes de todos os séculos, luz da luz, verdadeiro Deus do verdadeiro Deus, gerado, não criado, consubstancial ao Pai» (DS 150).
-
----
-
 ## João Paulo II, *Tertio millennio adveniente*, n. 49
 
 <!-- ordem: 1994 -->
@@ -3044,28 +2938,6 @@ _Contra as cristologias que fazem de Jesus uma pessoa humana em que Deus está p
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 240–242
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica (1992; edição típica latina, 1997), primeira parte, seção 2, cap. 1, art. 1, § 2, II, «O Pai», nn. 240–242. Traduzido da edição típica latina; o original, do qual ela deriva, é francês. As notas de rodapé foram omitidas. Não consta no DH. Os nn. 238–239 (o nome de Pai) ficam com a parte III, e os nn. 441–445 (Filho único de Deus), com o eixo 4.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II com a constituição apostólica* Fidei depositum*. Não é definição: reúne e cita, em síntese, a Escritura e os concílios.*
-
-_O Catecismo diz em três números o que esta parte ensina: Jesus revelou que Deus é Pai desde sempre, em relação ao Filho; os Apóstolos o confessaram Verbo e imagem; Niceia e Constantinopla I definiram-no consubstancial_
-
-> **Por que entrar.** É o resumo oficial e recente do que esta parte reúne, com a autoridade de constituição apostólica, e cita Niceia e Constantinopla I.
->
-> **Por que não.** Depende da decisão geral pendente sobre o Catecismo como fonte, e não como documento que cita as fontes: o corpus até hoje não o traduz, e ele é compilação. O original é francês, e o latim é tradução.
-
-**240.** Jesus revelou que Deus é «Pai» em sentido inaudito: Ele não é Pai apenas enquanto Criador, mas é Pai eternamente em relação ao seu Filho único, o qual eternamente não é Filho senão em relação ao seu Pai: «Ninguém conhece o Filho senão o Pai, nem alguém conhece o Pai senão o Filho e aquele a quem o Filho o quiser revelar» (Mt 11,27).
-
-**241.** Por isso, os Apóstolos confessam Jesus como o «Verbo» que «no princípio estava [...] junto de Deus, e o Verbo era Deus» (Jo 1,1), como aquele que «é a imagem do Deus invisível» (Cl 1,15) e «resplendor da sua glória e figura da sua substância» (Hb 1,3).
-
-**242.** Depois deles, a Igreja, seguindo a Tradição apostólica, confessou no ano de 325, no primeiro Concílio Ecumênico de Niceia, que o Filho é «consubstancial ao Pai», isto é, um só Deus com Ele. O segundo Concílio Ecumênico, reunido em Constantinopla no ano de 381, conservou esta expressão na sua formulação do Símbolo niceno e confessou o «Filho de Deus unigênito, nascido do Pai antes de todos os séculos, Luz de Luz, Deus verdadeiro de Deus verdadeiro, gerado, não feito, consubstancial ao Pai».
-
----
-
 ## Congregação para a Doutrina da Fé, notificação sobre *Jesus Symbol of God* de Roger Haight, seções II–III
 
 <!-- ordem: 2004 -->
@@ -3668,34 +3540,6 @@ Ao mesmo tempo, o Espírito Santo, enquanto consubstancial ao Pai e ao Filho na 
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 683–685 e 690
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (edição típica latina, 1997), nn. 683–685 e o primeiro parágrafo do n. 690. Língua usada na tradução: latim, edição típica. Não consta no DH.*
-
-*Autoridade: exposição sistemática da fé católica, promulgada por João Paulo II como regra segura para o ensino; não define dogmas novos, mas recolhe o ensinamento anterior.*
-
-_Ninguém pode dizer que Jesus é Senhor senão no Espírito Santo; ele é o primeiro a suscitar a fé e o último a ser revelado como pessoa; crer nele é professá-lo consubstancial ao Pai e ao Filho_
-
-> **Por que entrar.** Resume em poucas linhas o ensinamento desta parte e cita Gregório de Nazianzo (n. 684), cujo discurso já está no corpus.
->
-> **Por que não.** Depende da decisão geral, ainda pendente, sobre o *Catecismo* como fonte ou como documento que cita as fontes; o n. 684 repete, em tradução do latim do próprio *Catecismo*, o que se lê no original de Gregório.
-
-**683.** Ninguém pode dizer: Senhor Jesus, a não ser no Espírito Santo (1Cor 12,3). Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abba, Pai! (Gl 4,6). Este conhecimento da fé só é possível no Espírito Santo. Para estar em comunhão com Cristo, é necessário antes de tudo ser tocado pelo Espírito Santo. Ele nos precede e suscita em nós a fé. Pelo nosso Batismo, primeiro sacramento da fé, a vida, que tem a sua fonte no Pai e nos é oferecida no Filho, é comunicada de modo íntimo e pessoal pelo Espírito Santo, na Igreja:
-
-O Batismo nos dá a graça do novo nascimento em Deus Pai, por meio do seu Filho, no Espírito Santo. Pois aqueles que portam o Espírito de Deus são conduzidos ao Verbo, isto é, ao Filho; mas o Filho os apresenta ao Pai, e o Pai lhes procura a incorruptibilidade. Sem o Espírito, portanto, não é possível ver o Filho de Deus, e sem o Filho ninguém pode aproximar-se do Pai, porque o conhecimento do Pai é o Filho, e o conhecimento do Filho de Deus se faz pelo Espírito Santo.
-
-**684.** O Espírito Santo, pela sua graça, é o primeiro a despertar a nossa fé e a vida nova, que é conhecer o único Pai e aquele que ele enviou, Jesus Cristo. Ele é, contudo, o último na revelação das Pessoas da santíssima Trindade. São Gregório de Nazianzo, o Teólogo, explica esta progressão pela pedagogia da condescendência divina:
-
-O Antigo Testamento pregava abertamente o Pai, e o Filho mais obscuramente. O Novo, porém, nos mostrou claramente o Filho, e indicou de algum modo veladamente a divindade do Espírito. Agora, porém, o próprio Espírito habita conosco e se declara a nós mais abertamente. Pois não era seguro, ainda não confessada a divindade do Pai, pregar abertamente o Filho; nem, ainda não admitida a divindade do Filho, impor-nos o Espírito Santo como um fardo mais pesado, por assim dizer: [...] mas antes, por acréscimos silenciosos e [...] ascensões, e por progressos e crescimentos de claridade em claridade, a luz da Trindade brilharia com esplendores.
-
-**685.** Crer no Espírito Santo é, pois, professar que o Espírito Santo é uma das Pessoas da santíssima Trindade, consubstancial ao Pai e ao Filho, que com o Pai e o Filho é juntamente adorado e glorificado. Por isso, a respeito do mistério divino do Espírito Santo, tratou-se da questão na teologia trinitária. Aqui, portanto, só se tratará do Espírito Santo na Economia divina.
-
-**690.** Jesus é o Cristo, o ungido, porque o Espírito é a sua Unção, e tudo o que, desde a Encarnação, acontece, procede desta plenitude. Quando, por fim, Cristo foi glorificado, pode, por sua vez, enviar, da parte do Pai, o Espírito aos que nele creem: comunica-lhes a sua glória, isto é, o Espírito Santo, que o glorifica. A missão conjunta se estenderá, depois, aos filhos adotados pelo Pai no corpo do seu Filho: a missão do Espírito de adoção será uni-los a Cristo e fazer que vivam nele.
-
----
-
 # Parte VI — A processão do Espírito Santo
 
 O Espírito procede do Pai e do Filho: a fórmula latina, a grega, e o que as une.
@@ -4191,28 +4035,6 @@ _Oriente e Ocidente usaram caminhos diversos para conhecer o mistério revelado;
 O que acima se disse sobre a legítima diversidade apraz declará-lo também sobre a diversa enunciação teológica das doutrinas. Com efeito, na investigação da verdade revelada empregaram-se, no Oriente e no Ocidente, métodos e caminhos diversos para conhecer e confessar as coisas divinas. Por isso, não admira que alguns aspectos do mistério revelado sejam às vezes mais convenientemente percebidos e postos em melhor luz por uma tradição do que pela outra, de modo que aquelas várias fórmulas teológicas devem muitas vezes dizer-se antes complementares entre si do que opostas. No que toca às tradições teológicas autênticas dos orientais, deve reconhecer-se que estão excelentemente radicadas na Sagrada Escritura, são fomentadas e expressas pela vida litúrgica, nutridas pela viva tradição apostólica e pelos escritos dos Padres orientais e dos autores espirituais, e tendem à reta formação da vida, ou melhor, à plena contemplação da verdade cristã.
 
 Este sagrado Sínodo, dando graças a Deus porque muitos filhos orientais da Igreja católica, que guardam este patrimônio e desejam vivê-lo de modo mais puro e pleno, já vivem em plena comunhão com os irmãos que cultivam a tradição ocidental, declara que todo este patrimônio espiritual e litúrgico, disciplinar e teológico, em suas diversas tradições, pertence à plena catolicidade e apostolicidade da Igreja.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 246–248
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 246–248 (1992; edição típica latina, 1997; traduzido do latim, sem as notas). Não consta no DH.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II; não é definição, e as citações que traz (Florença, Leão Magno, Lyon II, Vaticano II) têm a autoridade dos textos de origem.*
-
-_A tradição latina diz «do Pai e do Filho», a oriental «do Pai por meio do Filho»; esta legítima complementaridade, se não for exacerbada, não afeta a identidade da fé_
-
-> **Por que entrar.** O n. 248 não compila: diz algo que nenhum documento anterior dissera, e foi ele que provocou o pedido de esclarecimento de 1995. Se o Catecismo entrar em algum lugar do eixo, é aqui.
->
-> **Por que não.** Depende da decisão geral pendente sobre o Catecismo como fonte, ou apenas como documento que cita outros.
-
-246. A tradição latina do símbolo professa que o Espírito procede «do Pai e do Filho» (*Filioque*). O Concílio de Florença, em 1439, explica: «O Espírito Santo [...] tem a sua essência e o seu ser subsistente juntamente do Pai e do Filho, e de ambos procede eternamente como de um só princípio e por uma única espiração [...]. E porque tudo o que é do Pai, o próprio Pai o deu ao seu Filho unigênito ao gerá-lo, exceto o ser Pai, isto mesmo, que o Espírito procede do Filho, o próprio Filho o tem eternamente do Pai, de quem também foi gerado eternamente».
-
-247. A afirmação do *Filioque* não se continha no símbolo proclamado em Constantinopla em 381. Mas o santo papa Leão, seguindo a antiga tradição latina e alexandrina, já a professara dogmaticamente em 447, ainda antes de Roma conhecer e receber, em 451, no Concílio de Calcedônia, o símbolo de 381. O uso desta fórmula no símbolo foi sendo admitido na liturgia latina pouco a pouco (entre o século VIII e o XI). A introdução da palavra *Filioque* no símbolo niceno-constantinopolitano, realizada pela liturgia latina, constitui ainda hoje um motivo de dissensão com as Igrejas ortodoxas.
-
-248. A tradição oriental exprime sobretudo a nota do Pai como primeira origem em relação ao Espírito. Ao professar o Espírito «que procede do Pai» (Jo 15,26), afirma que Ele procede do Pai por meio do Filho. A tradição ocidental, por sua vez, afirma sobretudo a comunhão consubstancial entre o Pai e o Filho, dizendo que o Espírito procede do Pai e do Filho. Ela o diz «lícita e razoavelmente», porque a ordem eterna das Pessoas divinas na comunhão consubstancial implica que o Pai, enquanto «princípio sem princípio», seja a primeira origem do Espírito, mas também que, enquanto Pai do Filho único, seja com Ele o único princípio do qual procede o Espírito, «como de um só princípio». Esta legítima complementaridade, se não for exacerbada, não afeta a identidade da fé na realidade do mesmo mistério proclamado.
 
 ---
 
@@ -5228,40 +5050,6 @@ A verdade incorrupta destes mistérios importa sumamente a toda a revelação de
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 249–255, o dogma trinitário
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (texto típico latino, 1997), nn. 249–255: a formação do dogma trinitário e o dogma em três proposições. As notas do Catecismo, que remetem às fontes, não se reproduzem; as passagens entre aspas são as que ele cita (Constantinopla II, Toledo XI, Latrão IV, a* Fides Damasi *e Florença). Não consta no DH.*
-
-*Autoridade: texto do magistério ordinário universal (Catecismo promulgado por João Paulo II); não define, mas expõe a fé da Igreja, e nas passagens entre aspas recolhe textos de autoridade maior, já presentes nesta parte.*
-
-_O dogma trinitário em três proposições: a Trindade é una, as pessoas são realmente distintas, e são relativas umas às outras_
-
-> **Por que entrar.** Os nn. 253–255 são a melhor síntese desta parte, feita só de citações de textos que o corpus já traz; serviriam de guia de leitura.
->
-> **Por que não.** Por isso mesmo é compilação, e depende de uma decisão geral pendente: se o *Catecismo* vale como fonte ou só como documento que cita.
-
-### A formação do dogma trinitário
-
-**249.** Desde o princípio, a verdade revelada sobre a santíssima Trindade esteve nas raízes da fé viva da Igreja, sobretudo por meio do Batismo. Ela encontrou a sua expressão na regra da fé batismal, enunciada na pregação, na catequese e na oração da Igreja. Fórmulas assim já se encontram nos escritos apostólicos, como testemunha esta saudação, retomada pela liturgia eucarística: «A graça do Senhor Jesus Cristo, e a caridade de Deus, e a comunhão do Espírito Santo estejam com todos vós» (2Cor 13,13).
-
-**250.** No decurso dos primeiros séculos, a Igreja procurou enunciar de modo mais explícito a sua fé trinitária, quer para penetrar mais profundamente a sua própria inteligência da fé, quer para defendê-la contra os erros que a deformavam. Esta foi a obra dos antigos concílios, ajudados pelo trabalho teológico dos Padres da Igreja e apoiados no sentido da fé do povo cristão.
-
-**251.** Para a enunciação do dogma da Trindade, a Igreja teve de desenvolver uma terminologia própria, ajudada por noções de origem filosófica: «substância», «pessoa» ou «hipóstase», «relação» etc. Ao fazê-lo, não submeteu a fé à sabedoria humana, mas deu um sentido novo, inaudito, a esses vocábulos, que daí em diante se destinavam também a significar um mistério inefável, que «infinitamente supera tudo o que podemos compreender de modo humano».
-
-**252.** A Igreja usa o vocábulo «substância» (que às vezes também se traduz por «essência» ou por «natureza») para designar o Ser divino na sua unidade; o vocábulo «pessoa» ou «hipóstase», para indicar o Pai, o Filho e o Espírito Santo na sua real distinção entre si; e o vocábulo «relação», para indicar que a distinção deles consiste em que se referem uns aos outros.
-
-### O dogma da santíssima Trindade
-
-**253.** A Trindade é Una. Não confessamos três deuses, mas um só Deus em três Pessoas: «Trindade consubstancial». As Pessoas divinas não dividem entre si a única divindade, mas cada uma delas é Deus inteiro: «porque o mesmo é o Pai que o Filho, o mesmo o Filho que o Pai, o mesmo o Pai e o Filho que o Espírito Santo: isto é, por natureza um só Deus». «Cada uma das três Pessoas é aquela realidade, isto é, a substância, a essência ou natureza divina».
-
-**254.** As Pessoas divinas são realmente distintas entre si. «Veneramos e confessamos: um só Deus, mas não como solitário». «Pai», «Filho», «Espírito Santo» não são simplesmente nomes que designam modos do Ser divino, porque eles são realmente distintos entre si: «Pois não é o mesmo o Pai que o Filho, nem o Filho o mesmo que o Pai, nem o Espírito Santo o mesmo que é o Pai ou o Filho». Distinguem-se entre si pelas relações de origem: «É o Pai que gera, e o Filho que é gerado, e o Espírito Santo que procede». A Unidade divina é Trina.
-
-**255.** As Pessoas divinas são relativas umas às outras. A distinção real das Pessoas entre si, porque não divide a unidade divina, consiste somente nas relações pelas quais umas se referem às outras: «Nos nomes relativos das Pessoas, o Pai refere-se ao Filho, o Filho ao Pai, o Espírito Santo a ambos; e, como as Três Pessoas se dizem relativamente, crê-se contudo uma só natureza ou substância». Entre elas, com efeito, «tudo é uno, onde não obsta a oposição de relação». «Por causa desta unidade, o Pai está inteiro no Filho, inteiro no Espírito Santo; o Filho está inteiro no Pai, inteiro no Espírito Santo; o Espírito Santo está inteiro no Pai, inteiro no Filho».
-
----
-
 # Parte VIII — As missões e a inabitação
 
 O Pai envia o Filho e o Espírito Santo, e a Trindade vem habitar no justo.
@@ -5801,44 +5589,6 @@ _A presença e a ação do Espírito são universais, mas é o mesmo Espírito q
 Este Espírito é o mesmo que operou na encarnação, na vida, na morte e na ressurreição de Jesus, e que opera na Igreja. Não se põe, portanto, como alternativa a Cristo, nem preenche um vazio que por vezes se pensa haver entre Cristo e o Logos. O que o Espírito opera nos corações dos homens, nas culturas e nas religiões, prepara para o evangelho, e não pode deixar de ter relação com Cristo, Verbo feito carne pela ação do Espírito, a fim de que, homem perfeito, salvasse a todos e recapitulasse todas as coisas.
 
 A ação universal do Espírito nunca se deve separar da ação peculiar que ele desenvolve no corpo de Cristo, que é a Igreja. Pois é sempre o Espírito que opera, quer quando vivifica a Igreja e a estimula a anunciar Cristo, quer quando semeia e cultiva os seus dons em todos os homens e povos, conduzindo a Igreja a descobri-los, promovê-los e acolhê-los pelo diálogo. Toda presença do Espírito deve ser acolhida com estima e gratidão, mas discerni-la compete à Igreja, à qual Cristo deu o seu Espírito para a conduzir a toda a verdade (cf. Jo 16,13).
-
----
-
-## *Catecismo da Igreja Católica*, nn. 257–260 e 689–690
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado em 11 de outubro de 1992 (edição típica latina, 1997). Nn. 257–260 (sem as notas) e nn. 689–690 (o último, sem a citação de Gregório de Nissa que o fecha). Texto latino da edição típica; o original de 1992 é francês. Não consta no DH.*
-
-*Autoridade: o Catecismo foi promulgado por João Paulo II como exposição da doutrina católica; não é, porém, definição, e cita, em notas, os concílios e os Padres de que depende. Aqui, os nn. 258 e 690 apoiam-se em Constantinopla II e em Florença.*
-
-_Toda a economia divina é obra comum das três pessoas, e cada uma a realiza segundo a sua propriedade pessoal; as missões do Filho e do Espírito são conjuntas, distintas e inseparáveis; e o fim é sermos habitados pela Trindade_
-
-> **Por que entrar.** o n. 258 é a formulação mais clara do equilíbrio entre operação comum e propriedade pessoal; os nn. 689–690 dizem a missão conjunta do Filho e do Espírito; e o n. 260 liga as missões à inabitação.
->
-> **Por que não.** depende da decisão geral, ainda pendente, sobre o Catecismo como fonte, ou só como documento que cita os textos que o projeto já traz; quase tudo o que ele diz aqui já está, na fonte, nos trechos de Constantinopla II, de Florença e de Leão XIII. Quanto à língua: traduzi do latim da edição típica, e não do francês do original.
-
-### Nn. 257–260
-
-_As missões, a operação comum e a inabitação_
-
-**257.** «Ó luz, beata Trindade e Unidade primeira!» Deus é a bem-aventurança eterna, a vida imortal, a luz que não se apaga. Deus é amor: Pai, Filho e Espírito Santo. Deus quer comunicar livremente a glória da sua vida bem-aventurada. Este é o seu «beneplácito» (Ef 1,9), que concebeu antes da criação do mundo no seu Filho amado, e assim «nos predestinou à adoção filial por Jesus Cristo» (Ef 1,5), isto é, «nos predestinou a sermos conformes à imagem do seu Filho» (Rm 8,29), pelo «Espírito de adoção filial» (Rm 8,15). Este desígnio é uma graça «que nos foi dada antes dos tempos eternos» (2Tm 1,9), procedente imediatamente do amor trinitário. Desenvolve-se na obra da criação e, depois da queda, em toda a história da salvação, nas missões do Filho e do Espírito, que a missão da Igreja continua.
-
-**258.** Toda a economia divina é obra comum das três Pessoas divinas. Com efeito, como a Trindade não tem senão uma só e mesma natureza, assim também tem uma só e mesma operação. «O Pai, o Filho e o Espírito Santo não são três princípios da criatura, mas um só princípio». Cada Pessoa divina, contudo, realiza a obra comum segundo a sua propriedade pessoal. Assim a Igreja, seguindo o Novo Testamento, professa: «Um só [...] Deus e Pai, de quem procedem todas as coisas; e um só Senhor Jesus Cristo, por quem todas as coisas existem; e um só Espírito Santo, em quem são todas as coisas». As missões divinas da Encarnação do Filho e do dom do Espírito Santo manifestam sobretudo as propriedades das Pessoas divinas.
-
-**259.** Toda a economia divina, obra ao mesmo tempo comum e pessoal, dá a conhecer tanto a propriedade das Pessoas divinas como a sua única natureza. Toda a vida cristã é também comunhão com cada uma das Pessoas divinas, sem de modo algum as separar. Quem glorifica o Pai, fá-lo pelo Filho no Espírito Santo; quem segue Cristo, fá-lo porque o Pai o atrai e o Espírito o move.
-
-**260.** O fim último de toda a economia divina é a entrada das criaturas na unidade perfeita da bem-aventurada Trindade. Mas já agora somos chamados a ser habitados pela santíssima Trindade. Diz, com efeito, o Senhor: Se alguém me ama, guardará a minha palavra, e meu Pai o amará, e viremos a ele e faremos morada nele (Jo 14,23):
-
-«Ó meu Deus, Trindade que adoro, ajudai-me a esquecer-me inteiramente de mim, para me estabelecer em vós, imóvel e serena, como se a minha alma já estivesse na eternidade; que nada possa perturbar a minha paz nem tirar-me de vós, ó meu Imutável, mas que cada momento do tempo me leve mais fundo na profundidade do vosso mistério! Pacificai a minha alma; fazei dela o vosso céu, a vossa morada amada e o lugar do vosso repouso. Que eu nunca vos deixe lá sozinho, mas esteja lá toda inteira convosco, toda desperta na minha fé, toda em adoração, toda entregue à vossa ação criadora».
-
-### Nn. 689–690
-
-_A missão conjunta do Filho e do Espírito_
-
-**689.** Aquele que o Pai enviou aos nossos corações, o Espírito do seu Filho, é verdadeiramente Deus. Consubstancial ao Pai e ao Filho, é inseparável deles, tanto na vida íntima da Trindade como no seu dom de amor pelo mundo. Mas a fé da Igreja, adorando a santíssima Trindade vivificante, consubstancial e indivisível, professa também a distinção das Pessoas. Quando o Pai envia o seu Verbo, envia sempre o seu Espírito: missão conjunta em que o Filho e o Espírito Santo são distintos, mas inseparáveis. Cristo é, sem dúvida, quem aparece, ele que é a imagem visível do Deus invisível, mas é o Espírito Santo quem o revela.
-
-**690.** Jesus é o Cristo, o «ungido», porque o Espírito é a sua unção, e tudo o que acontece desde a Encarnação decorre desta plenitude. Quando, por fim, Cristo é glorificado, pode, por sua vez, enviar o Espírito, junto do Pai, aos que nele creem: comunica-lhes a sua glória, isto é, o Espírito Santo, que o glorifica. Daí em diante a missão conjunta se estende aos filhos adotados pelo Pai no corpo do seu Filho: a missão do Espírito de adoção será uni-los a Cristo e fazê-los viver nele.
 
 ---
 

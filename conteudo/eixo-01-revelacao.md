@@ -508,32 +508,6 @@ _O Concílio, ouvindo religiosamente a palavra de Deus, propõe-se expor a doutr
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 65–67
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992, nn. 65–67 (edição típica latina, 1997; a redação foi francesa). Não consta no DH.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II como regra segura para o ensino da fé; não é, em si, definição, e recolhe o que o magistério anterior ensinou.*
-
-_Cristo é a Palavra única e definitiva; a revelação está completa, embora não plenamente explicitada, e as revelações privadas não pertencem ao depósito da fé_
-
-> **Por que entrar.** O n. 67 é o único texto de alcance universal sobre as revelações privadas, e o n. 66 é a dobradiça entre esta parte e a parte VI (revelação encerrada, mas não de todo explicitada).
->
-> **Por que não.** O Catecismo é um compêndio, e o projeto prefere as fontes; admiti-lo aqui abre a porta a citá-lo em todos os eixos. Depende da decisão geral pendente sobre o Catecismo como fonte.
-
-**65.** Muitas vezes e de muitos modos falou Deus outrora aos pais pelos profetas; nestes últimos dias falou-nos por meio do Filho (Hb 1,1–2). Cristo, Filho de Deus feito homem, é a Palavra única, perfeita e insuperável do Pai. Nele disse tudo, e não haverá outra palavra além desta. São João da Cruz, depois de tantos outros, exprime-o com clareza, comentando Hb 1,1–2:
-
-Pois, dando-nos, como deu, o seu Filho, que é a sua única e só Palavra, tudo nos falou de uma só vez neste único Verbo, e nada mais tem a dizer. […] Com efeito, o que antes falava por partes aos profetas, já o disse todo nele, dando-nos o todo, isto é, o seu Filho. Por isso, quem agora quisesse interrogar a Deus em alguma coisa, ou pedir-lhe alguma visão ou revelação, não só faria uma tolice, mas pareceria fazer injúria a Deus, por não fixar os olhos inteiramente em Cristo, ou por buscar outra coisa ou novidade fora dele.
-
-**66.** A economia cristã, portanto, sendo a aliança nova e definitiva, nunca passará, e já não se deve esperar nenhuma nova revelação pública antes da manifestação gloriosa de nosso Senhor Jesus Cristo. Contudo, embora a revelação esteja completa, não está plenamente explicitada; cabe à fé cristã compreender gradualmente, no decurso dos séculos, toda a sua amplitude.
-
-**67.** Ao longo dos séculos houve revelações ditas *privadas*, algumas das quais foram reconhecidas pela autoridade da Igreja. Estas, porém, não pertencem ao depósito da fé. O seu papel não é *melhorar* nem *completar* a revelação definitiva de Cristo, mas ajudar a que ela, em certo período da história, seja levada mais plenamente à vida. O senso dos fiéis, sob a direção do magistério da Igreja, sabe discernir e acolher o que, nessas revelações, constitui um apelo autêntico de Cristo ou dos santos à Igreja.
-
-A fé cristã não pode aceitar *revelações* que pretendam superar ou corrigir a revelação da qual Cristo é a consumação. É o caso de certas religiões não cristãs e de algumas seitas recentes, que se apoiam em tais *revelações*.
-
----
-
 ## João Paulo II, *Fides et ratio*, n. 11
 
 *Carta encíclica sobre as relações entre fé e razão, 14 de setembro de 1998.*
@@ -1959,70 +1933,6 @@ Na realidade, como lembrou o cardeal Poupard, Roberto Belarmino, que percebera a
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 105–119 e 120–130 — A Escritura
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (edição típica latina, 1997). Primeira parte, seção 1, cap. 2, art. 3: nn. 105–108 (inspiração e verdade), 112–119 (critérios e sentidos da Escritura), 121–122 e 128–130 (o Antigo Testamento e a unidade dos dois Testamentos); ficam de fora os nn. 109–111, o catálogo do cânon (120) e os nn. 123–127. Original latino. Não consta no DH.*
-
-*Autoridade: compêndio do magistério ordinário da Igreja, promulgado por João Paulo II com a constituição apostólica* Fidei depositum*, norma segura para o ensino da fé; recolhe e articula textos de concílios, Padres e papas.*
-
-_A Escritura tem Deus por autor, ensina sem erro a verdade da salvação e se lê segundo três critérios; reconhecem-se nela o sentido literal e o espiritual (alegórico, moral, anagógico); os dois Testamentos formam uma unidade_
-
-> **Por que entrar.** Os nn. 115–119 são a única exposição magisterial ordenada dos quatro sentidos da Escritura; o n. 108 traz a frase sobre o cristianismo não ser religião do livro.
->
-> **Por que não.** É compêndio, e o Catecismo é, no projeto, uma questão de princípio ainda por decidir (fonte, ou documento que cita: mesma questão do CIC 65–67, na parte I). A *Verbum Domini* 37, que o eixo já tem, cobre os sentidos da Escritura.
-
-**105.** Deus é o autor da Sagrada Escritura. «As coisas divinamente reveladas, que se contêm e se exprimem por escrito na Sagrada Escritura, foram consignadas sob o sopro do Espírito Santo.»
-
-«A santa madre Igreja, pela fé apostólica, tem por sagrados e canônicos os livros inteiros do Antigo e do Novo Testamento, com todas as suas partes, porque, escritos sob a inspiração do Espírito Santo, têm Deus por autor e como tais foram entregues à própria Igreja.»
-
-**106.** Deus inspirou os autores humanos dos Livros Sagrados. «Na composição dos livros sagrados, Deus escolheu homens e serviu-se deles no uso das suas próprias faculdades e capacidades, de modo que, agindo ele mesmo neles e por meio deles, escrevessem como verdadeiros autores tudo aquilo, e só aquilo, que ele quisesse.»
-
-**107.** Os livros inspirados ensinam a verdade. «Sendo, portanto, tudo o que os autores inspirados, ou hagiógrafos, afirmam, tido por afirmado pelo Espírito Santo, deve-se professar que os livros da Escritura ensinam com firmeza, com fidelidade e sem erro a verdade que Deus quis consignar nas sagradas letras para a nossa salvação.»
-
-**108.** A fé cristã, contudo, não é uma «religião do Livro». O cristianismo é a religião da «Palavra» de Deus: Palavra que é, na verdade, «não um verbo escrito e mudo, mas o Verbo encarnado e vivo». É necessário que Cristo, Verbo eterno do Deus vivo, nos abra o sentido pelo Espírito Santo, para que entendamos as Escrituras, a fim de que elas não permaneçam como letra morta.
-
-**112.** 1. Prestar grande atenção «ao conteúdo e à unidade de toda a Escritura». Pois, embora os livros que a compõem sejam muito diversos, a Escritura é una em razão da unidade do desígnio de Deus, cujo centro e cujo coração aberto depois da sua Páscoa é Cristo Jesus.
-
-«Pelo coração de Cristo entende-se a Sagrada Escritura, que manifesta o coração de Cristo. Este estava fechado antes da paixão, porque a Escritura era obscura; mas está aberto depois da paixão, porque os que agora a compreendem consideram e discernem como as profecias devem ser explicadas.»
-
-**113.** 2. Ler depois a Escritura «tendo em conta a Tradição viva de toda a Igreja». Segundo um adágio dos Padres, a Sagrada Escritura está escrita mais no coração da Igreja do que em instrumentos materiais. Com efeito, a Igreja traz na sua Tradição a memória viva da Palavra de Deus, e o Espírito Santo lhe dá a interpretação espiritual da Escritura («... segundo o sentido espiritual que o Espírito dá à Igreja»).
-
-**114.** 3. Ter atenta consideração da analogia da fé. Por «analogia da fé» entendemos a coerência das verdades da fé entre si e dentro de todo o desígnio da Revelação.
-
-**115.** Segundo uma antiga tradição, podem distinguir-se dois sentidos da Escritura: o literal e o espiritual; este último, por sua vez, subdivide-se em alegórico, moral e anagógico. A profunda conspiração dos quatro sentidos garante à leitura viva da Escritura na Igreja todas as suas riquezas.
-
-**116.** O sentido literal. É o sentido significado pelas palavras da Escritura e descoberto pela exegese que observa as regras da reta interpretação. «Todos os sentidos [da Sagrada Escritura] se fundam sobre um só, o literal.»
-
-**117.** O sentido espiritual. Por causa da unidade do desígnio de Deus, não só o texto da Escritura, mas também as coisas e os acontecimentos de que o texto fala podem ser sinais.
-
-1. O sentido alegórico. Podemos adquirir uma compreensão mais profunda dos acontecimentos reconhecendo a sua significação em Cristo; assim, a travessia do Mar Vermelho é sinal da vitória de Cristo e, por isso, do Batismo.
-
-2. O sentido moral. Os acontecimentos narrados na Escritura devem levar-nos a agir com justiça. Eles foram escritos «para nossa correção» (1Cor 10,11).
-
-3. O sentido anagógico. Do mesmo modo, é possível ver as coisas e os acontecimentos na sua significação eterna, enquanto nos conduzem (em grego, *anagoge*) à nossa Pátria. Assim, a Igreja na terra é sinal da Jerusalém celeste.
-
-**118.** Um dístico composto na Idade Média resume numa síntese o que significam os quatro sentidos:
-
-A letra ensina os fatos; a alegoria, o que deves crer; o sentido moral, o que deves fazer; a anagogia, para onde deves tender.
-
-**119.** «Compete aos exegetas trabalhar segundo estas regras para uma inteligência mais profunda e uma exposição mais clara do sentido da Sagrada Escritura, a fim de que, por assim dizer com estudo preparatório, amadureça o juízo da Igreja. Pois tudo isto, quanto ao modo de interpretar a Escritura, está sujeito em última instância ao juízo da Igreja, que exerce o mandato e o ministério divino de guardar e interpretar a palavra de Deus.»
-
-«Quanto a mim, eu não creria no Evangelho se não me movesse a isso a autoridade da Igreja católica.»
-
-**121.** O Antigo Testamento é parte inamissível da Sagrada Escritura. Os seus livros são divinamente inspirados e conservam valor permanente, porque a Antiga Aliança nunca foi revogada.
-
-**122.** Com efeito, «a economia do Antigo Testamento estava disposta sobretudo para preparar o advento de Cristo, Redentor de todos [...]». Os livros do Antigo Testamento, «embora contenham também coisas imperfeitas e temporárias», testemunham toda a pedagogia divina do amor salvífico de Deus: neles «se encerram sublimes doutrinas sobre Deus e uma sabedoria salutar sobre a vida do homem, e admiráveis tesouros de orações», neles «por fim se oculta o mistério da nossa salvação».
-
-**128.** A Igreja, desde os tempos apostólicos e depois constantemente na Tradição, iluminou a unidade do desígnio divino nos dois Testamentos por meio da tipologia. Esta discerne nas obras de Deus realizadas sob o Antigo Testamento prefigurações do que Deus, na plenitude dos tempos, cumpriu na pessoa do seu Filho encarnado.
-
-**129.** Os cristãos, portanto, leem o Antigo Testamento à luz de Cristo morto e ressuscitado. Esta leitura tipológica mostra o conteúdo inexaurível do Antigo Testamento. Não deve, porém, fazer esquecer que ele conserva o seu valor próprio de Revelação, confirmado pelo próprio Senhor nosso. De resto, o Novo Testamento exige também ser lido à luz do Antigo. A primitiva catequese cristã recorria constantemente a isto. Segundo um antigo adágio, o Novo Testamento está oculto no Antigo, enquanto o Antigo está desvelado no Novo: assim se faz que «no Antigo o Novo se oculte e no Novo o Antigo se manifeste».
-
-**130.** A tipologia significa o dinamismo em direção ao cumprimento do desígnio divino, quando «Deus for tudo em todos» (1Cor 15,28). Assim, por exemplo, a vocação dos Patriarcas e o Êxodo do Egito não perdem o seu valor próprio no desígnio de Deus pelo fato de serem ao mesmo tempo etapas intermediárias dele.
-
----
-
 ## Pontifícia Comissão Bíblica, *A interpretação da Bíblia na Igreja*, I.F
 
 > **Por que entrar.** é o documento de referência da exegese católica, e este trecho responde de frente a uma dificuldade muito comum entre leitores católicos — a leitura fundamentalista —, mostrando que o problema dela é, no fundo, cristológico. Pelo critério 2.1(c), a influência é indiscutível.
@@ -2825,48 +2735,6 @@ Mas é totalmente contraditória a noção de Tradição que se opõe ao Magist�
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 75–83 — a Tradição apostólica e as tradições
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (edição típica latina, 1997), nn. 75–83: a transmissão da Revelação, a Tradição e a Escritura. Texto latino de vatican.va. Não consta no DH.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II como regra segura para o ensino da fé; nestes números reúne, quase só em citações, a* Dei Verbum *7–10.*
-
-_A Tradição apostólica transmite a Palavra de Deus pela sucessão dos bispos, une-se à Escritura numa só fonte, e distingue-se das tradições teológicas, disciplinares, litúrgicas ou devocionais, que podem ser mantidas, mudadas ou abandonadas_
-
-> **Por que entrar.** O n. 83 é o único texto magisterial que faz, com todas as letras, a distinção entre a Tradição e as tradições, a mesma que o trecho sobre Trento (sessão VII, cân. 13) queria ilustrar.
->
-> **Por que não.** Depende da decisão geral pendente sobre o Catecismo (fonte própria, ou apenas documento que cita o magistério); e os números são, em boa parte, citação da *Dei Verbum*, já no corpus.
-
-**75.** «Cristo Senhor, em quem se consuma toda a Revelação do Deus altíssimo, mandou aos Apóstolos que pregassem a todos, como fonte de toda verdade salutar e de toda disciplina de costumes, o Evangelho, antes prometido pelos Profetas, que Ele mesmo cumpriu e promulgou com a sua própria boca, comunicando-lhes os dons divinos.»
-
-**76.** Segundo o mandato do Senhor, a transmissão do Evangelho fez-se de dois modos:
-
-— de viva voz, «pelos Apóstolos, que, na pregação oral, nos exemplos e nas instituições, transmitiram o que tinham recebido da boca, da convivência e das obras de Cristo, ou o que tinham aprendido por sugestão do Espírito Santo»;
-
-— por escrito, «por aqueles Apóstolos e varões apostólicos que, sob a inspiração do mesmo Espírito Santo, puseram por escrito o anúncio da salvação».
-
-**77.** «Para que o Evangelho se conservasse sempre íntegro e vivo na Igreja, os Apóstolos deixaram como sucessores os Bispos, "entregando-lhes o seu próprio lugar de magistério"». Com efeito, «a pregação apostólica, que se exprime de modo especial nos livros inspirados, devia conservar-se por uma sucessão ininterrupta até a consumação dos tempos».
-
-**78.** Esta transmissão viva, realizada no Espírito Santo, enquanto distinta da sagrada Escritura, ainda que estreitamente ligada a ela, chama-se Tradição. Por ela «a Igreja, na sua doutrina, na sua vida e no seu culto, perpetua e transmite a todas as gerações tudo o que ela é, tudo o que ela crê». «Os ditos dos santos Padres testemunham a presença vivificante desta Tradição, cujas riquezas se vertem na prática e na vida da Igreja que crê e que ora.»
-
-**79.** Assim, a comunicação de Si mesmo, que o Pai realizou por meio do seu Verbo no Espírito Santo, permanece presente e atuante na Igreja: «Deus, que outrora falou, dialoga sem interrupção com a Esposa do seu Filho amado, e o Espírito Santo, por quem a voz viva do Evangelho ressoa na Igreja, e por ela no mundo, conduz os que creem a toda a verdade e faz habitar neles abundantemente a palavra de Cristo.»
-
-**80.** «A sagrada Tradição e a sagrada Escritura estão, pois, estreitamente ligadas e comunicam-se entre si. Ambas, com efeito, brotando da mesma fonte divina, de certo modo se fundem numa só e tendem ao mesmo fim.» Ambas tornam presente e fecundo na Igreja o mistério de Cristo, que prometeu permanecer com os seus «todos os dias, até a consumação dos séculos» (Mt 28,20).
-
-**81.** «A sagrada Escritura é a palavra de Deus, enquanto é consignada por escrito sob a inspiração do Espírito divino.»
-
-«A sagrada Tradição, por sua vez, transmite integralmente aos sucessores dos Apóstolos a Palavra de Deus, confiada aos Apóstolos por Cristo Senhor e pelo Espírito Santo, para que eles, iluminados pelo Espírito da verdade, a guardem fielmente com a sua pregação, a exponham e a difundam.»
-
-**82.** Daí se segue que a Igreja, a quem foram confiadas a transmissão e a interpretação da Revelação, «não tira só da sagrada Escritura a sua certeza a respeito de tudo o que foi revelado. Por isso, ambas devem ser recebidas e veneradas com igual afeto de piedade e com igual reverência».
-
-**83.** A Tradição de que aqui falamos procede dos Apóstolos e transmite o que eles receberam do ensinamento e do exemplo de Jesus e o que o Espírito Santo lhes ensinou. Com efeito, a primeira geração dos cristãos ainda não tinha escrito o Novo Testamento, e o próprio Novo Testamento atesta o processo da Tradição viva.
-
-Dela devem distinguir-se as «tradições» teológicas, disciplinares, litúrgicas ou devocionais, nascidas no decorrer do tempo nas Igrejas locais. Estas são formas particulares sob as quais a grande Tradição recebe expressões adaptadas aos diversos lugares e às diversas épocas. À sua luz, sob a guia do Magistério da Igreja, podem ser mantidas, mudadas ou até abandonadas.
-
----
-
 ## Bento XVI, *Verbum Domini*, nn. 17–18 — a Tradição viva e a Escritura
 
 <!-- ordem: 2010 -->
@@ -3368,40 +3236,6 @@ O cânon pertence a este eixo pela distinção que a sua formulação impõe. Os
 **13.** Se alguém disser que os ritos recebidos e aprovados da Igreja católica, costumeiramente empregados na administração solene dos sacramentos, podem ser desprezados, ou omitidos sem pecado ao arbítrio dos ministros, ou mudados por qualquer pastor das igrejas em outros novos, seja anátema.
 
 --- -->
-
-## *Catecismo da Igreja Católica*, nn. 80–82, 84–87 e 95 — um só depósito
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (edição típica latina, 1997), nn. 80–82, 84–87 e 95. Texto latino de vatican.va. Não consta no DH.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II como regra segura para o ensino da fé; nestes números reúne, quase só em citações, a* Dei Verbum *8–10.*
-
-_Tradição, Escritura e magistério formam um só depósito: as duas primeiras brotam da mesma fonte e têm de ser veneradas com igual piedade, o magistério serve a Palavra, e nenhum dos três subsiste sem os outros_
-
-> **Por que entrar.** Reúne num só lugar o que a *Dei Verbum* 9–10 diz sobre a relação entre os três, em linguagem de catecismo.
->
-> **Por que não.** Nada acrescenta à *Dei Verbum* 9–10, que transcreve; e depende da decisão geral pendente sobre o Catecismo (fonte própria, ou apenas documento que cita o magistério). Fora, se o Catecismo não for admitido por princípio.
-
-**80.** «A sagrada Tradição e a sagrada Escritura estão, pois, estreitamente ligadas e comunicam entre si. Com efeito, ambas, brotando da mesma fonte divina, de certo modo se fundem numa só e tendem ao mesmo fim.» Ambas tornam presente e fecundo na Igreja o mistério de Cristo, que prometeu permanecer com os seus «todos os dias, até a consumação dos séculos» (Mt 28,20).
-
-**81.** «A sagrada Escritura é a fala de Deus, enquanto consignada por escrito sob o sopro do Espírito divino.»
-
-«A sagrada Tradição, por sua vez, transmite integralmente aos seus sucessores a Palavra de Deus, confiada aos Apóstolos por Cristo Senhor e pelo Espírito Santo, para que eles, iluminados pelo Espírito da verdade, a guardem fielmente na sua pregação, a exponham e a difundam.»
-
-**82.** Daí se segue que a Igreja, a quem foram confiadas a transmissão e a interpretação da Revelação, «não tira só da sagrada Escritura a sua certeza acerca de todas as coisas reveladas. Por isso, ambas devem ser recebidas e veneradas com igual afeto de piedade e reverência».
-
-**84.** O depósito da fé, que se contém na sagrada Tradição e na sagrada Escritura, foi confiado pelos Apóstolos à Igreja inteira. «Apegado a ele, todo o povo santo, unido aos seus Pastores, persevera constantemente na doutrina dos Apóstolos, na comunhão, na fração do pão e nas orações, de modo que, na conservação, no exercício e na profissão da fé transmitida, se faça singular a concórdia dos prelados e dos fiéis.»
-
-**85.** «O ofício de interpretar autenticamente a Palavra de Deus, escrita ou transmitida, foi confiado somente ao magistério vivo da Igreja, cuja autoridade se exerce em nome de Jesus Cristo», isto é, aos bispos em comunhão com o sucessor de Pedro, o bispo de Roma.
-
-**86.** «Este magistério, por certo, não está acima da Palavra de Deus, mas a serve, ensinando apenas o que foi transmitido, enquanto, por mandato divino e com a assistência do Espírito Santo, o ouve piamente, o guarda santamente e o expõe fielmente, e haure deste único depósito da fé tudo o que propõe para ser crido como divinamente revelado.»
-
-**87.** Os fiéis, lembrados da palavra de Cristo aos Apóstolos: «Quem vos ouve, ouve-me» (Lc 10,16), recebem com docilidade as doutrinas e normas que os seus Pastores lhes dão de diversas formas.
-
-**95.** «Fica claro, portanto, que a sagrada Tradição, a sagrada Escritura e o magistério da Igreja, segundo o sapientíssimo desígnio de Deus, estão de tal modo ligados e associados entre si que um sem os outros não subsiste, e todos juntos, cada um a seu modo, sob a ação de um só Espírito Santo, contribuem eficazmente para a salvação das almas.»
-
----
 
 ## João Paulo II, *Fides et ratio*, n. 55 (parte final) — o biblicismo
 
@@ -4678,74 +4512,6 @@ _Ao Deus que revela, o homem responde entregando-se inteiro a ele pela fé_
 _O ato de fé é voluntário por sua própria natureza: ninguém deve ser forçado a abraçar a fé contra a vontade_
 
 É um dos capítulos principais da doutrina católica, contido na palavra de Deus e constantemente pregado pelos Padres, que o homem deve responder a Deus crendo voluntariamente; por isso ninguém deve ser forçado a abraçar a fé contra a vontade. Com efeito, o ato de fé é voluntário por sua própria natureza, pois o homem, remido por Cristo Salvador e chamado, por Jesus Cristo, à adoção de filhos, não pode aderir a Deus que se revela a si mesmo, a não ser que, atraído pelo Pai, preste a Deus um obséquio racional e livre de fé. Está portanto plenamente de acordo com a índole da fé que, em matéria religiosa, se exclua qualquer gênero de coação da parte dos homens. E assim o princípio da liberdade religiosa contribui não pouco para fomentar aquela situação de coisas em que os homens possam ser livremente convidados à fé cristã, abraçá-la espontaneamente e professá-la ativamente em toda a sua maneira de viver.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 150–165
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 150–165 (primeira parte, seção primeira, cap. 3, art. 1: «Creio»; promulgado em 1992, texto típico latino de 1997). Não consta no DH.*
-
-*Autoridade: exposição sistemática da doutrina da Igreja, promulgada por João Paulo II como regra segura para o ensino da fé; não é, em si, definição, e cita as fontes (Vaticano I, Vaticano II, Tomás de Aquino).*
-
-_As características da fé: é graça, ato humano, ligada à inteligência, livre, necessária, perseverante e começo da vida eterna_
-
-> **Por que entrar.** É a síntese mais ordenada que existe sobre a fé, e as suas notas serviram de roteiro a esta parte.
->
-> **Por que não.** É compêndio (ver a parte I), e tudo o que afirma está nas fontes que a parte já traz. Depende da decisão geral pendente sobre o Catecismo como fonte.
-
-**150.** A fé é, antes de tudo, adesão pessoal do homem a Deus; ao mesmo tempo, e inseparavelmente, é assentimento livre a toda a verdade revelada por Deus. Enquanto adesão pessoal a Deus e assentimento à verdade por ele revelada, a fé cristã difere da fé numa pessoa humana. É bom e justo confiar-se plenamente a Deus e crer de modo absoluto no que ele disse. Seria vão e falso pôr essa fé em alguma criatura.
-
-### Crer em Jesus Cristo, Filho de Deus
-
-**151.** Para o cristão, crer em Deus é inseparavelmente crer naquele que ele enviou, o seu Filho amado, no qual pôs o seu agrado; Deus nos disse que o escutássemos. O próprio Senhor disse aos seus discípulos: *Credes em Deus, crede também em mim* (Jo 14,1). Podemos crer em Jesus Cristo porque ele é Deus, o Verbo feito carne: *Deus ninguém jamais o viu; o Deus unigênito, que está no seio do Pai, esse o deu a conhecer* (Jo 1,18). Porque ele *viu o Pai* (Jo 6,46), só ele o conhece e tem o poder de revelá-lo.
-
-### Crer no Espírito Santo
-
-**152.** É impossível crer em Jesus Cristo sem participar do seu Espírito. É o Espírito Santo que revela aos homens quem é Jesus. Com efeito, *ninguém pode dizer: "Jesus é Senhor", a não ser no Espírito Santo* (1Cor 12,3). *O Espírito, com efeito, perscruta tudo, até as profundezas de Deus. [...] As coisas de Deus, ninguém as conheceu senão o Espírito de Deus* (1Cor 2,10-11). Só Deus conhece plenamente a Deus. Cremos no Espírito Santo porque ele é Deus.
-
-### A fé é uma graça
-
-**153.** Quando Simão Pedro confessou que Jesus é o Cristo, o Filho do Deus vivo, Jesus declarou-lhe que essa revelação não lhe tinha vindo da carne e do sangue, mas do seu Pai *que está nos céus* (Mt 16,17). A fé é dom de Deus, virtude sobrenatural por ele infundida. *Para que se preste esta fé, é necessária a graça de Deus, que previne e auxilia, e os auxílios interiores do Espírito Santo, que move o coração e o converte a Deus, abre os olhos da mente e dá a todos a suavidade em consentir e crer na verdade.*
-
-### A fé é um ato humano
-
-**154.** Crer só é possível pela graça e pelos auxílios interiores do Espírito Santo. Mas não é menos verdade que crer é um ato verdadeiramente humano. Não é contrário nem à liberdade nem à inteligência do homem confiar em Deus e aderir às verdades por ele reveladas. Mesmo nas relações humanas não é contrário à nossa própria dignidade crer no que outros homens dizem de si mesmos e das suas intenções, e confiar nas suas promessas (como quando um homem e uma mulher contraem matrimônio), para assim entrar em mútua comunhão. Por conseguinte, é ainda menos contrário à nossa dignidade *prestar pela fé o pleno obséquio da inteligência e da vontade a Deus que se revela*, e assim entrar em comunhão íntima com ele.
-
-**155.** Na fé, a inteligência e a vontade humanas cooperam com a graça divina: *Crer é um ato da inteligência que assente à verdade divina, por império da vontade movida por Deus mediante a graça.*
-
-### A fé e a inteligência
-
-**156.** O motivo de crer não é que as verdades reveladas apareçam como verdadeiras e inteligíveis à luz da nossa razão natural. Cremos *por causa da autoridade do próprio Deus que revela, o qual não pode nem enganar-se nem enganar*. *Para que, contudo, o obséquio da nossa fé fosse conforme à razão, quis Deus que aos auxílios interiores do Espírito Santo se juntassem argumentos exteriores da sua revelação.* Assim, os milagres de Cristo e dos santos, as profecias, a propagação e a santidade da Igreja, a sua fecundidade e estabilidade, *são sinais certíssimos da revelação divina e acomodados à inteligência de todos*, motivos de credibilidade que mostram que *o assentimento da fé de modo algum é um movimento cego do espírito*.
-
-**157.** A fé é certa, mais certa do que todo conhecimento humano, porque se funda na própria Palavra de Deus, que não pode mentir. As verdades reveladas podem, é certo, parecer obscuras à razão e à experiência humanas, mas *é maior a certeza que vem da luz divina do que a que vem da luz da razão natural*. *Dez mil dificuldades não fazem uma dúvida.*
-
-**158.** *A fé que busca a inteligência*: é próprio da fé que o crente deseje conhecer melhor aquele em quem pôs a sua fé, e compreender melhor o que ele revelou; um conhecimento mais profundo, por sua vez, trará uma fé maior, cada vez mais inflamada de amor. A graça da fé abre *os olhos do coração* (Ef 1,18) para uma inteligência viva dos conteúdos da revelação, isto é, do conjunto do desígnio de Deus e dos mistérios da fé, da sua conexão entre si e com Cristo, centro do mistério revelado. *Para que a inteligência da revelação seja sempre mais profunda, [...] o mesmo Espírito Santo aperfeiçoa continuamente a fé mediante os seus dons.* Assim, segundo o adágio de santo Agostinho: *Entende para creres; crê para entenderes.*
-
-**159.** *Fé e ciência.* *Embora a fé esteja acima da razão, nunca pode haver verdadeira divergência entre fé e razão: pois o mesmo Deus que revela os mistérios e infunde a fé deu ao espírito humano a luz da razão, e Deus não pode negar-se a si mesmo, nem o verdadeiro contradizer jamais o verdadeiro.* *Por isso a investigação metódica em todas as disciplinas, se procede de modo verdadeiramente científico e segundo as normas morais, nunca será realmente contrária à fé, porque as realidades profanas e as da fé têm origem no mesmo Deus. Mais ainda: quem se esforça com ânimo humilde e constante por perscrutar os segredos das coisas, ainda que não o saiba, é como que conduzido pela mão de Deus, que sustenta todas as coisas e faz que sejam o que são.*
-
-### A liberdade da fé
-
-**160.** Para que a resposta da fé seja humana, *é capítulo principal [...] que o homem deve responder a Deus crendo voluntariamente; por isso ninguém deve ser forçado a abraçar a fé contra a vontade. Com efeito, o ato de fé é voluntário por sua própria natureza.* *Deus chama os homens a servi-lo em espírito e em verdade; por isso eles ficam ligados em consciência, mas não coagidos. [...] Isto manifestou-se sumamente em Cristo Jesus.* Cristo, com efeito, convidou à fé e à conversão, mas de modo nenhum constrangeu. *Deu testemunho da verdade, mas não quis impô-la pela força aos que a contradiziam. O seu reino [...] cresce [...] pelo amor com que Cristo, elevado na cruz, atrai a si os homens.*
-
-### A necessidade da fé
-
-**161.** Crer em Jesus Cristo e naquele que o enviou para a nossa salvação é necessário para obter essa salvação. *Como "sem a fé [...] é impossível agradar a Deus" (Hb 11,6) e chegar à comunhão dos seus filhos, ninguém jamais foi justificado sem ela, e ninguém alcançará a vida eterna se nela não tiver "perseverado até o fim" (Mt 10,22; 24,13).*
-
-### A perseverança na fé
-
-**162.** A fé é um dom gratuito que Deus faz ao homem. Podemos perder este dom inestimável; são Paulo adverte disso Timóteo: *Recomendo-te este preceito [...] para que militeis [...] o bom combate, mantendo a fé e a boa consciência, que alguns rejeitaram e naufragaram na fé* (1Tm 1,18-19). Para viver, crescer e perseverar até o fim na fé, devemos alimentá-la com a Palavra de Deus; devemos pedir ao Senhor que a aumente; ela deve *operar pela caridade* (Gl 5,6), ser sustentada pela esperança e estar enraizada na fé da Igreja.
-
-### A fé, início da vida eterna
-
-**163.** A fé faz-nos saborear de antemão a alegria e a luz da visão beatífica, que é o fim da nossa peregrinação aqui na terra. Então veremos Deus *face a face* (1Cor 13,12), *tal como ele é* (1Jo 3,2). A fé é, portanto, já o início da vida eterna:
-
-*Contemplamos, como num espelho, os bens que nos estão reservados nas promessas e que esperamos fruir pela fé, como se já estivessem presentes.*
-
-**164.** Por ora, porém, *caminhamos pela fé, e não pela visão* (2Cor 5,7) e conhecemos Deus *como num espelho, de maneira confusa [...], em parte* (1Cor 13,12). Embora luminosa por causa daquele em quem crê, a fé é vivida muitas vezes na obscuridade. Pode ser posta à prova. O mundo em que vivemos parece muitas vezes muito distante do que a fé afirma; as experiências do mal e da dor, das injustiças e da morte parecem contradizer a Boa-Nova; podem abalar a fé e tornar-se para ela uma tentação.
-
-**165.** Devemos então voltar-nos para as testemunhas da fé: para Abraão, que *esperou contra toda esperança* (Rm 4,18); para a Virgem Maria, que na sua *peregrinação da fé* chegou até a *noite da fé*, participando do sofrimento do seu Filho e da noite do seu sepulcro; e para tantas outras testemunhas da fé: *Também nós, que temos ao redor tão grande nuvem de testemunhas, deixando todo peso e o pecado que nos cerca, corramos com perseverança a prova que nos é proposta, tendo os olhos fixos em Jesus, guia e consumador da fé* (Hb 12,1-2).
 
 ---
 
@@ -6054,50 +5820,6 @@ _A fé interpela a inteligência e a teologia nasce da sua dinâmica; a razão, 
 **7.** A obra do teólogo corresponde assim ao dinamismo que está presente na própria fé: pela sua natureza, a Verdade quer comunicar-se, e o homem, criado para perceber a verdade, não deseja, no mais íntimo do seu espírito, senão conhecê-la, e encontrar-se nela, e nela encontrar a sua salvação (cf. 1Tm 2,4). Por esta razão o Senhor enviou os seus apóstolos, para que fizessem «discípulos» todas as nações e as ensinassem (cf. Mt 28,19s). A teologia, que busca a «razão da fé» e a oferece como resposta aos que a buscam, constitui parte integrante da obediência a este mandato: os homens, com efeito, não podem tornar-se discípulos se a verdade contida nas palavras da fé não lhes for proposta (cf. Rm 10,14s). A teologia presta, pois, uma obra auxiliar para que a fé se torne comunicável e a inteligência dos que ainda não conhecem Cristo possa buscar e encontrar a fé. A teologia, que assim obedece ao impulso da verdade que tende a comunicar-se, nasce também do amor e do seu dinamismo: no ato de fé o homem conhece a bondade de Deus e começa a amá-lo. Ora, o amor deseja conhecer sempre mais aquele que ama. Desta dupla origem da teologia, que se inscreve na vida do Povo de Deus e na sua vocação missionária, resulta o modo como ela deve ser elaborada para satisfazer às exigências da sua natureza.
 
 **10.** A verdade revelada, embora supere a razão humana, concorda perfeitamente com ela. Isto supõe que a própria razão tende por natureza à verdade, de modo que, iluminada pela luz da fé, pode penetrar o sentido da revelação. Contra as opiniões de várias correntes filosóficas, mas em conformidade com o reto modo de pensar aprovado nas Sagradas Escrituras, deve-se reconhecer a capacidade da razão humana de alcançar a verdade, tal como se reconhece a sua capacidade metafísica de conhecer a Deus a partir das coisas que foram feitas. O próprio ofício da teologia, de perceber o sentido da Revelação, exige o uso de elementos filosóficos que proporcionem um «conhecimento sólido e coerente do homem, do mundo e de Deus» e que possam ser tomados da reflexão sobre a doutrina revelada. Igualmente, os estudos teológicos devem necessariamente incluir as disciplinas históricas, sobretudo por causa do caráter histórico da Revelação, que nos foi transmitida como «história da salvação». Por fim, é preciso pedir auxílio às «ciências humanas», para compreender melhor a verdade revelada sobre o homem e sobre as normas morais do seu agir, comparando com ela as conclusões válidas dessas ciências. Isto posto, compete ao teólogo tirar da cultura do seu ambiente os elementos que possam pôr melhor em luz este ou aquele aspecto dos mistérios da fé. Tarefa por certo árdua e sujeita a riscos; mas em si mesma legítima e que deve ser favorecida. A este propósito, é importante pôr em luz que, na teologia, o uso de elementos e instrumentos conceituais provenientes da filosofia ou de outras disciplinas exige um poder de discernimento, cuja norma última se apoia na doutrina revelada. É a doutrina revelada que deve fornecer os critérios para discernir esses elementos e instrumentos conceituais, e não o contrário.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 31–38 e 156–159 — fé e razão
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 31–38 (a via da razão até Deus) e 156–159 (fé e inteligência, fé e ciência), edição típica latina de 1997. Não consta no DH.*
-
-*Autoridade: catecismo promulgado por João Paulo II pela Constituição apostólica* Fidei depositum *(11 de outubro de 1992; edição típica latina, 1997), exposição autêntica da doutrina; transcreve a* Dei Filius *e a* Humani generis *e cita a* Gaudium et spes *36.*
-
-_Há «vias» para chegar a Deus pela razão, que são argumentos convergentes e persuasivos, e não provas ao modo das ciências naturais; a fé e a razão jamais se contradizem, porque o mesmo Deus revela os mistérios e deu à mente humana a luz da razão_
-
-> **Por que entrar.** O n. 31 (argumentos «convergentes e persuasivos») faz uma precisão que nenhum outro texto faz sobre o que quer dizer o *demonstrari* do juramento antimodernista. Depende da decisão geral sobre o Catecismo (fonte própria ou documento que cita).
->
-> **Por que não.** É um compêndio: transcreve a *Dei Filius*, a *Humani generis* e a *Gaudium et spes* 36, que já estão na parte. Os nn. 156–159 repetem em parte o trecho dos nn. 150–165 da parte VII.
-
-### Nn. 31–38 — As vias para o conhecimento de Deus
-
-**31** O homem, criado à imagem de Deus e chamado a conhecer e amar a Deus, quando busca a Deus descobre certas «vias» para chegar ao conhecimento de Deus. Elas se chamam também «argumentos da existência de Deus», não no sentido em que as ciências naturais procuram argumentos, mas enquanto são «argumentos convergentes e persuasivos» que permitem chegar a verdadeiras certezas. Estas «vias» de aproximação a Deus têm como ponto de partida a criação: o mundo material e a pessoa humana.
-
-**32** O mundo: Deus pode ser conhecido como origem e fim do universo a partir do movimento e da causalidade, da contingência, da ordem e da beleza do mundo. São Paulo afirma a respeito dos gentios: «O que se pode conhecer de Deus é manifesto entre eles, pois Deus o manifestou a eles. Com efeito, as perfeições invisíveis dele, desde a criação do mundo, são vistas e entendidas pelas coisas que foram feitas: o seu eterno poder e divindade» (Rm 1,19-20). E Santo Agostinho diz: «Interroga a beleza da terra, interroga a beleza do mar, interroga a beleza do ar dilatado e difuso, interroga a beleza do céu, […] interroga todas essas coisas. Todas te respondem: Eis, vê, somos belas. A beleza delas é a sua confissão. Essas coisas belas e mutáveis, quem as fez, senão o Belo imutável?».
-
-**33** O homem: atraído pela sua abertura à verdade e à beleza, pelo senso do bem moral, pela liberdade e pela voz da sua consciência, pelo anseio do infinito e da felicidade, o homem interroga-se sobre a existência de Deus. Em tudo isso percebe sinais da sua alma espiritual. «Germe de eternidade que [o homem] traz em si, irredutível à só matéria», a sua alma não pode ter origem senão em Deus somente.
-
-**34** O mundo e o homem atestam que não têm em si mesmos nem o seu primeiro princípio nem o seu fim último, mas participam daquele «Ser» que é em si, sem origem e sem fim. Assim, por estas várias «vias», o homem pode chegar ao conhecimento da existência dessa realidade que é a causa primeira e o fim último de tudo, e «a que todos chamam Deus».
-
-**35** As faculdades do homem tornam-no capaz de conhecer a existência de um Deus pessoal. Mas, para que o homem possa entrar na intimidade dele, Deus quis revelar-se ao homem e conceder-lhe a graça de poder acolher esta revelação pela fé. Contudo, os argumentos da existência de Deus podem dispor à fé e ajudar a perceber que a fé não se opõe à razão humana.
-
-**36** «A Santa Mãe Igreja mantém e ensina que Deus, princípio e fim de todas as coisas, pode ser conhecido com certeza, pela luz natural da razão humana, a partir das coisas criadas». Sem esta capacidade, o homem não poderia acolher a Revelação de Deus. O homem tem esta capacidade porque foi criado «à imagem de Deus» (Gn 1,27).
-
-**37** No entanto, nas condições históricas em que se encontra, o homem experimenta muitas dificuldades para conhecer a Deus somente pela luz da razão. «Embora a razão humana, falando simplesmente, possa de fato alcançar, com as suas forças e a sua luz naturais, um conhecimento verdadeiro e certo do Deus único e pessoal, que protege e governa o mundo com a sua providência, e também da lei natural posta pelo Criador nas nossas almas, não são poucos, contudo, os obstáculos que impedem essa mesma razão de usar eficaz e frutuosamente a sua faculdade nativa. Com efeito, as verdades que dizem respeito a Deus e às relações entre os homens e Deus transcendem por completo a ordem das coisas sensíveis, e, quando se introduzem na ação da vida e a plasmam, exigem entrega de si e abnegação. Ora, o intelecto humano encontra dificuldade em adquirir tais verdades, tanto pelo impulso dos sentidos e da imaginação como pelos maus desejos nascidos do pecado original. Daí que os homens, nestas matérias, persuadam de bom grado a si mesmos de que é falso, ou ao menos duvidoso, aquilo que não querem que seja verdadeiro».
-
-**38** Por isso o homem precisa ser iluminado pela Revelação de Deus, não só sobre o que supera o seu entendimento, mas também «para que as coisas que, em matéria de religião e de costumes, não são de si inacessíveis à razão, possam, na presente condição do gênero humano, ser conhecidas por todos com facilidade, com firme certeza e sem mistura de erro».
-
-### Nn. 156–159 — Fé e inteligência
-
-**156** O motivo de crer não é que as verdades reveladas apareçam como verdadeiras e inteligíveis à luz da nossa razão natural. Cremos «por causa da autoridade do próprio Deus que revela, o qual não pode nem enganar-se nem enganar». «Todavia, para que o obséquio da nossa fé fosse conforme à razão, quis Deus que aos auxílios interiores do Espírito Santo se juntassem provas exteriores da sua Revelação». Assim, os milagres de Cristo e dos santos, as profecias, a propagação e a santidade da Igreja, a sua fecundidade e estabilidade «são sinais certíssimos da Revelação divina e acomodados à inteligência de todos», «motivos de credibilidade» que mostram que «o assentimento da fé não é, de modo algum, um movimento cego do espírito».
-
-**157** A fé é certa, mais certa do que todo conhecimento humano, porque se funda na própria Palavra de Deus, que não pode mentir. As verdades reveladas podem certamente parecer obscuras à razão e à experiência humanas, mas «é maior a certeza que vem da luz divina do que a que vem da luz da razão natural». «Dez mil dificuldades não fazem uma dúvida».
-
-**158** «A fé que busca o entendimento»: é próprio da fé que o crente deseje conhecer melhor aquele em quem pôs a sua fé e compreender melhor o que ele revelou; um conhecimento mais profundo, por sua vez, trará consigo maior fé, sempre mais inflamada de amor. A graça da fé abre «os olhos do coração» (Ef 1,18) para uma compreensão viva dos conteúdos da Revelação, isto é, do conjunto do desígnio de Deus e dos mistérios da fé, da sua conexão entre si e com Cristo, centro do mistério revelado. «Para que a compreensão da Revelação seja sempre mais profunda, […] o Espírito Santo aperfeiçoa continuamente a fé mediante os seus dons». Assim, segundo o adágio de Santo Agostinho: «Entende para creres; crê para entenderes».
-
-**159** Fé e ciência. «Ainda que a fé esteja acima da razão, nunca pode haver verdadeiro desacordo entre a fé e a razão: pois o mesmo Deus que revela os mistérios e infunde a fé deu ao espírito humano a luz da razão, e Deus não pode negar-se a si mesmo, nem o verdadeiro contradizer jamais o verdadeiro». «Por isso, a investigação metódica em todas as disciplinas, se procede de modo verdadeiramente científico e segundo as normas morais, nunca estará realmente em oposição à fé, porque as realidades profanas e as da fé têm origem no mesmo Deus. Mais ainda: quem, com espírito humilde e perseverante, se esforça por perscrutar os segredos das coisas é, mesmo sem o saber, como que conduzido pela mão de Deus, que, sustentando todas as coisas, faz que elas sejam o que são».
 
 ---
 

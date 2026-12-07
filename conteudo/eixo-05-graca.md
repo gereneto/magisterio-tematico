@@ -556,56 +556,6 @@ Mas concedamos que existam: se alguém não quer correr em vão e esquecer a bem
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1996–2005
-
-<!-- ordem: 1992 -->
-
-*Promulgado por João Paulo II com a constituição apostólica* Fidei depositum*, 11 de outubro de 1992; edição típica latina de 1997, da qual se traduz. Terceira parte, primeira seção, capítulo 3, artigo 2 (Graça e justificação), II. A graça, nn. 1996–2005. Não consta no DH.*
-
-*Autoridade: catecismo da Igreja universal, que o Papa declarou norma segura para o ensino da fé. Não define por si; expõe a doutrina com a autoridade dos documentos em que se apoia — aqui, a Escritura, Trento e Agostinho.*
-
-_O que é a graça: favor e auxílio gratuito, participação na vida de Deus, sobrenatural porque só dele depende, habitual e atual, santificante e carismática — e escapa à nossa experiência, de modo que só pela fé se conhece_
-
-> **Por que entrar.** É o único texto magisterial recente que expõe a doutrina da graça inteira e em ordem, e dá ao leitor as noções (graça habitual e atual, santificante, de estado) que os textos antigos supõem.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, se entra como fonte própria ou só como guia das citações; é compêndio, e não ato que define, e tudo o que diz está, com mais autoridade, nos textos que cita. Se entrar, este bloco pode ir aqui ou na parte VI.
-
-**1996.** A nossa justificação vem da graça de Deus. A graça é o favor, o auxílio gratuito que Deus nos dá para respondermos ao seu chamado: tornar-nos filhos de Deus, filhos adotivos, participantes da natureza divina e da vida eterna.
-
-**1997.** A graça é uma participação na vida de Deus; introduz-nos na intimidade da vida trinitária. Pelo batismo, o cristão participa da graça de Cristo, Cabeça do seu corpo. Como filho adotivo, pode desde então chamar a Deus Pai, em união com o Filho único. Recebe a vida do Espírito, que lhe inspira a caridade e que forma a Igreja.
-
-**1998.** Esta vocação à vida eterna é sobrenatural. Depende inteiramente da iniciativa gratuita de Deus, porque só ele pode revelar-se e dar-se a si mesmo. Ultrapassa as capacidades da inteligência e as forças da vontade humana, como as de toda criatura.
-
-**1999.** A graça de Cristo é o dom gratuito que Deus nos faz da sua vida, infundida pelo Espírito Santo na nossa alma para curá-la do pecado e santificá-la: é a graça santificante ou deificante, recebida no batismo. Ela é em nós a fonte da obra de santificação:
-
-Se, pois, alguém está em Cristo, é nova criatura; as coisas antigas passaram, eis que se fizeram novas. E tudo vem de Deus, que nos reconciliou consigo por Cristo.
-
-**2000.** A graça santificante é um dom habitual, uma disposição estável e sobrenatural que aperfeiçoa a própria alma, para torná-la capaz de viver com Deus e de agir por amor dele. Devem distinguir-se a graça habitual, disposição permanente para viver e agir segundo o chamado divino, e as graças atuais, que designam as intervenções divinas, quer no início da conversão, quer no decurso da obra de santificação.
-
-**2001.** A preparação do homem para acolher a graça já é obra da graça. Esta é necessária para suscitar e sustentar a nossa cooperação na justificação pela fé e na santificação pela caridade. Deus acaba em nós o que começou, *porque ele, começando, opera que queiramos; e, acabando, coopera com os que querem*:
-
-Também nós operamos, mas cooperamos com ele, que opera, porque a sua misericórdia nos preveniu. Preveniu-nos para que sejamos curados, e há de seguir-nos para que, curados, tenhamos vigor; preveniu-nos para que sejamos chamados, e há de seguir-nos para que sejamos glorificados; preveniu-nos para que vivamos piedosamente, e há de seguir-nos para que vivamos sempre com ele, porque sem ele nada podemos fazer.
-
-_As duas citações são de Agostinho: A graça e o livre-arbítrio 17,33, e A natureza e a graça 31,35_
-
-**2002.** A livre iniciativa de Deus pede a livre resposta do homem, porque Deus criou o homem à sua imagem, dando-lhe, com a liberdade, o poder de conhecê-lo e de amá-lo. A alma só livremente entra na comunhão do amor. Deus toca imediatamente e move diretamente o coração do homem. Pôs no homem uma aspiração à verdade e ao bem que só ele pode saciar. As promessas da vida eterna respondem, para além de toda esperança, a esta aspiração:
-
-A voz do teu Livro diz-nos de antemão que, assim como tu, depois das tuas obras muito boas, ainda que as tenhas feito em repouso, repousaste no sétimo dia, assim também nós, depois das nossas obras, muito boas porque nos foram dadas por ti, repousaremos em ti no sábado da vida eterna.
-
-_Agostinho, Confissões XIII,36,51_
-
-**2003.** A graça é antes de tudo e principalmente o dom do Espírito que nos justifica e santifica. Mas a graça compreende também os dons que o Espírito nos concede para nos associar à sua obra, para nos tornar capazes de colaborar na salvação dos outros e no crescimento do corpo de Cristo, a Igreja. São as graças sacramentais, dons próprios dos diversos sacramentos. Há, além disso, graças especiais, chamadas também carismas, segundo a palavra grega empregada por são Paulo, que significa favor, dom gratuito, benefício. Seja qual for a sua natureza, às vezes extraordinária, como o dom dos milagres ou das línguas, os carismas ordenam-se à graça santificante e têm por fim o bem comum da Igreja. Estão a serviço da caridade, que edifica a Igreja.
-
-**2004.** Entre as graças especiais, convém mencionar as graças de estado, que acompanham o exercício das responsabilidades da vida cristã e dos ministérios na Igreja:
-
-Tendo dons diferentes, segundo a graça que nos foi dada: se é profecia, segundo a proporção da fé; se é ministério, no ministério; se alguém ensina, no ensino; se exorta, na exortação; o que reparte, com simplicidade; o que preside, com solicitude; o que exerce misericórdia, com alegria.
-
-**2005.** A graça, sendo sobrenatural, escapa à nossa experiência e só pela fé pode ser conhecida. Não podemos, pois, apoiar-nos nos nossos sentimentos ou nas nossas obras para daí deduzir que estamos justificados ou salvos. Contudo, segundo a palavra do Senhor — Pelas suas obras os conhecereis —, a consideração dos benefícios de Deus na nossa vida e na vida dos santos oferece-nos uma garantia de que a graça opera em nós, e incita-nos a uma fé sempre maior e a uma atitude de pobreza confiante.
-
-Uma das mais belas ilustrações desta atitude encontra-se na resposta de santa Joana d'Arc a uma pergunta capciosa dos seus juízes eclesiásticos: Interrogada se sabe que está na graça de Deus, respondeu: Se não estou, que Deus me ponha nela; se estou, que Deus me guarde nela.
-
----
-
 ## Congregação para a Doutrina da Fé, carta *Placuit Deo*, nn. 2–4
 
 <!-- ordem: 2018 -->
@@ -1720,34 +1670,6 @@ Mas o homem só pode voltar-se para o bem livremente. Esta liberdade, os nossos 
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1993 e 2001–2002
-
-<!-- ordem: 1992 -->
-
-*Promulgado por João Paulo II com a constituição apostólica* Fidei depositum, *11 de outubro de 1992; edição típica latina de 1997, da qual se traduz. Terceira parte, primeira seção, capítulo 3, artigo 2 (Graça e justificação), nn. 1993 e 2001–2002. As citações são de Trento, sessão VI, cap. 5 (n. 1993); de Agostinho,* De gratia et libero arbitrio *17,33 e* De natura et gratia *31,35 (n. 2001); e de Agostinho,* Confissões *13,36,51 (n. 2002). Não consta no DH.*
-
-*Autoridade: catecismo da Igreja universal, que o Papa declarou norma segura para o ensino da fé. Não define por si; expõe a doutrina com a autoridade dos documentos em que se apoia — aqui, Trento e Agostinho.*
-
-_A justificação estabelece a cooperação entre a graça de Deus e a liberdade do homem; a própria preparação para a graça já é obra da graça, que começa operando e leva a termo cooperando; e a livre iniciativa de Deus pede a livre resposta do homem, porque só livremente se entra na comunhão do amor_
-
-> **Por que entrar.** Em três números, o Catecismo diz o que esta parte inteira ensina, com as palavras de Trento e de Agostinho: a graça previne, a liberdade coopera, e Deus toca o coração sem forçá-lo.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, se entra como fonte própria ou só como guia das citações; a ficha remete essa decisão ao artigo inteiro (nn. 1987–2029), em avaliação na parte I. E tudo o que estes números dizem está, com mais autoridade, nos textos que citam.
-
-**1993.** A justificação estabelece a cooperação entre a graça de Deus e a liberdade do homem. Esta, da parte do homem, exprime-se no assentimento da fé à palavra de Deus, que o convida à conversão, e na cooperação da caridade com o impulso do Espírito Santo, que previne e guarda o assentimento:
-
-De tal modo que, tocando Deus o coração do homem pela iluminação do Espírito Santo, nem o próprio homem deixa de todo de agir, ao receber aquela inspiração, pois também a pode rejeitar, nem, contudo, sem a graça de Deus, pode mover-se pela sua livre vontade para a justiça diante dele.
-
-**2001.** A preparação do homem para receber a graça já é obra da graça. Esta é necessária para suscitar e sustentar a nossa cooperação na justificação pela fé e na santificação pela caridade. Deus leva a termo em nós o que começou, porque ele mesmo, começando, opera para que queiramos, e, levando a termo, coopera com os que querem:
-
-Nisto, certamente, também nós operamos, mas cooperamos com ele, que opera, porque a sua misericórdia nos previne. Previne-nos para que sejamos curados, porque também nos há de seguir para que, já curados, ganhemos vigor; previne-nos para que sejamos chamados, e há de seguir-nos para que sejamos glorificados; previne-nos para que vivamos piedosamente, e há de seguir-nos para que vivamos sempre com ele, porque sem ele nada podemos fazer.
-
-**2002.** A livre iniciativa de Deus exige a livre resposta do homem, porque Deus criou o homem à sua imagem, conferindo-lhe, com a liberdade, o poder de conhecê-lo e de amá-lo. A alma só livremente entra na comunhão do amor. Deus toca imediatamente e move diretamente o coração do homem. Pôs no homem um anseio da verdade e do bem que só ele pode saciar. As promessas da vida eterna respondem, para além de toda esperança, a este anseio:
-
-Tu, depois das tuas obras muito boas, ainda que as tenhas feito em repouso, descansaste no sétimo dia; e a voz do teu Livro diz-nos isto de antemão, para que também nós, depois das nossas obras, que são muito boas porque tu nos fizeste dom delas, descansemos em ti no sábado da vida eterna.
-
----
-
 # Parte IV — Vontade salvífica universal e predestinação
 
 Deus quer que todos se salvem, e ninguém é predestinado ao mal.
@@ -2323,36 +2245,6 @@ _A salvação de Cristo é oferecida a todos e deve estar realmente ao alcance d
 **10.** A universalidade da salvação não significa que ela seja oferecida só aos que creem expressamente em Cristo e entraram na Igreja. Se é destinada a todos, a possibilidade da salvação deve estar realmente ao alcance de todos. Mas é claro, hoje como no passado, que muitos homens não têm a possibilidade de conhecer ou de aceitar a revelação do Evangelho, de entrar na Igreja. Vivem, com efeito, em condições sociais e culturais que não o permitem, e muitas vezes foram educados em outras religiões. Para estes, a salvação de Cristo é acessível por meio de uma graça que, embora tenha uma relação misteriosa com a Igreja, não os introduz formalmente nela, mas os ilumina de modo adequado à sua situação interior e às circunstâncias em que vivem. Esta graça vem de Cristo, é fruto do seu sacrifício e é comunicada pelo Espírito Santo; e permite a cada um chegar à salvação pela sua livre cooperação.
 
 Por isso o Concílio, depois de afirmar o lugar central do mistério pascal, diz: Isto vale não só para os fiéis cristãos, mas também para todos os homens de boa vontade, em cujo coração a graça opera de modo invisível. Com efeito, uma vez que Cristo morreu por todos, e que a vocação última do homem é realmente uma só, a saber, a divina, devemos ter por certo que o Espírito Santo oferece a todos a possibilidade de se associarem a este mistério pascal, de um modo que Deus conhece.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 600, 605 e 1037
-
-<!-- ordem: 1992 -->
-
-*Catecismo promulgado por João Paulo II com a constituição apostólica* Fidei depositum, *de 11 de outubro de 1992; edição típica latina de 1997. Primeira parte, segunda seção: os nn. 600 e 605 são do cap. 2, art. 4, § 2, A morte redentora de Cristo no desígnio divino da salvação; o n. 1037, do cap. 3, art. 12, IV, O inferno. O n. 605 cita Quiercy, cap. 4; o n. 1037 remete, na nota, a Orange II (DH 397) e a Trento, sessão VI, cân. 17 (DH 1567). Traduzido do latim da edição típica. Não consta no DH.*
-
-*Autoridade: texto de referência para o ensino da fé, aprovado pelo papa como norma segura; não define por si mesmo, mas expõe a doutrina que as definições estabeleceram.*
-
-_Deus, para quem todos os momentos estão presentes, estabelece o seu desígnio de predestinação incluindo nele a resposta livre de cada homem; Cristo morreu por todos sem exceção; e Deus não predestina ninguém ao inferno: três parágrafos dispersos que recolhem Quiercy, Orange e Trento_
-
-> **Por que entrar.** Mostram que o Catecismo recebeu como doutrina da Igreja a frase de Quiercy sobre a redenção de todos e a de Orange contra a predestinação ao mal, e o n. 600 dá a única fórmula recente sobre a relação entre predestinação e liberdade.
->
-> **Por que não.** São três parágrafos soltos, que valem sobretudo como prova da recepção de textos já presentes nesta parte; e dependem da decisão geral sobre o Catecismo, se entra como fonte ou só como documento que cita.
-
-### N. 600
-
-**600.** Para Deus, todos os momentos do tempo estão presentes na sua atualidade. Ele estabelece, pois, o seu desígnio eterno de *predestinação* incluindo nele a resposta livre de cada homem à sua graça: Pois verdadeiramente se reuniram nesta cidade contra o teu santo servo Jesus, a quem ungiste, Herodes e Pôncio Pilatos, com as nações e os povos de Israel, para fazerem tudo o que a tua mão e o teu desígnio tinham predestinado que acontecesse. Deus permitiu os atos nascidos da cegueira deles, para cumprir o seu desígnio de salvação.
-
-### N. 605
-
-**605.** Este amor não tem exceção. Jesus lembrou-o na conclusão da parábola da ovelha perdida: Assim, não é da vontade de vosso Pai, que está nos céus, que se perca um só destes pequeninos. Afirma que dá a sua vida em resgate *por muitos*. Esta última expressão não é restritiva: opõe o conjunto da humanidade à única pessoa do Redentor, que se entrega para salvá-la. A Igreja, seguindo os apóstolos, ensina que Cristo morreu por todos os homens sem exceção: Não há, não houve nem haverá homem algum por quem Cristo não tenha padecido.
-
-### N. 1037
-
-**1037.** Deus não predestina ninguém a ir para o inferno; para isso requer-se uma aversão voluntária a Deus (um pecado mortal), e persistir nela até o fim. Na liturgia eucarística e nas orações diárias dos seus fiéis, a Igreja implora a misericórdia de Deus, que não quer que alguns pereçam, mas que todos se voltem para a penitência:
-
-Esta oblação da nossa servidão, e também de toda a tua família, nós te pedimos, Senhor, que a aceites aplacado; dispõe os nossos dias na tua paz, e manda que sejamos arrancados da condenação eterna e contados no rebanho dos teus eleitos.
 
 ---
 
@@ -2961,56 +2853,6 @@ _Em itálico, as palavras do sínodo; no fim da censura, as palavras que a bula 
 como se o próprio temor do inferno, que a fé ensina que será infligido ao pecado, não fosse em si bom e útil, como dom sobrenatural e movimento inspirado por Deus, que prepara para o amor da justiça:
 
 é falsa, temerária, perniciosa, injuriosa aos dons divinos, já condenada noutra ocasião, contrária à doutrina do concílio de Trento e também à sentença comum dos Padres, de que *é preciso*, segundo a ordem habitual da preparação para a justiça, *que entre primeiro o temor, pelo qual venha a caridade: o temor é o remédio, a caridade a saúde*.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 1987–1995
-
-<!-- ordem: 1992 -->
-
-*Promulgado por João Paulo II com a constituição apostólica* Fidei depositum*, 11 de outubro de 1992; edição típica latina de 1997, da qual se traduz. Terceira parte, primeira seção, capítulo 3, artigo 2 (Graça e justificação), I. A justificação, nn. 1987–1995. Não consta no DH.*
-
-*Autoridade: catecismo da Igreja universal, que o Papa declarou norma segura para o ensino da fé. Não define por si; expõe a doutrina com a autoridade dos documentos em que se apoia — aqui, a Escritura, Trento e Agostinho.*
-
-_A justificação é obra do Espírito Santo, que nos une à morte e à ressurreição de Cristo: conversão, remissão dos pecados e santificação do homem interior, merecida pela paixão, conferida no batismo, obra em que a graça de Deus e a liberdade do homem cooperam_
-
-> **Por que entrar.** Resume em nove números, com as palavras de Trento, tudo o que esta parte expõe, e dá ao leitor a síntese que os textos do século XVI supõem.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, se entra como fonte própria ou só como guia das citações; é compêndio, e não ato que define, e o que diz está, com mais autoridade, nos textos que cita.
-
-**1987.** A graça do Espírito Santo tem o poder de nos justificar, isto é, de nos lavar dos nossos pecados e de nos comunicar a justiça de Deus pela fé em Jesus Cristo e pelo batismo:
-
-Se morremos com Cristo, cremos que também viveremos com ele, sabendo que Cristo, ressuscitado dos mortos, já não morre; a morte já não tem domínio sobre ele. Porque, quanto a ter morrido, morreu para o pecado uma vez por todas; quanto a viver, vive para Deus. Assim também vós considerai-vos mortos para o pecado, mas vivos para Deus em Cristo Jesus.
-
-**1988.** Pelo poder do Espírito Santo, participamos da paixão de Cristo, morrendo para o pecado, e da sua ressurreição, nascendo para uma vida nova; somos membros do seu corpo, que é a Igreja, ramos enxertados na videira que ele mesmo é:
-
-Pelo Espírito dizemos que participamos de Deus. […] Pela comunicação do Espírito tornamo-nos participantes da natureza divina […]. Por isso, aqueles em quem ele está são divinizados.
-
-_Atanásio, Cartas a Serapião 1,24_
-
-**1989.** A primeira obra da graça do Espírito Santo é a conversão, que opera a justificação, segundo o anúncio de Jesus no começo do Evangelho: Fazei penitência, porque está próximo o reino dos céus. Sob a moção da graça, o homem volta-se para Deus e afasta-se do pecado, recebendo assim do alto o perdão e a justiça. A justificação […] *não é só remissão dos pecados, mas também santificação e renovação do homem interior*.
-
-**1990.** A justificação liberta o homem do pecado, que contradiz o amor de Deus, e purifica-lhe o coração do pecado. A justificação segue a iniciativa da misericórdia de Deus, que oferece o perdão. Ela reconcilia o homem com Deus. Liberta-o da escravidão do pecado e cura-o.
-
-**1991.** A justificação é, ao mesmo tempo, o acolhimento da justiça de Deus pela fé em Jesus Cristo. A justiça designa aqui a retidão do amor divino. Com a justificação, a fé, a esperança e a caridade são infundidas nos nossos corações, e é-nos concedida a obediência à vontade divina.
-
-**1992.** A justificação foi-nos merecida pela paixão de Cristo, que se ofereceu na cruz como hóstia viva, santa e agradável a Deus, e cujo sangue se tornou instrumento de propiciação pelos pecados de todos os homens. A justificação é concedida pelo batismo, sacramento da fé. Ela conforma-nos com a justiça de Deus, que nos torna interiormente justos pelo poder da sua misericórdia. Tem por fim a glória de Deus e de Cristo, e o dom da vida eterna:
-
-Agora, porém, sem a lei, manifestou-se a justiça de Deus, testemunhada pela Lei e pelos Profetas, a justiça de Deus pela fé em Jesus Cristo, para todos os que creem. Pois não há distinção: todos pecaram e estão privados da glória de Deus, e são justificados gratuitamente pela sua graça, pela redenção que há em Cristo Jesus; a quem Deus propôs como propiciatório, pela fé, no seu sangue, para mostrar a sua justiça, tendo deixado impunes os pecados de outrora no tempo da paciência de Deus, para mostrar a sua justiça no tempo presente, de modo a ser ele justo e justificador daquele que é da fé em Jesus.
-
-**1993.** A justificação estabelece a cooperação entre a graça de Deus e a liberdade do homem. Esta exprime-se, da parte do homem, no assentimento da fé à palavra de Deus, que o convida à conversão, e na cooperação da caridade com o impulso do Espírito Santo, que previne e guarda esse assentimento:
-
-De modo que, tocando Deus o coração do homem pela iluminação do Espírito Santo, nem o próprio homem deixa de fazer absolutamente nada ao receber essa inspiração, uma vez que pode também rejeitá-la, nem, contudo, sem a graça de Deus, pode mover-se pela sua livre vontade para a justiça diante dele.
-
-_Concílio de Trento, sessão VI, cap. 5_
-
-**1994.** A justificação é a obra mais excelente do amor de Deus, manifestado em Cristo Jesus e concedido pelo Espírito Santo. Santo Agostinho julga que a justificação do ímpio é obra *inteiramente maior […] do que o céu e a terra […]. Porque o céu e a terra passarão, mas a salvação e a justificação dos predestinados […] permanecerão*. Julga até que a justificação dos pecadores supera a criação dos anjos na justiça, na medida em que atesta uma misericórdia maior.
-
-_Agostinho, Tratados sobre o Evangelho de João 72,3_
-
-**1995.** O Espírito Santo é o mestre interior. A justificação, fazendo nascer o homem interior, implica a santificação do homem inteiro:
-
-Assim como entregastes os vossos membros como escravos à impureza e à iniquidade para a iniquidade, assim agora entregai os vossos membros como escravos à justiça para a santificação. […] Mas agora, libertados do pecado e feitos servos de Deus, tendes o vosso fruto para a santificação, e o fim é a vida eterna.
 
 ---
 
@@ -3628,50 +3470,6 @@ Neste caminho — o caminho desta maturação interior, que traz consigo a plena
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1996–2000 e 1265–1266
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992; edição típica latina, 1997. Parte III, seção I, cap. 3, art. 2, Graça e justificação, ponto II, A graça, nn. 1996–2000; e parte II, seção II, cap. 1, art. 1, O sacramento do batismo, sob o título Uma nova criatura, nn. 1265–1266. Sem as notas. Traduzido da edição típica latina; a redação original é francesa. Não consta no DH.*
-
-*Autoridade: catecismo promulgado por João Paulo II pela constituição apostólica* Fidei depositum *como norma segura para o ensino da fé. É compêndio, e não definição: a sua autoridade é a dos documentos que resume.*
-
-_A graça é participação na vida de Deus; a graça santificante é dom habitual, disposição estável e sobrenatural que torna a alma capaz de viver com Deus; e o batismo faz do neófito nova criatura, filho adotivo, participante da natureza divina e templo do Espírito, e dá-lhe com a graça as virtudes teologais e os dons_
-
-> **Por que entrar.** É a síntese atual da doutrina desta parte: a graça como participação na vida de Deus, a distinção entre graça habitual e graças atuais, e o que o batismo põe no homem — a filiação adotiva, as virtudes teologais, os dons do Espírito e as virtudes morais.
->
-> **Por que não.** É compêndio, e não ato que define; tudo o que diz está, com mais autoridade, nos textos que cita. Depende da decisão geral sobre o Catecismo como fonte, e os nn. 1996–2000 aparecem também na parte I, na ficha dos nn. 1996–2005.
-
-### A graça, nn. 1996–2000
-
-**1996.** A nossa justificação vem da graça de Deus. A graça é o favor, o socorro gratuito que Deus nos dá para respondermos à sua vocação: tornar-nos filhos de Deus, filhos adotivos, participantes da natureza divina e da vida eterna.
-
-**1997.** A graça é participação na vida de Deus; introduz-nos na intimidade da vida trinitária. Pelo batismo, o cristão participa da graça de Cristo, Cabeça do seu corpo. Como filho adotivo, pode desde então chamar a Deus Pai, em união com o Filho único. Recebe a vida do Espírito, que lhe inspira a caridade e que forma a Igreja.
-
-**1998.** Esta vocação à vida eterna é sobrenatural. Depende inteiramente da iniciativa gratuita de Deus, porque só ele pode revelar-se e dar-se a si mesmo. Ultrapassa as capacidades da inteligência e as forças da vontade humana, como também as de toda criatura.
-
-**1999.** A graça de Cristo é o dom gratuito que Deus nos faz da sua vida, infundida pelo Espírito Santo na nossa alma para curá-la do pecado e santificá-la: é a graça santificante ou deificante, recebida no batismo. Ela é em nós a fonte da obra da santificação:
-
-Se alguém está em Cristo, é nova criatura; as coisas antigas passaram; eis que se fizeram novas. E tudo vem de Deus, que nos reconciliou consigo por Cristo.
-
-**2000.** A graça santificante é um dom habitual, uma disposição estável e sobrenatural que aperfeiçoa a própria alma, para torná-la capaz de viver com Deus e de agir por amor dele. Deve distinguir-se a graça habitual, disposição permanente para viver e agir segundo a vocação divina, das graças atuais, que designam as intervenções divinas, quer no início da conversão, quer no decurso da obra da santificação.
-
-### Uma nova criatura, nn. 1265–1266
-
-**1265.** O batismo não só purifica de todos os pecados, mas faz também do neófito uma nova criatura, filho adotivo de Deus, que se tornou participante da natureza divina, membro de Cristo e co-herdeiro com ele, templo do Espírito Santo.
-
-**1266.** A Santíssima Trindade dá ao batizado a graça santificante, a graça da justificação:
-
-— que o torna capaz de crer em Deus, de esperar nele e de amá-lo pelas virtudes teologais;
-
-— que lhe dá o poder de viver e agir sob a moção do Espírito Santo pelos dons do Espírito Santo;
-
-— que lhe dá a faculdade de crescer no bem pelas virtudes morais.
-
-Assim, todo o organismo da vida sobrenatural do cristão tem a sua raiz no santo batismo.
-
----
-
 ## Dicastério para a Doutrina da Fé, *Mater Populi fidelis*, nn. 50–55
 
 <!-- ordem: 2025 -->
@@ -4278,42 +4076,6 @@ Estão plenamente incorporados à sociedade da Igreja aqueles que, tendo o Espí
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 162 e 2012–2016
-
-<!-- ordem: 1992 -->
-
-*Catecismo promulgado por João Paulo II com a constituição apostólica* Fidei depositum, *de 11 de outubro de 1992; edição típica latina de 1997. O n. 162 é da primeira parte, primeira seção, cap. 3, art. 1, A perseverança na fé; os nn. 2012–2016, da terceira parte, primeira seção, cap. 3, art. 2, IV, A santidade cristã. O n. 2013 cita* Lumen gentium *40; o n. 2015, Gregório de Nissa; o n. 2016 remete a Trento, sessão VI, cân. 26 (DH 1576). Traduzido do latim da edição típica. Não consta no DH.*
-
-*Autoridade: texto de referência para o ensino da fé, aprovado pelo papa como norma segura; não define por si mesmo, mas expõe a doutrina que as definições estabeleceram.*
-
-_A fé, dom gratuito, pode perder-se, e para perseverar nela é preciso alimentá-la e pedi-la; todos são chamados à santidade, e o progresso espiritual passa pela cruz; os filhos da Igreja esperam de Deus a graça da perseverança final e a recompensa das boas obras feitas com a sua graça_
-
-> **Por que entrar.** Dizem em linguagem de hoje o que esta parte ensina: que a fé se pode perder e se deve alimentar e pedir, que a santidade cresce pelo combate espiritual, e que a perseverança final se espera como graça.
->
-> **Por que não.** Dependem da decisão geral sobre o Catecismo, se entra como fonte ou só como documento que cita, e da decisão sobre o artigo *Graça e justificação*, que aparece em avaliação em quase todas as partes deste eixo; e acrescentam pouco aos capítulos de Trento que já estão nesta parte.
-
-### N. 162 — A perseverança na fé
-
-**162.** A fé é um dom gratuito que Deus faz ao homem. Este dom inestimável, podemos perdê-lo; são Paulo adverte disto Timóteo: Confio-te este mandamento… que combatas o bom combate, conservando a fé e a boa consciência; por a terem rejeitado, alguns naufragaram na fé. Para viver, crescer e perseverar até o fim na fé, devemos alimentá-la com a palavra de Deus; devemos pedir ao Senhor que a aumente em nós; ela deve operar pela caridade, ser sustentada pela esperança e estar enraizada na fé da Igreja.
-
-### Nn. 2012–2016 — A santidade cristã
-
-**2012.** Para os que amam a Deus, todas as coisas concorrem para o bem… Pois os que ele conheceu de antemão, também os predestinou a serem conformes à imagem do seu Filho, para que ele seja o primogênito entre muitos irmãos; e os que predestinou, a esses também chamou; e os que chamou, a esses também justificou; e os que justificou, a esses também glorificou.
-
-**2013.** Todos os fiéis, de qualquer estado ou ordem, são chamados à plenitude da vida cristã e à perfeição da caridade. Todos são chamados à santidade: Sede, pois, perfeitos, como o vosso Pai celeste é perfeito.
-
-Para alcançar esta perfeição, empreguem os fiéis as forças recebidas segundo a medida do dom de Cristo, a fim de que… obedecendo em tudo à vontade do Pai, se consagrem de todo o coração à glória de Deus e ao serviço do próximo. Assim a santidade do povo de Deus crescerá em frutos abundantes, como o mostra luminosamente a história da Igreja com a vida de tantos santos.
-
-**2014.** O progresso espiritual tende a uma união cada vez mais íntima com Cristo. Esta união chama-se mística, porque participa do mistério de Cristo pelos sacramentos — os santos mistérios — e, nele, do mistério da Santíssima Trindade. Deus chama-nos a todos a esta íntima união com ele, ainda que as graças especiais ou os sinais extraordinários desta vida mística só sejam concedidos a alguns, para manifestar o dom gratuito feito a todos.
-
-**2015.** O caminho da perfeição passa pela cruz. Não há santidade sem renúncia e sem combate espiritual. O progresso espiritual implica a ascese e a mortificação, que levam gradualmente a viver na paz e na alegria das bem-aventuranças:
-
-Quem sobe nunca se detém, indo de princípio em princípio, e o princípio das coisas sempre maiores nunca se acaba em si mesmo. Pois nunca se detém o desejo de quem sobe naquilo que já conhece.
-
-**2016.** Os filhos da santa Igreja, nossa Mãe, esperam com razão a graça da perseverança final e a recompensa de Deus, seu Pai, pelas boas obras realizadas com a sua graça, em comunhão com Jesus. Guardando a mesma regra de vida, os crentes participam da bem-aventurada esperança daqueles que a misericórdia divina reúne na Cidade santa, a nova Jerusalém, que desce do céu, de junto de Deus, preparada como uma noiva adornada para o seu esposo.
-
----
-
 ## João Paulo II, *Veritatis splendor* 102–103
 
 <!-- ordem: 1993 -->
@@ -4661,44 +4423,6 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 _A proposição 69, tomada sozinha, parece dizer o que diz Trento; lida com as outras, nega que a recompensa se dê também às obras e aos méritos do homem_
 
 … As proposições acima inseridas, como falsas, capciosas, mal-soantes, ofensivas aos ouvidos piedosos, escandalosas, perniciosas, temerárias, injuriosas à Igreja e à sua prática, afrontosas não só à Igreja mas também aos poderes seculares, sediciosas, ímpias, blasfemas, suspeitas de heresia e com sabor da própria heresia, e ainda favoráveis aos hereges, às heresias e também ao cisma, errôneas, próximas da heresia, muitas vezes condenadas, e enfim heréticas, e que renovam manifestamente várias heresias, sobretudo as que se contêm nas famosas proposições de Jansênio, tomadas precisamente no sentido em que estas foram condenadas, respectivamente … nós as declaramos, condenamos e reprovamos.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 2006–2011
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte III, seção I, cap. 3, art. 2, Graça e justificação, III, O mérito, nn. 2006–2011, com a epígrafe que abre a seção. Traduzido da edição típica latina (1997); a redação original é francesa (1992). Não consta no DH.*
-
-*Autoridade: promulgado por João Paulo II pela constituição apostólica* Fidei depositum *(11 de outubro de 1992) como norma segura para o ensino da fé. É compêndio, e não definição: a sua autoridade é a dos documentos que resume.*
-
-_Diante de Deus não há mérito em sentido de direito estrito; o mérito vem de Deus ter querido associar o homem à obra da sua graça, e é a caridade de Cristo em nós a fonte de todos os méritos: ninguém pode merecer a graça primeira, mas, movidos pelo Espírito, podemos merecer as graças úteis à santificação e a vida eterna_
-
-> **Por que entrar.** Dos blocos do artigo sobre a graça, é o que mais acrescenta aos textos antigos, porque diz o mérito em linguagem de aliança e de filiação, e resume numa página o que Trento e Agostinho dizem. A entrada depende da decisão geral, ainda pendente, sobre o Catecismo como fonte.
->
-> **Por que não.** É compêndio, e não definição, e quase tudo nele é citação ou paráfrase de textos que já estão nesta parte.
-
-Na assembleia dos santos és glorificado, e, ao coroar os seus méritos, coroas os teus próprios dons.
-
-_As palavras são do primeiro prefácio dos santos do Missal Romano, que as toma de Agostinho, Comentário ao Salmo 102,7_
-
-**2006.** O termo mérito designa em geral a retribuição que uma comunidade ou uma sociedade deve pela ação de algum dos seus membros, tida por digna de recompensa ou de sanção, enquanto ato bom ou mau. O mérito pertence à virtude da justiça, segundo o princípio de igualdade que a rege.
-
-**2007.** Diante de Deus, em sentido de direito estrito, não há mérito da parte do homem. Entre ele e nós a desigualdade não tem medida, porque tudo recebemos dele, nosso Criador.
-
-**2008.** O mérito do homem diante de Deus, na vida cristã, provém de Deus ter livremente disposto associar o homem à obra da sua graça. A ação paterna de Deus é a primeira, pelo seu impulso, e o agir livre do homem é o segundo, pela sua cooperação, de modo que os méritos das boas obras devem atribuir-se primeiro à graça de Deus, e depois ao fiel. De resto, o próprio mérito do homem reverte a Deus, porque as suas boas obras procedem, em Cristo, das iniciativas e dos auxílios do Espírito Santo.
-
-**2009.** A adoção filial, que pela graça nos torna participantes da natureza divina, pode conferir-nos, segundo a justiça gratuita de Deus, um verdadeiro mérito. Há aí um direito pela graça, um direito cheio de amor, que nos faz coerdeiros de Cristo e dignos de obter a herança prometida da vida eterna. Os méritos das nossas boas obras são dons da bondade divina. Antes dava-se a graça, agora paga-se o devido. … Os teus méritos são dons dele.
-
-_As duas últimas frases são de Agostinho, Sermão 298,4–5_
-
-**2010.** Visto que, na ordem da graça, a iniciativa pertence a Deus, na origem da conversão, do perdão e da justificação, ninguém pode merecer a graça primeira. Depois, sob a moção do Espírito Santo e da caridade, podemos merecer para nós mesmos e para os outros as graças úteis para a nossa santificação, para o aumento da graça e da caridade, e para a obtenção da vida eterna. Até os bens temporais, como a saúde e a amizade, podemos merecê-los segundo a sabedoria de Deus. Estas graças e estes bens são objeto da oração cristã. É a oração que provê à nossa necessidade da graça para as ações meritórias.
-
-**2011.** A caridade de Cristo é em nós a fonte de todos os nossos méritos diante de Deus. A graça, unindo-nos a Cristo com um amor ativo, garante o caráter sobrenatural dos nossos atos e, por consequência, o seu mérito diante de Deus e diante dos homens. Os santos sempre tiveram viva consciência de que os seus méritos eram pura graça:
-
-Depois do exílio da terra, espero ir gozar de ti na Pátria, mas não quero acumular méritos para o céu; quero trabalhar só por teu amor. … Na tarde desta vida aparecerei diante de ti de mãos vazias, porque não te peço, Senhor, que tenhas em conta as minhas obras. Todas as nossas justiças têm manchas aos teus olhos. Quero, pois, revestir-me da tua própria justiça e receber do teu amor a posse eterna de ti mesmo…
-
-_As palavras são de Teresa do Menino Jesus, Ato de oferecimento ao Amor misericordioso_
 
 ---
 

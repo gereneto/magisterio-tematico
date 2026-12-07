@@ -324,58 +324,6 @@ Roma, na sede da Sagrada Congregação para a Doutrina da Fé, a 17 de maio de 1
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1005–1014
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II com a constituição apostólica* Fidei depositum*, 11 de outubro de 1992; edição típica latina, 15 de agosto de 1997. Parte I, seção II, cap. 3, art. 11, «Creio na ressurreição da carne», § 1, «Cristo ressuscitou e nos ressuscitará», nn. 1005–1014 («A morte», «O sentido da morte cristã»). Traduzido da edição típica latina (a redação original foi em francês); sem as notas e sem o* Compêndio. *Não consta no DH.*
-
-*Autoridade: catecismo universal, que a constituição de promulgação declara «norma segura para o ensino da fé». Não define; expõe a doutrina, e cada afirmação vale o que vale a fonte que a sustenta.*
-
-_A morte é o fim da peregrinação terrena e do tempo de graça, consequência do pecado e transformada por Cristo; e não há reencarnação depois da morte_
-
-> **Por que entrar.** O n. 1013 é a única formulação magisterial direta sobre a reencarnação, e o título desta parte (a morte como fim da peregrinação) vem daqui.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita: é síntese, e não definição, e tudo o que diz está nas fontes que cita.
-
-**1005.** Para ressuscitar com Cristo, é preciso morrer com Cristo, é preciso peregrinar longe do corpo e estar presentes ao Senhor (2Cor 5,8). Nessa partida, que é a morte, a alma separa-se do corpo. Ela se unirá de novo ao seu corpo no dia da ressurreição dos mortos.
-
-**1006.** Diante da morte, o enigma da condição humana atinge o seu ponto mais alto. De certo modo, a morte corporal é natural, mas para a fé ela é, de fato, o salário do pecado (Rm 6,23). E para os que morrem na graça de Cristo, é uma participação na morte do Senhor, para que possam participar também da sua ressurreição.
-
-**1007.** *A morte é o termo da vida terrena.* As nossas vidas são medidas pelo tempo, no curso do qual mudamos, envelhecemos e, como em todos os seres vivos da terra, a morte aparece como o fim normal da vida. Este aspecto da morte dá urgência às nossas vidas: a lembrança da nossa mortalidade serve também para nos recordar que temos um tempo limitado para levar a termo a nossa vida:
-
-Lembra-te do teu Criador nos dias da tua juventude, antes que [...] o pó volte à terra, de onde era, e o espírito volte a Deus, que o deu (Ecl 12,1.7).
-
-**1008.** *A morte é consequência do pecado.* O Magistério da Igreja, intérprete autêntico das afirmações da Sagrada Escritura e da Tradição, ensina que a morte entrou no mundo por causa do pecado do homem. Embora o homem possuísse uma natureza mortal, Deus o destinava a não morrer. A morte foi, portanto, contrária aos desígnios de Deus Criador e entrou no mundo como consequência do pecado. A morte corporal, de que o homem teria sido subtraído se não tivesse pecado, é também o último inimigo do homem a ser vencido (1Cor 15,26).
-
-**1009.** *A morte foi transformada por Cristo.* Jesus, Filho de Deus, sofreu também a morte, como é próprio da condição humana. Mas ele, não obstante o seu pavor diante dela, assumiu-a num ato de total e livre submissão à vontade do seu Pai. A obediência de Jesus transformou a maldição da morte em bênção.
-
-**1010.** *O sentido da morte cristã.* Por causa de Cristo, a morte cristã tem um sentido positivo. Para mim, o viver é Cristo e o morrer é lucro (Fl 1,21). Fiel é esta palavra: se com ele morremos, com ele também viveremos (2Tm 2,11). A novidade essencial da morte cristã está nisto: o cristão, pelo Batismo, já está sacramentalmente morto com Cristo, para viver uma vida nova; se morremos na graça de Cristo, a morte física consuma esse morrer com Cristo e assim leva à perfeição a nossa incorporação a ele no seu ato redentor:
-
-Para mim é melhor morrer em Cristo Jesus do que ser rei dos confins da terra. É a ele que busco, aquele que morreu por nós; é a ele que quero, aquele que ressuscitou por nós. O meu parto está próximo. Deixai-me alcançar a pura luz; chegando lá, serei verdadeiramente homem.
-
-**1011.** Deus chama o homem a si na morte. Por isso o cristão pode experimentar, diante da morte, um desejo semelhante ao de São Paulo: Desejo partir e estar com Cristo (Fl 1,23); e pode transformar a sua própria morte num ato de obediência e de amor ao Pai, a exemplo de Cristo:
-
-O meu amor foi crucificado; [...] há em mim uma água viva e que fala, que me diz interiormente: Vem ao Pai.
-
-Ansiosa por ver-te, desejo morrer.
-
-Não morro, entro na vida.
-
-**1012.** A visão cristã da morte exprime-se de modo esplêndido na liturgia da Igreja:
-
-Para os teus fiéis, Senhor, a vida é mudada, não tirada; e, desfeita a casa deste domicílio terrestre, nos céus se prepara uma habitação eterna.
-
-**1013.** *A morte é o fim da peregrinação terrena do homem*, do tempo de graça e de misericórdia que Deus lhe oferece para levar a termo a sua vida terrena segundo o desígnio divino e para decidir o seu destino último. Terminado o único curso da nossa vida terrena, não voltaremos mais a outras vidas terrenas. Está determinado que os homens morram uma só vez (Hb 9,27). Não há reencarnação depois da morte.
-
-**1014.** A Igreja exorta-nos a preparar-nos para a hora da nossa morte (Da morte súbita e imprevista, livra-nos, Senhor: antiga Ladainha dos Santos), a pedir à Mãe de Deus que interceda por nós na hora da nossa morte (oração da Ave-Maria), a confiar-nos a São José, patrono da boa morte:
-
-Assim deverias portar-te em todo ato e em todo pensamento, como se estivesses para morrer logo. Se tivesses boa consciência, não temerias muito a morte. Melhor seria evitar os pecados do que fugir da morte. Se hoje não estás preparado, como o estarás amanhã?
-
-Louvado sejas, meu Senhor, pela irmã morte corporal, da qual nenhum homem vivo pode escapar. Ai daqueles que morrerem em pecados mortais; bem-aventurados aqueles que ela achar nas tuas santíssimas vontades, porque a segunda morte não lhes fará mal.
-
----
-
 ## João Paulo II, *Tertio millennio adveniente* 9
 
 <!-- ordem: 1994 -->
@@ -840,28 +788,6 @@ Destas considerações aparece que, por um lado, a alma separada é uma realidad
 
 ---
 
-## *Catecismo da Igreja Católica*, 1021–1022
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 1021–1022, 1992; traduzido da edição típica latina (1997).*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II; não é definição, e as definições que cita (Lyon II, Bento XII, Florença) têm a autoridade dos textos de origem.*
-
-_Cada homem recebe, desde a morte, a retribuição eterna na alma imortal, num juízo particular que refere a sua vida a Cristo_
-
-> **Por que entrar.** É o único texto de nível magisterial que usa a expressão *juízo particular* e que reúne, nas suas notas, o dossiê inteiro (Lyon II, *Benedictus Deus*, *Ne super his*, Florença, Trento). Depende de uma decisão geral pendente: o Catecismo como fonte ou como documento que cita.
->
-> **Por que não.** É síntese; e esta parte ficaria com o nome tirado de um texto que talvez não entre.
-
-**1021.** A morte põe fim à vida do homem, como tempo aberto à acolhida ou à recusa da graça divina manifestada em Cristo. O Novo Testamento fala do juízo sobretudo na perspectiva do encontro final com Cristo na sua segunda vinda, mas afirma também, muitas vezes, a retribuição de cada um logo depois da morte, em relação com as suas obras e com a sua fé. A parábola do pobre Lázaro e a palavra de Cristo na cruz ao bom ladrão, como outros textos do Novo Testamento, falam da sorte última da alma, que pode ser diversa para uns e outros.
-
-**1022.** Cada homem, desde a sua morte, recebe a sua retribuição eterna na sua alma imortal, num juízo particular que refere a sua vida a Cristo, seja por uma purificação, seja para entrar imediatamente na bem-aventurança do céu, seja para se condenar imediatamente para sempre.
-
-Ao entardecer da vida, hão de examinar-te sobre o amor.
-
----
-
 # Parte III — O purgatório e os sufrágios
 
 A purificação depois da morte, e o socorro dos vivos aos defuntos.
@@ -1228,42 +1154,6 @@ Quando Cristo aparecer e for gloriosa a ressurreição dos mortos, a claridade d
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 1030–1032 e 1472
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (texto típico latino, 1997). Nn. 1030–1032 (a purificação final ou purgatório) e 1472 (as duas consequências do pecado).*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II como «norma segura para o ensino da fé»; não é, em si, um ato de definição, e vale pela doutrina que recolhe e pelas fontes que cita.*
-
-_A purificação final dos eleitos é inteiramente distinta da pena dos condenados, e a Igreja a formulou sobretudo em Florença e Trento; a tradição fala de fogo purificador e reza pelos defuntos, segundo Gregório Magno e João Crisóstomo_
-
-> **Por que entrar.** É a exposição oficial mais recente e completa da doutrina do purgatório, e traz, citadas, as passagens de Gregório Magno e de João Crisóstomo que o magistério mais recente tem à mão.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo (fonte ou documento que cita): ele só recolhe o que os concílios e os Padres já disseram, e esses textos estão neste eixo por direito próprio.
-
-### N. 1030
-
-Os que morrem na graça e na amizade de Deus, mas imperfeitamente purificados, embora estejam certos da sua salvação eterna, sofrem depois da morte uma purificação, para adquirirem a santidade necessária a fim de entrar na alegria do céu.
-
-### N. 1031
-
-A Igreja chama purgatório a esta purificação final dos eleitos, que é inteiramente diversa da pena dos condenados. A Igreja formulou a doutrina da fé sobre o purgatório sobretudo nos concílios de Florença e de Trento. A Tradição da Igreja, referindo-se a certos textos da Escritura, fala de um fogo purificador:
-
-De certas faltas leves deve crer-se que há, antes do juízo, um fogo purgatório, pelo que diz a Verdade: *Se alguém disser blasfêmia contra o Espírito Santo, não lhe será perdoado nem neste século nem no futuro* (Mt 12,32). Nesta sentença se dá a entender que certas culpas podem ser remitidas neste século e outras no futuro.
-
-### N. 1032
-
-Esta doutrina apoia-se também na prática da oração pelos defuntos, de que já fala a Sagrada Escritura: *Por isso mandou fazer expiação pelos mortos [Judas Macabeu], para que fossem libertados do pecado* (2Mc 12,46). Desde os primeiros tempos a Igreja honrou a memória dos defuntos e ofereceu sufrágios por eles, sobretudo o sacrifício eucarístico, para que, purificados, possam chegar à visão beatífica de Deus. A Igreja recomenda também esmolas, indulgências e obras de penitência em favor dos defuntos:
-
-Levemos-lhes, pois, socorro e façamos memória deles. Se o sacrifício do pai expiava os filhos de Jó, por que duvidas de que, quando oferecemos por aqueles que partiram, lhes seja dado algum consolo? [...] Não nos cansemos de socorrer os que partiram, e de oferecer preces por eles.
-
-### N. 1472
-
-Para entender esta doutrina e esta prática da Igreja, é preciso ver que o pecado tem dupla consequência. O pecado grave priva-nos da comunhão com Deus e, por isso, torna-nos incapazes da vida eterna, e essa privação se chama «pena eterna» do pecado. Por outro lado, todo pecado, ainda que venial, traz consigo um apego doentio às criaturas, que precisa de purificação, quer nesta terra, quer depois da morte, no estado chamado purgatório. Esta purificação liberta do que se chama «pena temporal» do pecado. Estas duas penas não devem ser concebidas como uma espécie de vingança infligida por Deus de fora, mas antes como decorrentes da própria natureza do pecado. A conversão, que procede de uma caridade fervorosa, pode chegar à purificação total do pecador, de modo que não subsista nenhuma pena.
-
----
-
 ## João Paulo II, catequese de 4 de agosto de 1999, *O purgatório: purificação necessária para o encontro com Deus*
 
 <!-- ordem: 1999 -->
@@ -1533,34 +1423,6 @@ _A Igreja não conhece outro caminho, além do batismo, para assegurar às crian
 > **Por que não.** O documento todo é do eixo 9, e só uma frase do n. 13 interessa a esta parte; entra se a parte entrar.
 
 **13.** Assim, pelo seu modo de ensinar e de agir, a Igreja mostra que não conhece outro caminho, além do batismo, para assegurar com certeza às crianças a entrada na bem-aventurança eterna; e por isso tem cuidado de não descuidar a missão, recebida do Senhor, de oferecer a regeneração da água e do Espírito Santo a todos os que podem ser batizados. Quanto às crianças que morreram sem batismo, a Igreja não pode fazer outra coisa senão confiá-las à misericórdia de Deus, como de fato faz no rito de exéquias instituído para elas.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 1257, 1261 e 1283
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, parte II, seção II, cap. 1, art. 1, O sacramento do batismo, nn. 1257 e 1261 (a necessidade do batismo) e n. 1283 (o fim do artigo). Traduzido da edição típica latina (1997); a redação original é francesa (1992). Não consta no DH.*
-
-*Autoridade: exposição da doutrina da Igreja, promulgada por João Paulo II em 1992; não é definição, mas é o texto de maior autoridade que formula a esperança pelas crianças mortas sem batismo.*
-
-_A Igreja não conhece outro meio, além do batismo, de pôr em segurança a entrada na bem-aventurança; quanto às crianças mortas sem batismo, confia-as à misericórdia de Deus, e a misericórdia divina e a ternura de Jesus permitem esperar que haja para elas um caminho de salvação_
-
-> **Por que entrar.** É o texto de maior autoridade que formula a esperança pelas crianças mortas sem batismo, e o ponto de chegada da parte.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita; o próprio texto fala em esperar, e não em ensinar.
-
-### n. 1257
-
-O próprio Senhor afirma que o batismo é necessário para a salvação. Ele deu também aos seus discípulos o mandato de anunciar o Evangelho e de batizar todas as nações. O batismo é necessário para a salvação àqueles a quem o Evangelho foi anunciado e que tiveram a possibilidade de pedir este sacramento. A Igreja não conhece outro meio de pôr em segurança a entrada na bem-aventurança eterna senão o batismo; por isso evita negligenciar a missão que recebeu do Senhor de fazer que nasçam da água e do Espírito todos os que podem ser batizados. Deus ligou a salvação ao sacramento do batismo, mas ele mesmo não está ligado aos seus sacramentos.
-
-### n. 1261
-
-Quanto às crianças mortas sem batismo, a Igreja não pode senão confiá-las à misericórdia de Deus, como ela mesma faz no rito das exéquias que lhes é próprio. Com efeito, a grande misericórdia de Deus, que quer que todos os homens se salvem (1Tm 2,4), e a ternura de Jesus para com as crianças, pela qual disse: Deixai vir a mim as crianças, não as impeçais (Mc 10,14), permitem-nos esperar que haja um caminho de salvação para as crianças mortas sem batismo. Tanto mais premente é também a exortação da Igreja a que não se impeça às criancinhas virem a Cristo pelo dom do santo batismo.
-
-### n. 1283
-
-Quanto às crianças mortas sem batismo, a liturgia da Igreja convida-nos a ter confiança na misericórdia divina e a orar pela sua salvação.
 
 ---
 
@@ -2063,48 +1925,6 @@ A Igreja, a que todos somos chamados em Cristo Jesus e na qual adquirimos a sant
 Cristo, elevado da terra, atraiu a si todos (cf. Jo 12,32, segundo o grego); ressuscitando dos mortos (cf. Rm 6,9), enviou aos discípulos o seu Espírito vivificante e por ele constituiu o seu Corpo, que é a Igreja, como sacramento universal de salvação; sentado à direita do Pai, opera continuamente no mundo para conduzir os homens à Igreja e, por ela, uni-los mais estreitamente a si e, alimentando-os com o seu próprio Corpo e Sangue, fazê-los participantes da sua vida gloriosa. A restauração, pois, que esperamos como prometida, já começou em Cristo, progride na missão do Espírito Santo e por ele continua na Igreja, na qual aprendemos pela fé também o sentido da nossa vida temporal, enquanto levamos a termo, com a esperança dos bens futuros, a obra que o Pai nos confiou no mundo e operamos a nossa salvação (cf. Fl 2,12).
 
 Já, pois, chegaram a nós os fins dos séculos (cf. 1Cor 10,11) e a renovação do mundo está irrevogavelmente constituída e, neste século, de certo modo real é antecipada: com efeito, a Igreja já na terra é assinalada por verdadeira, ainda que imperfeita, santidade. Até que haja, porém, novos céus e nova terra, nos quais habita a justiça (cf. 2Pd 3,13), a Igreja peregrina, nos seus sacramentos e instituições, que pertencem a este tempo, leva a figura deste século que passa e ela mesma vive entre as criaturas que gemem e sofrem as dores de parto até agora e esperam a revelação dos filhos de Deus (cf. Rm 8,19–22).
-
----
-
-## *Catecismo da Igreja Católica* nn. 668–677
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 668–677 (Artigo 7, «Donde há de vir a julgar os vivos e os mortos»); promulgado em 1992, edição típica latina de 1997, da qual se traduz.*
-
-*Autoridade: exposição do magistério ordinário, promulgada por João Paulo II; sintetiza, sem definir, o que a Igreja ensina.*
-
-_Cristo já reina pela Igreja, mas o Reino ainda não está consumado; antes da vinda, a Igreja passará por uma prova final, a impostura do Anticristo; o Reino não virá por um triunfo histórico da Igreja, mas pela vitória de Deus_
-
-> **Por que entrar.** Os nn. 668–672 dizem em que ponto está o Reino entre a Ascensão e a vinda, e os nn. 675–677 são o único ensino magisterial articulado sobre o Anticristo e a prova final da Igreja; nada mais no corpus o diz.
->
-> **Por que não.** É síntese, sem fonte definitória por trás, e depende da decisão geral sobre o Catecismo, se entra como fonte ou como documento que cita as fontes.
-
-### Cristo já reina pela Igreja…
-
-**668.** «Cristo morreu e viveu, para dominar sobre mortos e vivos» (Rm 14,9). A Ascensão de Cristo ao céu significa a participação da sua humanidade no poder e na autoridade do próprio Deus. Jesus Cristo é Senhor: possui todo poder nos céus e na terra. Ele está «acima de todo principado, poder, virtude e dominação», porque o Pai «tudo sujeitou debaixo dos seus pés» (Ef 1,20–22). Cristo é Senhor do mundo inteiro e da história. Nele a história do homem e também toda a criação encontram a sua «recapitulação», o seu cume transcendente.
-
-**669.** Sendo Senhor, Cristo é também Cabeça da Igreja, que é o seu corpo. Elevado ao céu e glorificado, tendo assim cumprido plenamente a sua missão, permanece na sua Igreja na terra. A redenção é a fonte da autoridade que Cristo exerce sobre a Igreja pela virtude do Espírito Santo. «O Reino de Cristo, já presente em mistério» está na Igreja, que «constitui na terra o germe e o início deste Reino».
-
-**670.** Desde a Ascensão, o desígnio de Deus entrou no seu cumprimento. Já estamos na «última hora» (1Jo 2,18). «Já, pois, chegaram a nós os fins dos séculos, e a renovação do mundo está irrevogavelmente constituída e, neste século, de certo modo real é antecipada: com efeito, a Igreja já na terra é assinalada por verdadeira, ainda que imperfeita, santidade». O Reino de Cristo já manifesta a sua presença por sinais milagrosos, que acompanham o anúncio dele pela Igreja.
-
-### …até que tudo lhe seja submetido
-
-**671.** Contudo, o Reino de Cristo, já presente na sua Igreja, ainda não é absoluto, «com poder e grande glória» (Lc 21,27), pela vinda do Rei à terra. O Reino ainda é combatido por poderes maus, embora estes já tenham sido vencidos na raiz pela Páscoa de Cristo. Até que tudo lhe seja submetido, «até que haja novos céus e nova terra, nos quais habita a justiça, a Igreja peregrina, nos seus sacramentos e instituições, que pertencem a este tempo, leva a figura deste século que passa e ela mesma vive entre as criaturas que gemem e sofrem as dores de parto até agora e esperam a revelação dos filhos de Deus». Por isso os cristãos rezam, sobretudo na Eucaristia, para que se apresse o regresso de Cristo, dizendo-lhe: «Vem, Senhor» (Ap 22,20).
-
-**672.** Antes da sua Ascensão, Cristo afirmara que ainda não era a hora da constituição gloriosa do Reino messiânico esperado por Israel, o qual devia trazer a todos os homens, segundo os Profetas, a ordem definitiva da justiça, do amor e da paz. O tempo presente é, segundo o Senhor, o tempo do Espírito e do testemunho, mas é também um tempo ainda marcado pela necessidade premente e pela prova do mal, que não poupará a Igreja e inaugura o combate dos últimos dias. É tempo de espera e de vigilância.
-
-### A vinda gloriosa de Cristo, esperança de Israel
-
-**673.** Depois da Ascensão, a vinda de Cristo na glória é iminente, embora não nos caiba «saber os tempos ou os momentos que o Pai pôs em seu poder» (At 1,7). Este acontecimento escatológico pode realizar-se em qualquer momento, embora tanto ele como a prova final que o precederá estejam «retidos».
-
-**674.** A vinda do Messias glorioso depende, em qualquer momento da história, de ser reconhecido por «todo Israel», do qual uma parte está endurecida na «incredulidade» (Rm 11,2) com relação a Jesus. São Pedro diz aos judeus de Jerusalém, depois de Pentecostes: «Arrependei-vos, pois, e convertei-vos, para que sejam apagados os vossos pecados, a fim de que venham os tempos do refrigério da parte do Senhor, e envie aquele que vos foi predestinado, Cristo Jesus, a quem convém que o céu receba até os tempos da restauração de todas as coisas, que Deus falou pela boca dos seus santos profetas desde o início dos séculos» (At 3,19–21). E São Paulo ecoa-o: «Se, com efeito, a perda deles é reconciliação do mundo, que será a sua admissão senão vida dentre os mortos?» (Rm 11,15). A entrada da plenitude dos judeus na salvação messiânica, depois da plenitude dos gentios, dará ao povo de Deus a realização da «plenitude de Cristo» (Ef 4,13), na qual «Deus será tudo em todos» (1Cor 15,28).
-
-**675.** Antes da vinda de Cristo, a Igreja deve passar por uma prova final, que abalará a fé de muitos crentes. A perseguição que acompanha a sua peregrinação na terra desvendará o «mistério da iniquidade» sob a forma de uma impostura religiosa, que oferece aos homens uma solução aparente dos seus problemas ao preço da apostasia da verdade. A suprema impostura religiosa é a do Anticristo, isto é, de um pseudomessianismo em que o homem glorifica a si mesmo em lugar de Deus e do seu Messias, que veio na carne.
-
-**676.** Esta impostura anticristã já se esboça no mundo todas as vezes que se pretende realizar na história a esperança messiânica que só pode ser consumada para além da história, mediante o juízo escatológico; a Igreja rejeitou essa adulteração do Reino futuro, mesmo sob a sua forma mitigada, com o nome de milenarismo, sobretudo sob a forma política de um messianismo secularizado, «intrinsecamente perverso».
-
-**677.** A Igreja não entrará na glória do Reino senão por esta última Páscoa, na qual seguirá o seu Senhor na sua Morte e na sua Ressurreição. O Reino, portanto, não se realizará por um triunfo histórico da Igreja, segundo um progresso ascendente, mas por uma vitória de Deus sobre o último assalto do mal, que fará descer do céu a sua Esposa. O triunfo de Deus sobre a revolta do mal tomará a forma do Juízo final, depois da última convulsão cósmica deste mundo que passa.
 
 ---
 
@@ -2808,46 +2628,6 @@ _Pode dizer-se «ressurreição dos mortos», mas as traduções devem manter «
 
 ---
 
-## *Catecismo da Igreja Católica*, nn. 997–1001
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 997–1001 (Artigo 11, «Creio na ressurreição da carne»: o que é ressuscitar, quem, como e quando); promulgado em 1992, edição típica latina de 1997, da qual se traduz. DH: não consta.*
-
-*Autoridade: exposição do magistério ordinário, promulgada por João Paulo II; sintetiza, sem definir, o que a Igreja ensina. Cita Latrão IV, Irineu e a Escritura.*
-
-_Ressuscitar é receber de Deus de volta, incorruptos e unidos à alma, os próprios corpos, de todos os homens, no último dia; o modo ultrapassa a imaginação_
-
-> **Por que entrar.** Resume em poucos números o que a Igreja crê sobre a ressurreição dos corpos e traz as citações de Latrão IV e de Irineu.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo: se vale como fonte ou apenas como documento que cita os textos de origem.
-
-### O que é «ressuscitar»
-
-**997.** Na morte, que é a separação da alma e do corpo, o corpo do homem decai na corrupção, ao passo que a sua alma sai ao encontro de Deus, permanecendo à espera de unir-se ao seu corpo glorificado. Deus, pela sua onipotência, restituirá definitivamente a vida incorruptível aos nossos corpos, unindo-os às nossas almas pela virtude da ressurreição de Jesus.
-
-### Quem ressuscitará
-
-**998.** Todos os homens que morreram: «Sairão os que fizeram o bem para a ressurreição da vida, e os que praticaram o mal, para a ressurreição do juízo» (Jo 5,29).
-
-### Como
-
-**999.** Cristo ressuscitou com o seu próprio corpo: «Vede as minhas mãos e os meus pés, porque eu mesmo sou!» (Lc 24,39); mas não voltou à vida terrestre. Do mesmo modo, nele «todos ressurgirão com os seus próprios corpos, que agora trazem», mas este corpo será transfigurado em corpo de glória, em «corpo espiritual» (1Cor 15,44):
-
-Mas dirá alguém: «Como ressurgem os mortos? Com que corpo vêm?» Insensato! O que semeias não é vivificado se antes não morrer; e o que semeias não é o corpo que há de ser, mas o grão nu [...]. Semeia-se na corrupção, ressurge na incorrupção; [...] os mortos serão suscitados incorruptos [...]. Pois é necessário que este corruptível se revista da incorruptibilidade, e que este mortal se revista da imortalidade (1Cor 15,35–37.42.52–53).
-
-**1000.** Este «modo como se fará a ressurreição» supera a nossa imaginação e o nosso entendimento; só é acessível na fé. Mas a nossa participação na Eucaristia já nos dá um antegosto da transfiguração do nosso corpo por Cristo:
-
-Assim como o pão que vem da terra, ao receber a invocação de Deus, já não é pão comum, mas Eucaristia, composta de duas coisas, a terrena e a celeste, assim também os nossos corpos, ao receberem a Eucaristia, já não são corruptíveis, tendo a esperança da ressurreição.
-
-### Quando
-
-**1001.** De modo definitivo, «no último dia» (Jo 6,39–40.44.54; 11,24); «no fim do mundo». A ressurreição dos mortos, com efeito, está intimamente ligada com a Parusia de Cristo:
-
-Pois o próprio Senhor, à ordem dada, à voz do arcanjo e ao som da trombeta de Deus, descerá do céu, e os mortos que estão em Cristo ressurgirão primeiro (1Ts 4,16).
-
----
-
 # Parte VII — O juízo final
 
 O juízo de todos, no último dia.
@@ -3109,40 +2889,6 @@ _Cristo, a quem o Pai constituiu juiz dos vivos e dos mortos, é o fim da histó
 > **Por que não.** O parágrafo é sobre Cristo como centro e fim da história e sobre a Igreja como sacramento de salvação; o juízo entra só de passagem, numa oração e na citação final.
 
 A Igreja, enquanto ela mesma ajuda o mundo e dele muito recebe, tende a isto só: que venha o Reino de Deus e se instaure a salvação de todo o gênero humano. Todo bem, porém, que o Povo de Deus pode oferecer à família dos homens no tempo da sua peregrinação terrena, provém de a Igreja ser «sacramento universal de salvação», que manifesta e ao mesmo tempo realiza o mistério do amor de Deus para com o homem. Com efeito, o Verbo de Deus, por quem tudo foi feito, fez-se ele mesmo carne, para que, Homem perfeito, salvasse a todos e recapitulasse todas as coisas. O Senhor é o fim da história humana, o ponto para onde convergem os desejos da história e da civilização, o centro do gênero humano, a alegria de todos os corações e a plenitude das suas aspirações. É ele quem o Pai ressuscitou dos mortos, exaltou e colocou à sua direita, constituindo-o juiz dos vivos e dos mortos. Vivificados e congregados no seu Espírito, caminhamos para a consumação da história humana, que concorda plenamente com o desígnio do seu amor: «Instaurar todas as coisas em Cristo, as que estão nos céus e as que estão na terra» (Ef 1,10). Diz o próprio Senhor: «Eis que venho em breve, e a minha recompensa está comigo, para retribuir a cada um segundo as suas obras. Eu sou o alfa e o ômega, o primeiro e o último, o princípio e o fim» (Ap 22,12–13).
-
----
-
-## *Catecismo da Igreja Católica*, nn. 678–679 e 1038–1041
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, 1992 (texto típico latino de 1997): nn. 678–679 (art. 7 do Credo, «Julgar os vivos e os mortos») e 1038–1041 (parte sobre o juízo final). Traduzido do latim.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II pela constituição apostólica «Fidei depositum»; não é definição, e recolhe o que já está no Credo, na Escritura e nos Padres.*
-
-_O juízo final revelará até as últimas consequências o que cada um fez ou deixou de fazer; mostrará que a justiça de Deus triunfa sobre todas as injustiças e que o seu amor é mais forte que a morte; e é um apelo à conversão enquanto dura o tempo favorável_
-
-> **Por que entrar.** Reúne, em poucos números, o que a Igreja ensina hoje do juízo final: quem julga, o que será revelado, quando, e para que serve o aviso do juízo.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, se entra como fonte ou só como documento que cita os textos de outros; e quase tudo o que diz está já nos textos da Escritura, dos símbolos, dos concílios e do Vaticano II desta parte.
-
-### Nn. 678–679
-
-Jesus, depois dos Profetas e de João Batista, anunciou na sua pregação o juízo do último dia. Então se porão à luz as razões de viver de cada um e o segredo dos corações. Então será condenada a incredulidade culpável que fez pouco caso da graça oferecida por Deus. A atitude para com o próximo revelará a aceitação ou a recusa da graça e do amor divino. Jesus dirá no último dia: «Quando o fizestes a um destes meus irmãos mais pequeninos, a mim o fizestes» (Mt 25,40).
-
-Cristo Senhor é o dono da vida eterna. O pleno direito de julgar definitivamente as obras e os corações dos homens pertence-lhe como Redentor do mundo. Este direito ele o «adquiriu» pela sua cruz. Também o Pai «entregou todo o juízo ao Filho» (Jo 5,22). O Filho, porém, não veio para julgar, mas para salvar, e para dar a vida que há nele. Pela rejeição da graça nesta vida, cada um já se julga a si mesmo, recebe segundo as suas obras, e pode até condenar-se para sempre rejeitando o Espírito de amor.
-
-### Nn. 1038–1041
-
-A ressurreição de todos os mortos, «justos e injustos» (At 24,15), precederá o juízo final. Então será «a hora em que todos os que estão nos sepulcros ouvirão a voz [...] [do Filho do homem] e sairão: os que fizeram o bem, para a ressurreição da vida; os que fizeram o mal, para a ressurreição do juízo» (Jo 5,28–29). Então Cristo virá «na sua glória, e todos os anjos com ele [...]. E serão reunidas diante dele todas as nações; e ele separará uns dos outros, como o pastor separa as ovelhas dos cabritos, e porá as ovelhas à sua direita, e os cabritos à sua esquerda. [...] E irão estes para o suplício eterno, e os justos para a vida eterna» (Mt 25,31–33.46).
-
-Diante de Cristo, que é a verdade, a verdade sobre a relação de cada homem com Deus há de tornar-se definitivamente manifesta. O juízo final revelará, até às suas últimas consequências, o que cada um fez de bem, ou deixou de fazer, no decurso da sua vida terrena:
-
-«Guarda-se tudo o que de mau fazem e não sabem, quando vier o nosso Deus manifesto e não se calará (Sl 50,3) [...]. Depois há de voltar-se também para os que estão à esquerda: Eu vos tinha posto na terra os meus pequeninos necessitados. Eu, como cabeça, estava sentado no céu à direita do Pai, mas os meus membros trabalhavam na terra, os meus membros passavam necessidade na terra. Se desseis aos meus membros, o que dáveis chegaria à cabeça. E saberíeis que, quando vos pus na terra os meus pequeninos necessitados, vos instituí carregadores que levassem as vossas obras para o meu tesouro. E nada pusestes nas suas mãos; por isso nada achastes junto de mim».
-
-O juízo final há de fazer-se no regresso glorioso de Cristo. Só o Pai conhece a hora e o dia, só ele decide a sua vinda. Por meio do seu Filho Jesus Cristo, pronunciará então a sua palavra definitiva sobre toda a história. Conheceremos o sentido último de toda a obra da criação e de toda a economia da salvação, e compreenderemos os caminhos admiráveis por onde a sua providência conduziu todas as coisas ao seu fim último. O juízo final revelará que a justiça de Deus triunfa de todas as injustiças cometidas pelas suas criaturas, e que o seu amor é mais forte que a morte.
-
-A mensagem do juízo final chama à conversão enquanto Deus ainda dá aos homens «o tempo favorável» e o «dia da salvação» (2Cor 6,2). Inspira o santo temor de Deus. Impele à justiça do Reino de Deus. Anuncia a «bem-aventurada esperança» (Tt 2,13) do regresso do Senhor, que virá «para ser glorificado nos seus santos e admirado em todos os que creram» (2Ts 1,10).
 
 ---
 
@@ -3480,42 +3226,6 @@ Cremos que a multidão das almas que se reúnem em torno de Jesus e de Maria no 
 
 ---
 
-## *Catecismo da Igreja Católica*, 1023–1029 (o céu)
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 1023–1029, 1992; traduzido da edição típica latina (1997), sem as notas de rodapé.*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II; não é definição, e as definições que cita (*Benedictus Deus*) têm a autoridade dos textos de origem.*
-
-_O céu é a vida perfeita com a Trindade, com Maria, os anjos e todos os bem-aventurados; Deus só pode ser visto se ele mesmo se abre à contemplação e dá a capacidade para isso: é a visão beatífica_
-
-> **Por que entrar.** É a síntese oficial, e a única que reúne num só lugar a visão, a comunhão com Cristo e a esperança do Reino, com a *Benedictus Deus* citada no n. 1023.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita; e os textos que ele cita já estão na parte, no original.
-
-**1023.** Os que morrem na graça e na amizade de Deus e estão perfeitamente purificados vivem para sempre com Cristo. Para sempre são semelhantes a Deus, porque o veem «como ele é» (1Jo 3,2), «face a face» (1Cor 13,12):
-
-«Por autoridade apostólica definimos que, segundo a ordenação comum de Deus, as almas de todos os santos [...] e de outros fiéis falecidos depois de recebido por eles o santo batismo de Cristo, nas quais nada havia a purificar quando morreram, [...] ou, se então havia ou houver nelas algo a purificar, depois de purificadas após a sua morte [...] mesmo antes da retomada dos seus corpos e do juízo geral, depois da ascensão do Salvador, Senhor nosso Jesus Cristo, ao céu, estiveram, estão e estarão no céu, no reino dos céus e no paraíso celeste, com Cristo, reunidas na companhia dos santos anjos, e, depois da paixão e morte do Senhor Jesus Cristo, viram e veem a essência divina com visão intuitiva e também facial, sem mediação de criatura alguma».
-
-**1024.** Esta vida perfeita com a Santíssima Trindade, esta comunhão de vida com ela, com a Virgem Maria, os anjos e todos os bem-aventurados, chama-se «céu». O céu é o fim último e a plenitude das aspirações mais profundas do homem, estado de bem-aventurança suprema e definitiva.
-
-**1025.** Viver no céu é «estar com Cristo». Os eleitos vivem «nele», mas ali conservam, ou melhor, encontram a sua própria identidade, o seu próprio nome:
-
-«Pois a vida é estar com Cristo, porque onde está Cristo, aí está o Reino».
-
-**1026.** Jesus Cristo, pela sua Morte e pela sua Ressurreição, «abriu-nos» o céu. A vida dos bem-aventurados consiste na plena posse dos frutos da Redenção realizada por Cristo, que associa à sua glorificação celeste aqueles que acreditaram nele e permaneceram fiéis à sua vontade. O céu é a bem-aventurada comunidade de todos os que estão perfeitamente incorporados nele.
-
-**1027.** Este mistério da bem-aventurada comunhão com Deus e com todos os que estão em Cristo excede toda compreensão e toda representação. A Escritura fala-nos dele em imagens: vida, luz, paz, banquete nupcial, vinho do Reino, casa do Pai, Jerusalém celeste, paraíso: «O que o olho não viu, nem o ouvido ouviu, nem subiu ao coração do homem, o que Deus preparou para os que o amam» (1Cor 2,9).
-
-**1028.** Deus, por causa da sua transcendência, não pode ser visto como ele é, a não ser quando ele mesmo abre o seu mistério à contemplação imediata do homem e lhe dá a capacidade para isso. Esta contemplação de Deus na sua glória celeste é chamada pela Igreja «visão beatífica»:
-
-«Que glória e que alegria serão as tuas: ser admitido a ver a Deus, ser honrado em receber, com Cristo, o Senhor teu Deus, a alegria da salvação e da luz eterna, [...] e alegrar-te, com os justos e os amigos de Deus no Reino dos céus, no prazer da imortalidade concedida».
-
-**1029.** Na glória do céu, os bem-aventurados continuam a cumprir com alegria a vontade de Deus em relação aos outros homens e a toda a criação. Já reinam com Cristo; com ele «reinarão pelos séculos dos séculos» (Ap 22,5).
-
----
-
 ## João Paulo II, catequese *O «céu» como plenitude de intimidade com Deus*
 
 <!-- ordem: 1999 -->
@@ -3828,36 +3538,6 @@ Subiu ao céu, de onde há de vir de novo para julgar os vivos e os mortos, cada
 
 ---
 
-## *Catecismo da Igreja Católica*, 1033–1037, o inferno
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, nn. 1033–1037, 1992; traduzido da edição típica latina (1997).*
-
-*Autoridade: exposição oficial da doutrina católica, promulgada por João Paulo II; não é definição, e as definições que cita (Lyon II, Bento XII, Florença) têm a autoridade dos textos de origem.*
-
-_O inferno é o estado de autoexclusão definitiva da comunhão com Deus; a pena principal é a separação eterna de Deus; Deus não predestina ninguém ao inferno_
-
-> **Por que entrar.** Reúne numa frase (n. 1035) a imediatez e a eternidade da pena, e é o único texto de nível magisterial que diz o inferno como *autoexclusão*, além de afirmar que Deus não predestina ninguém a ele. Depende de uma decisão geral pendente: o Catecismo como fonte ou como documento que cita.
->
-> **Por que não.** É síntese de textos que a parte já traz; e as notas do n. 1035 misturam, sem distinguir, textos desta parte e da parte da retribuição imediata.
-
-**1033.** Não podemos estar unidos a Deus se não escolhemos livremente amá-lo. Mas não podemos amar a Deus se pecamos gravemente contra ele, contra o nosso próximo ou contra nós mesmos: «Quem não ama permanece na morte. Todo aquele que odeia o seu irmão é homicida, e sabeis que nenhum homicida tem a vida eterna permanecendo nele» (1Jo 3,14–15). Nosso Senhor nos adverte de que estaremos separados dele, se deixarmos de acudir às necessidades graves dos pobres e dos pequeninos, que são seus irmãos. Morrer em pecado mortal sem se arrepender dele e sem acolher o amor misericordioso de Deus significa permanecer separados dele para sempre, por nossa própria livre escolha. Este estado de exclusão definitiva de si mesmo («autoexclusão») da comunhão com Deus e com os bem-aventurados designa-se com a palavra «inferno».
-
-**1034.** Jesus fala muitas vezes da «geena» do fogo inextinguível, reservada aos que até o fim da sua vida recusam crer e converter-se, e onde podem perder-se ao mesmo tempo a alma e o corpo. Jesus anuncia com palavras graves: «O Filho do homem enviará os seus anjos, e eles recolherão do seu Reino [...] os que praticam a iniquidade, e os lançarão na fornalha de fogo» (Mt 13,41–42), e ele mesmo pronunciará a condenação: «Apartai-vos de mim, malditos, para o fogo eterno!» (Mt 25,41).
-
-**1035.** A doutrina da Igreja afirma a existência do inferno e a sua eternidade. As almas dos que morrem em estado de pecado mortal descem imediatamente depois da morte aos infernos, onde sofrem as penas do inferno, «o fogo eterno». A pena principal do inferno consiste na separação eterna de Deus, no qual somente pode o homem ter a vida e a bem-aventurança para as quais foi criado e que deseja.
-
-**1036.** As afirmações da Sagrada Escritura e a doutrina da Igreja a respeito do inferno são um apelo à responsabilidade com que o homem deve usar da sua liberdade em vista do seu destino eterno. Constituem, ao mesmo tempo, um urgente chamado à conversão: «Entrai pela porta estreita, porque larga é a porta e espaçoso o caminho que conduz à perdição, e muitos são os que entram por ela; quão estreita é a porta e apertado o caminho que conduz à vida, e poucos são os que a encontram!» (Mt 7,13–14).
-
-«Como não sabemos o dia nem a hora, por advertência do Senhor, devemos vigiar constantemente, para que, terminado o único curso da nossa vida terrena, mereçamos entrar com ele para as bodas e ser contados entre os benditos, e não nos seja mandado, como a servos maus e preguiçosos, apartar-nos para o fogo eterno, para as trevas exteriores, onde haverá choro e ranger de dentes».
-
-**1037.** Deus não predestina ninguém a ir para o inferno; para isso são necessários uma aversão voluntária a Deus (pecado mortal) e a perseverança nela até o fim. A Igreja, na liturgia eucarística e nas orações cotidianas dos seus fiéis, implora a misericórdia de Deus, que não quer «que alguns pereçam, mas que todos se voltem para a penitência» (2Pd 3,9):
-
-«Aceita, pois, Senhor, com benevolência, te pedimos, esta oferta da nossa servidão e de toda a tua família: dispõe em tua paz os nossos dias, manda que sejamos livrados da condenação eterna e contados no rebanho dos teus eleitos».
-
----
-
 ## João Paulo II, catequese *O inferno como rejeição definitiva de Deus*, 28 de julho de 1999
 
 <!-- ordem: 1999 -->
@@ -4155,40 +3835,6 @@ _O Reino de Deus, começado aqui na Igreja, não é deste mundo, cuja figura pas
 > **Por que não.** O n. 27 é eclesiológico (eixo 7); nesta parte bastaria uma remissão. Depende também da decisão geral sobre o Credo do Povo de Deus como fonte.
 
 Confessamos igualmente que o Reino de Deus, que aqui na terra teve o seu começo na Igreja de Cristo, não é deste mundo, cuja figura passa; que os seus crescimentos próprios não podem ser tidos por o mesmo que o progresso da cultura, das ciências ou das artes técnicas, mas visam inteiramente a que as insondáveis riquezas de Cristo sejam conhecidas cada vez mais profundamente, a que a esperança nos bens eternos seja posta cada vez com mais firmeza, a que se responda cada vez com mais ardor à caridade de Deus, e a que, por fim, a graça e a santidade se difundam cada vez mais largamente entre os homens.
-
----
-
-## *Catecismo da Igreja Católica*, nn. 1042–1050
-
-<!-- ordem: 1992 -->
-
-*Catecismo da Igreja Católica, promulgado por João Paulo II com a constituição apostólica* Fidei depositum*, 11 de outubro de 1992; edição típica latina, 15 de agosto de 1997. Parte I, seção II, cap. 3, art. 12, «Creio na vida eterna», n. VI, «A esperança dos novos céus e da nova terra», nn. 1042–1050. Traduzido da edição típica latina (a redação original foi em francês); sem as notas e sem o* Compêndio. *Não consta no DH.*
-
-*Autoridade: catecismo universal, que a constituição de promulgação declara «norma segura para o ensino da fé». Não define; expõe a doutrina, e cada afirmação vale o que vale a fonte que a sustenta.*
-
-_No fim dos tempos o Reino de Deus chegará à plenitude e o mundo será renovado, transformado e não aniquilado, para que Deus seja tudo em todos_
-
-> **Por que entrar.** É a síntese magisterial mais completa da renovação do mundo, e traz Irineu (n. 1047) e a doutrina da *Gaudium et spes* 39 numa só exposição.
->
-> **Por que não.** Depende da decisão geral sobre o Catecismo, como fonte ou como documento que cita; quase tudo o que diz está nas fontes que cita (*Lumen gentium* 48, *Gaudium et spes* 39, Irineu, Escritura).
-
-**1042.** No fim dos tempos, o Reino de Deus chegará à sua plenitude. Depois do Juízo universal, os justos reinarão eternamente com Cristo, glorificados em corpo e alma, e o próprio universo será renovado. Então a Igreja «será consumada na glória celeste, quando [...] com o gênero humano também o mundo inteiro, que está intimamente unido ao homem e por ele chega ao seu fim, for perfeitamente restaurado em Cristo».
-
-**1043.** A Sagrada Escritura chama a esta renovação misteriosa, que transformará a humanidade e o mundo, «novos [...] céus e nova terra» (2Pd 3,13). Ela será a realização definitiva do desígnio de Deus: «recapitular todas as coisas em Cristo, as que estão nos céus e as que estão na terra» (Ef 1,10).
-
-**1044.** Neste universo novo, na Jerusalém celeste, Deus terá a sua morada entre os homens. «E enxugará toda lágrima dos seus olhos, e a morte já não existirá, nem luto, nem clamor, nem dor haverá mais, porque as primeiras coisas passaram» (Ap 21,4).
-
-**1045.** Para o homem, esta consumação será a realização última da unidade do gênero humano, querida por Deus desde a criação, da qual a Igreja peregrina era «como que sacramento». Os que estiverem unidos a Cristo formarão a comunidade dos redimidos, a «Cidade santa» de Deus (Ap 21,2), a «esposa, mulher do Cordeiro» (Ap 21,9). Esta já não será ferida pelo pecado, pelas impurezas, pelo amor de si mesmo, que destroem ou ferem a comunidade terrena dos homens. A visão beatífica, na qual Deus se abrirá aos eleitos de modo inesgotável, será a fonte perene da bem-aventurança, da paz e da comunhão mútua.
-
-**1046.** Quanto ao mundo inteiro, a Revelação afirma a profunda comunidade de destino do mundo material e do homem: «Pois a expectativa da criatura espera a revelação dos filhos de Deus [...] na esperança de que também a própria criatura será libertada da servidão da corrupção [...]. Sabemos, com efeito, que toda a criatura geme e sofre dores de parto até agora; e não só ela, mas também nós, que temos as primícias do Espírito, também nós gememos dentro de nós [...] esperando a redenção do nosso corpo» (Rm 8,19–23).
-
-**1047.** Todo o mundo visível está, portanto, também ele destinado a ser transformado: «É preciso, pois, que a própria criação, restituída ao seu primeiro estado, sirva sem impedimento aos justos», participando da glorificação deles em Jesus Cristo ressuscitado.
-
-**1048.** «Ignoramos o tempo da consumação da terra e da humanidade, e não conhecemos o modo da transformação do universo. Passa, sem dúvida, a figura deste mundo, deformada pelo pecado, mas somos ensinados que Deus prepara uma nova habitação e uma nova terra, na qual habita a justiça, e cuja bem-aventurança há de preencher e superar todos os desejos de paz que sobem aos corações dos homens».
-
-**1049.** «A expectativa da nova terra, contudo, não deve enfraquecer, mas antes estimular a solicitude em cultivar esta terra, onde cresce aquele Corpo da nova família humana que já pode oferecer certo esboço do século novo. Por isso, embora o progresso terreno deva ser cuidadosamente distinguido do crescimento do Reino de Cristo, na medida em que pode contribuir para ordenar melhor a sociedade humana, interessa muito ao Reino de Deus».
-
-**1050.** «Com efeito, os bens da dignidade humana, da comunhão fraterna e da liberdade, todos esses bons frutos da nossa natureza e do nosso trabalho, depois de os termos propagado na terra no Espírito do Senhor e segundo o seu mandamento, tornaremos a encontrá-los depois, mas purificados de toda mancha, iluminados e transfigurados, quando Cristo entregar ao Pai o Reino eterno e universal». Então Deus será «tudo em todos» (1Cor 15,28), na vida eterna: «A vida, em realidade e verdade, é o Pai, que por meio do Filho, no Espírito Santo, derrama sobre todos, como de uma fonte, os dons celestes; e por sua benignidade também a nós, homens, foram verdadeiramente prometidos os bens da vida eterna».
 
 ---
 
