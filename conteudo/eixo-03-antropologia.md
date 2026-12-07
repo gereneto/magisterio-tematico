@@ -2386,7 +2386,7 @@ Creio e prego que a alma não é parte de Deus, mas foi criada do nada, e que, s
 
 _O motivo da definição é cristológico — a alma que o Verbo assumiu informa o seu corpo —, mas o que ela define vale para todo homem: a alma racional é, por si e essencialmente, a forma do corpo humano_
 
-Além disso, com a aprovação do sagrado concílio, reprovamos como errônea e inimiga da verdade da fé católica toda doutrina ou posição que afirme temerariamente, ou ponha em dúvida, que a substância da alma racional ou intelectiva é verdadeiramente e por si a forma do corpo humano. E definimos, para que a todos seja conhecida a verdade da fé sincera e se feche a porta a todos os erros, para que não se insinuem, que quem daqui em diante presumir afirmar, defender ou sustentar com pertinácia que a alma racional ou intelectiva não é por si e essencialmente a forma do corpo humano deve ser tido por herege.
+Além disso, com a aprovação do sagrado concílio, reprovamos como errônea e inimiga da verdade da fé católica toda doutrina ou posição que afirme temerariamente, ou ponha em dúvida, que a substância da alma racional ou intelectiva não é verdadeiramente e por si a forma do corpo humano. E definimos, para que a todos seja conhecida a verdade da fé sincera e se feche a porta a todos os erros, para que não se insinuem, que quem daqui em diante presumir afirmar, defender ou sustentar com pertinácia que a alma racional ou intelectiva não é por si e essencialmente a forma do corpo humano deve ser tido por herege.
 
 ---
 
