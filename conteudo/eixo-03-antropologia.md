@@ -1342,7 +1342,7 @@ Deus todo-poderoso criou o homem reto, sem pecado, com livre-arbítrio, e coloco
 
 _Deus conhece de antemão os bens e os males, mas a sua presciência não impõe necessidade a ninguém; predestina o que ele mesmo há de fazer, e não a malícia dos maus_
 
-**Cân. 2.** Mantemos fielmente que Deus conhece de antemão, e conheceu desde a eternidade, tanto os bens que os bons haviam de fazer como os males que os maus hão de praticar, porque temos a voz da Escritura que diz: Deus eterno, que conheces as coisas escondidas, que sabes todas as coisas antes que aconteçam. E aprouve-nos manter que ele soube de antemão, absolutamente, que os bons haviam de ser bons pela sua graça, e que pela mesma graça haviam de receber os prêmios eternos; e que soube de antemão que os maus haviam de ser maus pela própria malícia, e que pela sua justiça haviam de ser condenados ao castigo eterno; de modo que, segundo o salmista, porque o poder é de Deus, e do Senhor é a misericórdia, ele retribua a cada um segundo as suas obras; e como está na doutrina do Apóstolo: Aos que, pela perseverança na boa obra, buscam a glória, a honra e a incorrupção, a vida eterna; mas aos que são de contenda e não se rendem à verdade, mas dão crédito à iniquidade, ira e indignação; tribulação e angústia sobre toda alma de homem que pratica o mal. No mesmo sentido, diz ele noutro lugar: Na revelação de nosso Senhor Jesus Cristo, do céu, com os anjos do seu poder, em fogo de chama, tomando vingança dos que não conheceram a Deus e dos que não obedecem ao evangelho de nosso Senhor Jesus Cristo, os quais sofrerão penas eternas na perdição … quando vier para ser glorificado nos seus santos e para se mostrar admirável em todos os que creram.
+**Cân. 2.** Mantemos fielmente que Deus conhece de antemão, e conheceu desde a eternidade, tanto os bens que os bons haviam de fazer como os males que os maus hão de praticar, porque temos a voz da Escritura que diz: Deus eterno, que conheces as coisas escondidas, que sabes todas as coisas antes que aconteçam. E apraz-nos manter que ele soube de antemão, absolutamente, que os bons haviam de ser bons pela sua graça, e que pela mesma graça haviam de receber os prêmios eternos; e que soube de antemão que os maus haviam de ser maus pela própria malícia, e que pela sua justiça haviam de ser condenados ao castigo eterno; de modo que, segundo o salmista, porque o poder é de Deus, e do Senhor é a misericórdia, ele retribua a cada um segundo as suas obras; e como está na doutrina do Apóstolo: Aos que, pela perseverança na boa obra, buscam a glória, a honra e a incorrupção, a vida eterna; mas aos que são de contenda e não se rendem à verdade, mas dão crédito à iniquidade, ira e indignação; tribulação e angústia sobre toda alma de homem que pratica o mal. No mesmo sentido, diz ele noutro lugar: Na revelação de nosso Senhor Jesus Cristo, do céu, com os anjos do seu poder, em fogo de chama, tomando vingança dos que não conheceram a Deus e dos que não obedecem ao evangelho de nosso Senhor Jesus Cristo, os quais sofrerão penas eternas na perdição … quando vier para ser glorificado nos seus santos e para se mostrar admirável em todos os que creram.
 
 E cremos que a presciência de Deus não impôs absolutamente a nenhum mau a necessidade de não poder ser outra coisa; mas o que ele havia de ser pela sua própria vontade, Deus, que conhece todas as coisas antes que aconteçam, soube-o de antemão pela sua majestade onipotente e imutável. E não cremos que alguém seja condenado por um prejulgamento de Deus, mas pelo mérito da própria iniquidade; nem que os maus pereçam por não terem podido ser bons, mas porque não quiseram ser bons, e por seu vício permaneceram na massa da condenação, pelo mérito original ou também pelo atual.
 
@@ -2334,7 +2334,7 @@ Se alguém diz ou sustenta que as almas dos homens preexistiam, como se antes fo
 
 _A alma humana não é da substância de Deus, nem pecou numa vida anterior no céu: dois erros priscilianistas, condenados na Hispânia dezoito anos depois do sínodo de Constantinopla_
 
-**5.** Se alguém crer que as almas humanas ou os anjos existiram da substância de Deus, como disseram Maniqueu e Prisciliano, seja anátema.
+**5.** Se alguém crer que as almas humanas ou os anjos provieram da substância de Deus, como disseram Maniqueu e Prisciliano, seja anátema.
 
 **6.** Se alguém disser que as almas humanas pecaram antes na morada celeste e que por isso foram lançadas nos corpos humanos, na terra, como disse Prisciliano, seja anátema.
 
@@ -2386,7 +2386,7 @@ Creio e prego que a alma não é parte de Deus, mas foi criada do nada, e que, s
 
 _O motivo da definição é cristológico — a alma que o Verbo assumiu informa o seu corpo —, mas o que ela define vale para todo homem: a alma racional é, por si e essencialmente, a forma do corpo humano_
 
-Além disso, com a aprovação do sagrado concílio, reprovamos como errônea e inimiga da verdade da fé católica toda doutrina ou posição que afirme temerariamente, ou ponha em dúvida, que a substância da alma racional ou intelectiva não é verdadeiramente e por si a forma do corpo humano. E definimos, para que a todos seja conhecida a verdade da fé sincera e se feche a porta a todos os erros, para que não se insinuem, que quem daqui em diante presumir afirmar, defender ou sustentar com pertinácia que a alma racional ou intelectiva não é por si e essencialmente a forma do corpo humano deve ser tido por herege.
+Além disso, com a aprovação do sagrado concílio, reprovamos como errônea e inimiga da verdade da fé católica toda doutrina ou posição que afirme temerariamente, ou ponha em dúvida, que a substância da alma racional ou intelectiva não é verdadeiramente e por si a forma do corpo humano. E definimos, para que a todos seja conhecida a verdade da fé sincera e se feche a porta a todos os erros, para que não se insinuem, que quem daqui em diante ousar afirmar, defender ou sustentar com pertinácia que a alma racional ou intelectiva não é por si e essencialmente a forma do corpo humano deve ser tido por herege.
 
 ---
 
@@ -2442,7 +2442,7 @@ _O que se lê são os erros atribuídos aos armênios: que a alma do filho se pr
 
 **4.** Item: que os armênios dizem e sustentam que o pecado pessoal dos primeiros pais foi tão grave que todos os seus filhos, propagados da sua semente até a paixão de Cristo, foram condenados por mérito desse pecado pessoal deles e, depois da morte, precipitados no inferno; não porque tivessem contraído de Adão algum pecado original, pois dizem que as crianças não têm absolutamente nenhum pecado original, nem antes da paixão de Cristo nem depois; mas essa condenação os seguia, antes da paixão de Cristo, em razão da gravidade do pecado pessoal que Adão e Eva cometeram, transgredindo o preceito divino que lhes fora dado. Depois da paixão do Senhor, porém, na qual o pecado dos primeiros pais foi apagado, as crianças que nascem dos filhos de Adão não estão destinadas à condenação, nem hão de ser precipitadas no inferno em razão do dito pecado, porque Cristo, na sua paixão, apagou totalmente o pecado dos primeiros pais.
 
-**5.** Item: que um mestre dos armênios chamado Mechitariz, nome que quer dizer paráclito, introduziu de novo e ensinou que a alma humana do filho se propaga da alma do seu pai, como o corpo do corpo, e também um anjo de outro; porque, sendo a alma humana racional e o anjo de natureza intelectual, são certas luzes espirituais, e de si mesmas propagam outras luzes espirituais. …
+**5.** Item: que um mestre dos armênios chamado Mechitariz, nome que quer dizer paráclito, introduziu como novidade e ensinou que a alma humana do filho se propaga da alma do seu pai, como o corpo do corpo, e também um anjo de outro; porque, sendo a alma humana racional e o anjo de natureza intelectual, são certas luzes espirituais, e de si mesmas propagam outras luzes espirituais. …
 
 **18.** Item: que os armênios creem e sustentam que Cristo desceu do céu e se encarnou pela salvação dos homens, não porque os filhos propagados de Adão e Eva depois do pecado deles contraiam deles o pecado original, do qual sejam salvos pela encarnação e pela morte de Cristo, pois dizem que não há tal pecado nos filhos de Adão; mas dizem que Cristo se encarnou e padeceu pela salvação dos homens porque, pela sua paixão, os filhos de Adão que precederam essa paixão foram libertados do inferno, onde estavam, não em razão de um pecado original que houvesse neles, mas em razão da gravidade do pecado pessoal dos primeiros pais. Creem também que Cristo se encarnou e padeceu pela salvação das crianças que nasceram depois da sua paixão, porque pela sua paixão destruiu totalmente o inferno. …
 
@@ -4092,7 +4092,7 @@ _Adão perdeu a santidade e a justiça para si e para nós; o seu pecado, um só
 
 ### Proêmio
 
-Para que a nossa fé católica, sem a qual é impossível agradar a Deus, purificada dos erros, permaneça íntegra e ilibada na sua sinceridade, e para que o povo cristão não seja levado de um lado para outro por todo vento de doutrina; visto que aquela antiga serpente, perpétuo inimigo do gênero humano, entre os muitíssimos males com que a Igreja de Deus é perturbada nestes nossos tempos, suscitou também acerca do pecado original e do seu remédio não só novas, mas também antigas dissensões: o sacrossanto, ecumênico e geral concílio de Trento, legitimamente reunido no Espírito Santo, sob a presidência dos mesmos três legados da Sé Apostólica, querendo passar agora a chamar de volta os que erram e a confirmar os que vacilam, seguindo os testemunhos das Sagradas Escrituras, dos santos Padres e dos concílios mais aprovados, e o juízo e o consenso da própria Igreja, estabelece, confessa e declara sobre o pecado original o que se segue.
+Para que a nossa fé católica, sem a qual é impossível agradar a Deus, purificada dos erros, permaneça íntegra e ilibada na sua pureza, e para que o povo cristão não seja levado de um lado para outro por todo vento de doutrina; visto que aquela antiga serpente, perpétuo inimigo do gênero humano, entre os muitíssimos males com que a Igreja de Deus é perturbada nestes nossos tempos, suscitou também acerca do pecado original e do seu remédio não só novas, mas também antigas dissensões: o sacrossanto, ecumênico e geral concílio de Trento, legitimamente reunido no Espírito Santo, sob a presidência dos mesmos três legados da Sé Apostólica, querendo passar agora a chamar de volta os que erram e a confirmar os que vacilam, seguindo os testemunhos das Sagradas Escrituras, dos santos Padres e dos concílios mais aprovados, e o juízo e o consenso da própria Igreja, estabelece, confessa e declara sobre o pecado original o que se segue.
 
 ### Cânones 1–4
 
@@ -4200,7 +4200,7 @@ _O pecado original é culpa hereditária, ainda que não pessoal, dos descendent
 >
 > **Por que não.** É encíclica de ocasião, contra o nazismo, e o parágrafo vale mais pelo contexto polêmico do que pela doutrina, que nada acrescenta a Trento; o original é alemão.
 
-**26.** Um olhar especialmente vigilante, Veneráveis Irmãos, tereis de ter quando conceitos religiosos fundamentais são despojados do seu conteúdo essencial e reinterpretados num sentido profano. …
+**26.** Tereis de ter, Veneráveis Irmãos, um olhar especialmente vigilante quando conceitos religiosos fundamentais são despojados do seu conteúdo essencial e reinterpretados num sentido profano. …
 
 **30.** Pecado original é a culpa hereditária, embora não pessoal, dos descendentes de Adão, que nele pecaram: perda da graça e, com ela, da vida eterna, com a inclinação para o mal, que cada um tem de reprimir e vencer pela graça, pela penitência, pela luta e pelo esforço moral. A paixão e a morte do Filho de Deus redimiram o mundo da maldição hereditária do pecado e da morte. A fé nestas verdades, que hoje, na vossa pátria, são alvo do escárnio barato dos adversários de Cristo, pertence ao patrimônio inalienável da religião cristã.
 
@@ -4538,7 +4538,7 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 _Fomes: literalmente, a acendalha, o material seco que pega fogo com facilidade; é o nome que a teologia latina dá à inclinação ao pecado que fica no homem depois do batismo_
 
-**36.** O livre-arbítrio, depois do pecado, é coisa só de nome; e, quando faz o que está em si, peca mortalmente.
+**36.** O livre-arbítrio, depois do pecado, é coisa só de nome; e, quando faz o que está ao seu alcance, peca mortalmente.
 
 ### Censura
 
@@ -4560,11 +4560,11 @@ _O batismo tira tudo o que é verdadeira e propriamente pecado; a concupiscênci
 
 Pois nos renascidos Deus nada odeia, porque nada há de condenação para aqueles que verdadeiramente foram sepultados com Cristo pelo batismo na morte, que não andam segundo a carne, mas, despojando-se do homem velho e revestindo-se do novo, que foi criado segundo Deus, se tornaram inocentes, imaculados, puros, sem culpa e filhos amados de Deus, herdeiros de Deus e co-herdeiros de Cristo, de modo que absolutamente nada lhes retarda a entrada no céu.
 
-Que nos batizados permanece a concupiscência, ou *fomes*, este santo sínodo o confessa e reconhece; mas ela, sendo deixada para o combate, não pode prejudicar os que não consentem e resistem varonilmente pela graça de Cristo Jesus. Antes, quem tiver combatido segundo as regras será coroado.
+Que nos batizados permanece a concupiscência, ou *fomes*, este santo sínodo o confessa e reconhece; mas ela, deixada para o combate, não pode prejudicar os que não consentem e resistem varonilmente pela graça de Cristo Jesus. Antes, quem tiver combatido segundo as regras será coroado.
 
 _Fomes: literalmente, a acendalha; é o nome que a teologia latina dá à inclinação ao pecado que fica depois do batismo_
 
-Esta concupiscência, a que o Apóstolo às vezes chama pecado, o santo sínodo declara que a Igreja católica nunca entendeu que se chame pecado por ser verdadeira e propriamente pecado nos renascidos, mas porque vem do pecado e inclina ao pecado. Se alguém sentir o contrário, seja anátema.
+Esta concupiscência, a que o Apóstolo às vezes chama pecado, o santo sínodo declara que a Igreja católica nunca entendeu que se chame pecado por ser verdadeira e propriamente pecado nos renascidos, mas porque vem do pecado e inclina ao pecado. Se alguém pensar o contrário, seja anátema.
 
 ---
 
@@ -4580,7 +4580,7 @@ _Depois de Adão, nem os gentios pela natureza nem os judeus pela Lei podiam lib
 
 ### Capítulo 1 — Da impotência da natureza e da Lei para justificar os homens
 
-Em primeiro lugar, o santo sínodo declara que, para entender reta e sinceramente a doutrina da justificação, é preciso que cada um reconheça e confesse o seguinte: tendo todos os homens perdido a inocência na prevaricação de Adão, tornados imundos e, como diz o Apóstolo, por natureza filhos da ira, conforme o sínodo expôs no decreto sobre o pecado original, eram de tal modo servos do pecado e estavam sob o poder do diabo e da morte, que não só os gentios, pela força da natureza, mas nem sequer os judeus, pela própria letra da Lei de Moisés, podiam libertar-se dali ou levantar-se; ainda que neles o livre-arbítrio de modo algum estivesse extinto, embora atenuado nas forças e inclinado.
+Em primeiro lugar, o santo sínodo declara que, para entender reta e genuinamente a doutrina da justificação, é preciso que cada um reconheça e confesse o seguinte: tendo todos os homens perdido a inocência na prevaricação de Adão, tornados imundos e, como diz o Apóstolo, por natureza filhos da ira, conforme o sínodo expôs no decreto sobre o pecado original, eram de tal modo servos do pecado e estavam sob o poder do diabo e da morte, que não só os gentios, pela força da natureza, mas nem sequer os judeus, pela própria letra da Lei de Moisés, podiam libertar-se dali ou levantar-se; ainda que neles o livre-arbítrio de modo algum estivesse extinto, embora atenuado nas forças e inclinado.
 
 ### Cânon 5
 
@@ -4652,7 +4652,7 @@ _Liberdade da coação: não ser forçado de fora. Liberdade da necessidade: nã
 
 ### Censura
 
-Proposição 3: declaramo-la herética, e como tal a condenamos.
+Proposição 3: a declaramos herética, e como tal a condenamos.
 
 Não pretendemos, contudo, por esta declaração e definição feita sobre as cinco proposições referidas, aprovar de modo algum as outras opiniões contidas no referido livro de Cornélio Jansênio.
 

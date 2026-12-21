@@ -156,7 +156,7 @@ Aprouve igualmente: quem disser que a graça de Deus, pela qual o homem é justi
 
 _A graça não só mostra o que se deve fazer: dá amar e poder fazê-lo_
 
-Igualmente: quem disser que a mesma graça de Deus, por Jesus Cristo nosso Senhor, nos ajuda a não pecar só porque por ela nos é revelada e aberta a inteligência dos mandamentos, para sabermos o que devemos desejar e o que devemos evitar, mas que por ela não nos é concedido também amar e poder fazer o que conhecemos que se deve fazer, seja anátema. Pois, dizendo o Apóstolo: A ciência incha, mas a caridade edifica, é muito ímpio crer que temos a graça de Cristo para aquela que incha, e não a temos para aquela que edifica, sendo uma e outra coisa dom de Deus, tanto saber o que devemos fazer como amar para o fazer, a fim de que, edificando a caridade, a ciência não possa inchar. E, assim como está escrito de Deus: Aquele que ensina ao homem a ciência, assim também está escrito: A caridade vem de Deus.
+Igualmente: quem disser que a mesma graça de Deus, por Jesus Cristo nosso Senhor, nos ajuda a não pecar só porque por ela nos é revelada e aberta a inteligência dos mandamentos, para sabermos o que devemos desejar e o que devemos evitar, mas que por ela não nos é concedido também amar e poder fazer o que conhecemos que se deve fazer, seja anátema. Pois, dizendo o Apóstolo: A ciência incha, mas a caridade edifica, é muito ímpio crer que temos a graça de Cristo para aquela que incha, e não a temos para aquela que edifica, sendo uma e outra coisa dom de Deus, tanto saber o que devemos fazer como amar para o fazer, a fim de que, enquanto a caridade edifica, a ciência não nos possa inchar. E, assim como está escrito de Deus: Aquele que ensina ao homem a ciência, assim também está escrito: A caridade vem de Deus.
 
 ### Cânon 5
 
@@ -294,7 +294,7 @@ _Nem os gentios pela força da natureza, nem os judeus pela letra da Lei podiam 
 
 ### Capítulo 1 — Da impotência da natureza e da Lei para justificar os homens
 
-Em primeiro lugar, o santo sínodo declara que, para entender reta e sinceramente a doutrina da justificação, é preciso que cada um reconheça e confesse o seguinte: tendo todos os homens perdido a inocência na prevaricação de Adão, tornados imundos e, como diz o Apóstolo, por natureza filhos da ira, conforme o sínodo expôs no decreto sobre o pecado original, eram de tal modo servos do pecado e estavam sob o poder do diabo e da morte, que não só os gentios, pela força da natureza, mas nem sequer os judeus, pela própria letra da Lei de Moisés, podiam libertar-se dali ou levantar-se; ainda que neles o livre-arbítrio de modo algum estivesse extinto, embora atenuado nas forças e inclinado.
+Em primeiro lugar, o santo sínodo declara que, para entender reta e genuinamente a doutrina da justificação, é preciso que cada um reconheça e confesse o seguinte: tendo todos os homens perdido a inocência na prevaricação de Adão, tornados imundos e, como diz o Apóstolo, por natureza filhos da ira, conforme o sínodo expôs no decreto sobre o pecado original, eram de tal modo servos do pecado e estavam sob o poder do diabo e da morte, que não só os gentios, pela força da natureza, mas nem sequer os judeus, pela própria letra da Lei de Moisés, podiam libertar-se dali ou levantar-se; ainda que neles o livre-arbítrio de modo algum estivesse extinto, embora atenuado nas forças e inclinado.
 
 ### Cânones 1 e 2
 
@@ -958,7 +958,7 @@ _A vontade é preparada pelo Senhor: Pr 8,35 na forma da Septuaginta e da antiga
 
 **7.** Se alguém afirma que pelo vigor da natureza pode pensar, como convém, algum bem que pertença à salvação da vida eterna, ou escolhê-lo, ou consentir à pregação salutar, isto é, evangélica, sem a iluminação e a inspiração do Espírito Santo, que dá a todos suavidade em consentir e crer na verdade, engana-se com espírito herético, não entendendo a voz de Deus, que diz no Evangelho: Sem mim nada podeis fazer; e aquilo do Apóstolo: Não que sejamos capazes de pensar alguma coisa por nós, como de nós mesmos; mas a nossa capacidade vem de Deus.
 
-**8.** Se alguém sustenta que uns podem chegar à graça do batismo pela misericórdia, e outros pelo livre-arbítrio, o qual é certo que está viciado em todos os que nasceram da prevaricação do primeiro homem, prova-se alheio à reta fé. Pois esse não afirma que o livre-arbítrio de todos ficou enfraquecido pelo pecado do primeiro homem, ou certamente o julga lesado de tal modo que alguns ainda possam, sem a revelação de Deus, alcançar por si mesmos o mistério da salvação eterna. Quanto isto é contrário à verdade, prova-o o próprio Senhor, que atesta que não alguns, mas ninguém pode vir a ele, senão aquele que o Pai atrair; como também diz a Pedro: Bem-aventurado és, Simão, filho de Jonas, porque não foram a carne e o sangue que te revelaram, mas o meu Pai, que está nos céus; e o Apóstolo: Ninguém pode dizer Senhor Jesus senão no Espírito Santo.
+**8.** Se alguém sustenta que uns podem chegar à graça do batismo pela misericórdia, e outros pelo livre-arbítrio, o qual é certo que está viciado em todos os que nasceram da prevaricação do primeiro homem, mostra-se alheio à reta fé. Pois esse não afirma que o livre-arbítrio de todos ficou enfraquecido pelo pecado do primeiro homem, ou certamente o julga lesado de tal modo que alguns ainda possam, sem a revelação de Deus, alcançar por si mesmos o mistério da salvação eterna. Quanto isto é contrário à verdade, prova-o o próprio Senhor, que atesta que não alguns, mas ninguém pode vir a ele, senão aquele que o Pai atrair; como também diz a Pedro: Bem-aventurado és, Simão, filho de Jonas, porque não foram a carne e o sangue que te revelaram, mas o meu Pai, que está nos céus; e o Apóstolo: Ninguém pode dizer Senhor Jesus senão no Espírito Santo.
 
 ### Cânones 12, 14, 16 e 25
 
@@ -1312,13 +1312,13 @@ Por isso, em nome de nosso Senhor Jesus Cristo, este santo sínodo, ratificando 
 
 *Autoridade: bula pontifícia. Não ensina positivamente: condena as proposições com uma censura global, que as declara heréticas, ou escandalosas, ou falsas, ou ofensivas, cada uma com a nota que lhe cabe, sem dizer qual. A doutrina católica é o contrário.*
 
-_O que se lê é a tese de Lutero, condenada: que depois do pecado o livre-arbítrio é só um nome, e que peca mortalmente quando faz o que está em si — a negação da liberdade que Trento, sessão VI, cân. 5, vai condenar com anátema_
+_O que se lê é a tese de Lutero, condenada: que depois do pecado o livre-arbítrio é só um nome, e que peca mortalmente quando faz o que está ao seu alcance — a negação da liberdade que Trento, sessão VI, cân. 5, vai condenar com anátema_
 
 ### Proposição condenada
 
 _A proposição está enunciada na forma em que foi condenada, isto é, como tese rejeitada_
 
-**36.** O livre-arbítrio, depois do pecado, é coisa só de nome; e, quando faz o que está em si, peca mortalmente.
+**36.** O livre-arbítrio, depois do pecado, é coisa só de nome; e, quando faz o que está ao seu alcance, peca mortalmente.
 
 ### Censura
 
@@ -1338,11 +1338,11 @@ _A justificação do adulto começa pela graça que o previne sem mérito algum,
 
 ### Capítulo 5 — Da necessidade da preparação para a justificação nos adultos, e de onde ela procede
 
-Declara ainda o santo sínodo que o início da própria justificação, nos adultos, se deve tomar da graça preveniente de Deus por Cristo Jesus, isto é, da sua vocação, pela qual são chamados sem que haja neles mérito algum; para que os que pelos pecados estavam afastados de Deus, pela graça dele, que os excita e ajuda, se disponham a converter-se para a sua própria justificação, assentindo e cooperando livremente com essa mesma graça; de tal modo que, tocando Deus o coração do homem pela iluminação do Espírito Santo, nem o próprio homem deixa de todo de agir, ao receber aquela inspiração, pois também a pode rejeitar, nem, contudo, sem a graça de Deus, pode mover-se pela sua livre vontade para a justiça diante dele. Por isso, quando nas sagradas Letras se diz: Convertei-vos a mim, e eu me converterei a vós, somos advertidos da nossa liberdade; quando respondemos: Converte-nos a ti, Senhor, e seremos convertidos, confessamos que somos prevenidos pela graça de Deus.
+Declara ainda o santo sínodo que o início da própria justificação, nos adultos, se deve tomar da graça preveniente de Deus por Cristo Jesus, isto é, da sua vocação, pela qual são chamados sem que haja neles mérito algum; para que os que pelos pecados estavam afastados de Deus, pela graça dele, que os excita e ajuda, se disponham a converter-se para a sua própria justificação, assentindo e cooperando livremente com essa mesma graça; de tal modo que, tocando Deus o coração do homem pela iluminação do Espírito Santo, nem o próprio homem deixa de todo de agir, ao receber aquela inspiração, pois também a pode rejeitar, nem, contudo, sem a graça de Deus, pode mover-se pela sua livre vontade para a justiça diante dele. Por isso, quando nas sagradas Letras se diz: Convertei-vos a mim, e eu me converterei a vós, somos lembrados da nossa liberdade; quando respondemos: Converte-nos a ti, Senhor, e seremos convertidos, confessamos que somos prevenidos pela graça de Deus.
 
 ### Cânones
 
-**4.** Se alguém disser que o livre-arbítrio do homem, movido e excitado por Deus, em nada coopera, assentindo a Deus que o excita e chama, para se dispor e preparar a obter a graça da justificação, e que não pode dissentir, se quiser, mas que, como coisa inanimada, nada absolutamente faz e se comporta de modo meramente passivo: seja anátema.
+**4.** Se alguém disser que o livre-arbítrio do homem, movido e excitado por Deus, em nada coopera, assentindo a Deus que o excita e chama, para se dispor e preparar para obter a graça da justificação, e que não pode dissentir, se quiser, mas que, como coisa inanimada, nada absolutamente faz e se comporta de modo meramente passivo: seja anátema.
 
 **5.** Se alguém disser que o livre-arbítrio do homem, depois do pecado de Adão, se perdeu e extinguiu, ou que é coisa só de nome, ou antes nome sem coisa, enfim uma ficção introduzida na Igreja por Satanás: seja anátema.
 
@@ -1422,7 +1422,7 @@ _Liberdade da coação: não ser forçado de fora. Liberdade da necessidade: nã
 
 ### Censura
 
-Proposição 2: declaramo-la herética, e como tal a condenamos. Proposição 3: declaramo-la herética, e como tal a condenamos. Proposição 4: declaramo-la falsa e herética, e como tal a condenamos.
+Proposição 2: a declaramos herética, e como tal a condenamos. Proposição 3: a declaramos herética, e como tal a condenamos. Proposição 4: a declaramos falsa e herética, e como tal a condenamos.
 
 Não pretendemos, contudo, por esta declaração e definição feita sobre as cinco proposições referidas, aprovar de modo algum as outras opiniões contidas no referido livro de Cornélio Jansênio.
 
@@ -1444,7 +1444,7 @@ _Os jansenistas aceitavam a condenação das cinco proposições, mas negavam qu
 
 ### Alexandre VII, *Ad sanctam beati Petri sedem*
 
-Como … alguns filhos da iniquidade não receiam afirmar, com grande escândalo dos fiéis de Cristo, que as referidas cinco proposições ou não se encontram no referido livro do mesmo Cornélio Jansênio, mas foram compostas por ficção e a bel-prazer, ou não foram condenadas no sentido que ele pretendeu,
+Como … alguns filhos da iniquidade não receiam afirmar, com grande escândalo dos fiéis de Cristo, que as referidas cinco proposições ou não se encontram no referido livro do mesmo Cornélio Jansênio, mas foram forjadas a bel-prazer, ou não foram condenadas no sentido que ele pretendeu,
 
 nós, que examinamos suficiente e atentamente tudo o que se fez nesta matéria, como quem, na qualidade de cardeal e de comissário, … esteve presente a todas aquelas reuniões em que a mesma causa foi discutida por autoridade apostólica, e com uma diligência tal que maior não se poderia desejar, querendo tirar para o futuro toda dúvida sobre o que precede, … pelo teor das presentes confirmamos, aprovamos e renovamos a constituição, declaração e definição de Inocêncio, nosso predecessor, acima inserida;
 
@@ -1510,7 +1510,7 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 **1.** No estado de natureza decaída, para o pecado mortal [formal] e para o demérito basta aquela liberdade pela qual ele foi voluntário e livre na sua causa, isto é, no pecado original e na vontade de Adão que pecava.
 
-**6.** A graça suficiente, no nosso estado, não é tanto útil quanto perniciosa, de tal modo que com razão podemos pedir: Da graça suficiente livrai-nos, Senhor.
+**6.** A graça suficiente, no nosso estado, é mais perniciosa que útil, de tal modo que com razão podemos pedir: Da graça suficiente livrai-nos, Senhor.
 
 _Graça suficiente: na linguagem das escolas, a que dá ao homem o poder de agir bem, ainda que ele não chegue a agir; os jansenistas diziam que tal graça só servia para tornar o pecador mais culpado_
 
@@ -1998,7 +1998,7 @@ _Uma só predestinação, à vida por graça, e à pena, não à culpa, por just
 
 **Cap. 1.** Deus todo-poderoso criou o homem reto, sem pecado, com livre-arbítrio, e colocou-o no paraíso, e quis que ele permanecesse na santidade da justiça. O homem, usando mal o livre-arbítrio, pecou e caiu, e tornou-se massa de perdição de todo o gênero humano. Mas Deus, bom e justo, escolheu dessa mesma massa de perdição, segundo a sua presciência, aqueles que pela graça predestinou para a vida, e para eles predestinou a vida eterna; quanto aos outros, que pelo juízo da justiça deixou na massa de perdição, soube de antemão que haviam de perecer, mas não os predestinou a perecer; predestinou-lhes, porém, a pena eterna, porque é justo. E por isso falamos de uma só predestinação de Deus, que diz respeito ou ao dom da graça ou à retribuição da justiça.
 
-**Cap. 2.** A liberdade do arbítrio, perdemo-la no primeiro homem, e recuperamo-la por Cristo, nosso Senhor. E temos livre-arbítrio para o bem, prevenido e ajudado pela graça; e temos livre-arbítrio para o mal, abandonado pela graça. Temos, porém, arbítrio livre porque libertado pela graça, e pela graça curado da corrupção.
+**Cap. 2.** A liberdade do arbítrio, nós a perdemos no primeiro homem e a recuperamos por Cristo, nosso Senhor. E temos livre-arbítrio para o bem, prevenido e ajudado pela graça; e temos livre-arbítrio para o mal, abandonado pela graça. Temos, porém, arbítrio livre porque libertado pela graça, e pela graça curado da corrupção.
 
 **Cap. 3.** Deus todo-poderoso quer que todos os homens, sem exceção, se salvem, ainda que nem todos se salvem. Que alguns se salvem é dom daquele que salva; que alguns se percam é merecimento dos que se perdem.
 
@@ -2020,7 +2020,7 @@ _Deus prevê o mal e não o predestina, e dos que se perdem só a pena é predes
 >
 > **Por que não.** Falha o critério 2.4, por não ter confirmação romana certa. No cân. 4 contradiz Quiercy e chama inúteis e nocivos os seus quatro capítulos, o que pediria uma explicação longa; e os cân. 1 e 4 são polêmica datada. Se o editor quiser encurtar, o recorte natural são os cân. 2–3 e 6.
 
-**Cân. 2.** Mantemos fielmente que Deus conhece de antemão, e conheceu desde a eternidade, tanto os bens que os bons haviam de fazer como os males que os maus hão de praticar, porque temos a voz da Escritura que diz: Deus eterno, que conheces as coisas escondidas, que sabes todas as coisas antes que aconteçam. E aprouve-nos manter que ele soube de antemão, absolutamente, que os bons haviam de ser bons pela sua graça, e que pela mesma graça haviam de receber os prêmios eternos; e que soube de antemão que os maus haviam de ser maus pela própria malícia, e que pela sua justiça haviam de ser condenados ao castigo eterno; de modo que, segundo o salmista, porque o poder é de Deus, e do Senhor é a misericórdia, ele retribua a cada um segundo as suas obras; e como está na doutrina do Apóstolo: Aos que, pela perseverança na boa obra, buscam a glória, a honra e a incorrupção, a vida eterna; mas aos que são de contenda e não se rendem à verdade, mas dão crédito à iniquidade, ira e indignação; tribulação e angústia sobre toda alma de homem que pratica o mal. No mesmo sentido, diz ele noutro lugar: Na revelação de nosso Senhor Jesus Cristo, do céu, com os anjos do seu poder, em fogo de chama, tomando vingança dos que não conheceram a Deus e dos que não obedecem ao evangelho de nosso Senhor Jesus Cristo, os quais sofrerão penas eternas na perdição … quando vier para ser glorificado nos seus santos e para se mostrar admirável em todos os que creram.
+**Cân. 2.** Mantemos fielmente que Deus conhece de antemão, e conheceu desde a eternidade, tanto os bens que os bons haviam de fazer como os males que os maus hão de praticar, porque temos a voz da Escritura que diz: Deus eterno, que conheces as coisas escondidas, que sabes todas as coisas antes que aconteçam. E apraz-nos manter que ele soube de antemão, absolutamente, que os bons haviam de ser bons pela sua graça, e que pela mesma graça haviam de receber os prêmios eternos; e que soube de antemão que os maus haviam de ser maus pela própria malícia, e que pela sua justiça haviam de ser condenados ao castigo eterno; de modo que, segundo o salmista, porque o poder é de Deus, e do Senhor é a misericórdia, ele retribua a cada um segundo as suas obras; e como está na doutrina do Apóstolo: Aos que, pela perseverança na boa obra, buscam a glória, a honra e a incorrupção, a vida eterna; mas aos que são de contenda e não se rendem à verdade, mas dão crédito à iniquidade, ira e indignação; tribulação e angústia sobre toda alma de homem que pratica o mal. No mesmo sentido, diz ele noutro lugar: Na revelação de nosso Senhor Jesus Cristo, do céu, com os anjos do seu poder, em fogo de chama, tomando vingança dos que não conheceram a Deus e dos que não obedecem ao evangelho de nosso Senhor Jesus Cristo, os quais sofrerão penas eternas na perdição … quando vier para ser glorificado nos seus santos e para se mostrar admirável em todos os que creram.
 
 E cremos que a presciência de Deus não impôs absolutamente a nenhum mau a necessidade de não poder ser outra coisa; mas o que ele havia de ser pela sua própria vontade, Deus, que conhece todas as coisas antes que aconteçam, soube-o de antemão pela sua majestade onipotente e imutável. E não cremos que alguém seja condenado por um prejulgamento de Deus, mas pelo mérito da própria iniquidade; nem que os maus pereçam por não terem podido ser bons, mas porque não quiseram ser bons, e por seu vício permaneceram na massa da condenação, pelo mérito original ou também pelo atual.
 
@@ -2028,7 +2028,7 @@ E cremos que a presciência de Deus não impôs absolutamente a nenhum mau a nec
 
 Quanto à pena que se segue ao seu mau mérito, Deus, que tudo prevê, soube-a de antemão e predestinou-a, porque é justo, e porque nele há, como diz santo Agostinho, acerca de absolutamente todas as coisas, uma sentença tão fixa como certa é a sua presciência. A isto se aplica o dito do Sábio: Estão preparados juízos para os zombadores, e martelos que ferem os corpos dos insensatos. Desta imobilidade da presciência e da predestinação de Deus, pela qual as coisas futuras já estão feitas diante dele, entende-se bem também o dito do Eclesiastes: Conheci que todas as obras que Deus fez permanecem para sempre. Não podemos acrescentar nem tirar nada ao que Deus fez, para que seja temido. Mas que alguns tenham sido predestinados ao mal pelo poder divino, isto é, de modo que não possam ser outra coisa, não só não o cremos, mas, se há quem queira crer tamanho mal, com toda a detestação, como o sínodo de Orange, pronunciamos contra eles o anátema.
 
-**Cân. 4.** Igualmente, acerca da redenção pelo sangue de Cristo: por causa do erro excessivo que surgiu nesta matéria, a ponto de alguns, como os seus escritos mostram, definirem que ele foi derramado também por aqueles ímpios que, desde o princípio do mundo até a paixão do Senhor, morreram na sua impiedade e foram punidos com a condenação eterna, contra aquela palavra profética: Serei a tua morte, ó morte; serei a tua mordedura, ó inferno — apraz-nos que se mantenha e ensine, simples e fielmente, segundo a verdade evangélica e apostólica, que este preço foi dado por aqueles de quem o próprio Senhor nosso diz: Assim como Moisés levantou a serpente no deserto, assim é preciso que seja levantado o Filho do homem, para que todo aquele que nele crê não pereça, mas tenha a vida eterna. Pois Deus amou tanto o mundo, que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna; e o Apóstolo: Cristo, diz ele, foi oferecido uma só vez para tirar os pecados de muitos. Quanto aos capítulos — [os quatro que o concílio dos nossos irmãos aceitou com pouca prudência, pela sua inutilidade ou até nocividade, e pelo erro contrário à verdade; e também outros] — concluídos muito ineptamente em dezenove silogismos, que, por mais que se gabem, não se apoiam em saber secular algum, e nos quais se descobre antes uma invenção do diabo do que um argumento de fé, nós os afastamos inteiramente dos ouvidos piedosos dos fiéis; e, para que tais coisas e outras semelhantes sejam evitadas em tudo, proibimo-las pela autoridade do Espírito Santo; e julgamos que os introdutores de novidades devem ser corrigidos, para não terem de ser feridos com mais rigor.
+**Cân. 4.** Igualmente, acerca da redenção pelo sangue de Cristo: por causa do grave erro que surgiu nesta matéria, a ponto de alguns, como os seus escritos mostram, definirem que ele foi derramado também por aqueles ímpios que, desde o princípio do mundo até a paixão do Senhor, morreram na sua impiedade e foram punidos com a condenação eterna, contra aquela palavra profética: Serei a tua morte, ó morte; serei a tua mordedura, ó inferno — apraz-nos que se mantenha e ensine, simples e fielmente, segundo a verdade evangélica e apostólica, que este preço foi dado por aqueles de quem o próprio Senhor nosso diz: Assim como Moisés levantou a serpente no deserto, assim é preciso que seja levantado o Filho do homem, para que todo aquele que nele crê não pereça, mas tenha a vida eterna. Pois Deus amou tanto o mundo, que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna; e o Apóstolo: Cristo, diz ele, foi oferecido uma só vez para tirar os pecados de muitos. Quanto aos capítulos — [os quatro que o concílio dos nossos irmãos aceitou com pouca prudência, pela sua inutilidade ou até nocividade, e pelo erro contrário à verdade; e também outros] — concluídos muito ineptamente em dezenove silogismos, que, por mais que se gabem, não se apoiam em saber secular algum, e nos quais se descobre antes uma invenção do diabo do que um argumento de fé, nós os afastamos inteiramente dos ouvidos piedosos dos fiéis; e, para que tais coisas e outras semelhantes sejam evitadas em tudo, proibimo-las pela autoridade do Espírito Santo; e julgamos que os introdutores de novidades devem ser corrigidos, para não terem de ser feridos com mais rigor.
 
 _Os quatro capítulos são os de Quiercy, reproduzidos acima; os dezenove silogismos, o tratado de João Escoto Erígena_
 
@@ -2084,7 +2084,7 @@ _A proposição está enunciada na forma em que é condenada, isto é, como tese
 
 ### Censura
 
-Proposição 5: declaramo-la falsa, temerária, escandalosa e, entendida no sentido de que Cristo morreu somente pela salvação dos predestinados, ímpia, blasfema, afrontosa, derrogatória da piedade divina e herética; e como tal a condenamos.
+Proposição 5: a declaramos falsa, temerária, escandalosa e, entendida no sentido de que Cristo morreu somente pela salvação dos predestinados, ímpia, blasfema, afrontosa, derrogatória da piedade divina e herética; e como tal a condenamos.
 
 Não pretendemos, contudo, por esta declaração e definição feita sobre as cinco proposições referidas, aprovar de modo algum as outras opiniões contidas no referido livro de Cornélio Jansênio.
 
@@ -2736,7 +2736,7 @@ Quando o Apóstolo diz que o homem é justificado pela fé e gratuitamente, esta
 
 ### Capítulo 9 — Contra a vã confiança dos hereges
 
-Mas, ainda que seja necessário crer que os pecados não são perdoados, nem nunca o foram, senão gratuitamente, pela misericórdia divina, por causa de Cristo, não se deve dizer, contudo, que são perdoados ou foram perdoados os pecados de quem ostenta a confiança e a certeza da remissão dos seus pecados e só nela descansa; pois esta confiança vã e alheia a toda piedade pode existir entre os hereges e os cismáticos, e até existe no nosso tempo, e é pregada com grande combate contra a Igreja católica.
+Mas, ainda que seja necessário crer que os pecados não são perdoados, nem nunca o foram, senão gratuitamente, pela misericórdia divina, por causa de Cristo, não se deve dizer, contudo, que são perdoados ou foram perdoados os pecados de quem ostenta a confiança e a certeza da remissão dos seus pecados e só nela descansa; pois esta confiança vã e alheia a toda piedade pode existir entre os hereges e os cismáticos, e até existe no nosso tempo, e é pregada com grande veemência contra a Igreja católica.
 
 Mas também não se deve afirmar que os que estão verdadeiramente justificados devem ter por assente dentro de si, sem dúvida alguma, que estão justificados, e que ninguém é absolvido dos pecados e justificado senão quem crê com certeza que está absolvido e justificado, e que só por esta fé se realizam a absolvição e a justificação, como se quem não crê isto duvidasse das promessas de Deus e da eficácia da morte e da ressurreição de Cristo. Pois, assim como nenhum homem piedoso deve duvidar da misericórdia de Deus, do mérito de Cristo e da virtude e eficácia dos sacramentos, assim também qualquer um, quando olha para si mesmo e para a sua própria fraqueza e indisposição, pode temer e recear acerca da sua graça, porque ninguém pode saber, com certeza de fé em que não caiba erro, que alcançou a graça de Deus.
 
@@ -3708,7 +3708,7 @@ _Deus não manda coisas impossíveis, mas, ao mandar, adverte que façamos o que
 
 _Deus não manda coisas impossíveis_
 
-É verdade, porém, o que ele diz: que Deus, tão bom quanto justo, fez o homem tal que era capaz de estar livre do mal do pecado, se tivesse querido. Quem não sabe, com efeito, que o homem foi feito são e sem culpa, e constituído com livre-arbítrio e com livre poder para viver justamente? Mas agora trata-se daquele que os ladrões deixaram meio morto no caminho, e que, ferido e traspassado de graves feridas, não pode subir ao cume da justiça como pôde descer dele; e que, mesmo se já está na estalagem, ainda está sendo curado. Deus, portanto, não manda coisas impossíveis; mas, ao mandar, adverte-te que faças o que podes e peças o que não podes. Vejamos agora de onde pode e de onde não pode. Ele diz: Não depende da vontade o que a natureza pode. Eu digo: Se é a natureza que pode, então, é certo, o homem não é justo pela vontade; mas pelo remédio poderá o que, pelo vício, não pode.
+É verdade, porém, o que ele diz: que Deus, tão bom quanto justo, fez o homem tal que era capaz de estar livre do mal do pecado, se tivesse querido. Quem não sabe, com efeito, que o homem foi feito são e sem culpa, e constituído com livre-arbítrio e com livre poder para viver justamente? Mas agora trata-se daquele que os ladrões deixaram meio morto no caminho, e que, ferido e traspassado de graves feridas, não pode subir ao cume da justiça como pôde descer dele; e que, mesmo se já está na estalagem, ainda está sendo curado. Deus, portanto, não manda coisas impossíveis; mas, ao mandar, exorta-te a que faças o que podes e peças o que não podes. Vejamos agora de onde pode e de onde não pode. Ele diz: Não depende da vontade o que a natureza pode. Eu digo: Se é a natureza que pode, então, é certo, o homem não é justo pela vontade; mas pelo remédio poderá o que, pelo vício, não pode.
 
 ### Capítulo 26, n. 29
 
@@ -3734,7 +3734,7 @@ _Ninguém, nem os santos, vive sem pecado: quando confessam que têm pecado e pe
 
 _Se dissermos que não temos pecado: não é modéstia, é verdade_
 
-Aprouve igualmente: quem julgar que aquilo que diz o santo apóstolo João — Se dissermos que não temos pecado, enganamo-nos a nós mesmos, e a verdade não está em nós — se deve entender de modo a dizer que é por humildade que convém dizer que temos pecado, e não porque assim seja de verdade, seja anátema. Pois o Apóstolo continua e acrescenta: Mas, se confessarmos os nossos pecados, fiel e justo é aquele que nos perdoa os pecados e nos purifica de toda iniquidade. Aqui se vê bastante que isto se diz não só com humildade, mas também com verdade. Pois o Apóstolo poderia ter dito: Se dissermos que não temos pecado, exaltamo-nos a nós mesmos, e a humildade não está em nós. Mas, ao dizer: Iludimo-nos a nós mesmos, e a verdade não está em nós, mostra bastante que quem disser que não tem pecado não fala a verdade, mas a falsidade.
+Aprouve igualmente: quem julgar que aquilo que diz o santo apóstolo João — Se dissermos que não temos pecado, enganamo-nos a nós mesmos, e a verdade não está em nós — se deve entender de modo a dizer que é por humildade que convém dizer que temos pecado, e não porque assim seja de verdade, seja anátema. Pois o Apóstolo continua e acrescenta: Mas, se confessarmos os nossos pecados, fiel e justo é aquele que nos perdoa os pecados e nos purifica de toda iniquidade. Aqui se vê bem que isto se diz não só com humildade, mas também com verdade. Pois o Apóstolo poderia ter dito: Se dissermos que não temos pecado, exaltamo-nos a nós mesmos, e a humildade não está em nós. Mas, ao dizer: Iludimo-nos a nós mesmos, e a verdade não está em nós, mostra bem que quem disser que não tem pecado não fala a verdade, mas a falsidade.
 
 ### Cânon 7
 
@@ -3894,7 +3894,7 @@ Assim, pois, justificados e feitos amigos de Deus e da sua casa, caminhando de v
 
 _Guardar os mandamentos: possível e necessário_
 
-Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, adverte-te que faças o que podes e peças o que não podes, e ajuda para que possas; ele, cujos mandamentos não são pesados, cujo jugo é suave e o fardo leve. Pois os que são filhos de Deus amam a Cristo; e os que o amam, como ele mesmo atesta, guardam as suas palavras; o que, com o auxílio divino, certamente podem cumprir.
+Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, exorta-te a que faças o que podes e peças o que não podes, e ajuda para que possas; ele, cujos mandamentos não são pesados, cujo jugo é suave e o fardo leve. Pois os que são filhos de Deus amam a Cristo; e os que o amam, como ele mesmo atesta, guardam as suas palavras; o que, com o auxílio divino, certamente podem cumprir.
 
 Com efeito, ainda que nesta vida mortal, por mais santos e justos que sejam, caiam às vezes ao menos em pecados leves e quotidianos, a que também se chama veniais, nem por isso deixam de ser justos. Pois é dos justos aquela palavra, humilde e verdadeira: Perdoa-nos as nossas dívidas. Daqui se segue que os próprios justos devem sentir-se tanto mais obrigados a andar no caminho da justiça, quanto, libertos já do pecado e feitos servos de Deus, vivendo com sobriedade, justiça e piedade, podem progredir por Cristo Jesus, por quem tiveram acesso a esta graça. Pois Deus não abandona os que uma vez justificou pela sua graça, se não for primeiro abandonado por eles.
 
@@ -3914,7 +3914,7 @@ Daqui se vê que se opõem à doutrina da religião ortodoxa os que dizem que o 
 
 **23.** Se alguém disser que o homem, uma vez justificado, já não pode pecar nem perder a graça, e que por isso quem cai e peca nunca foi verdadeiramente justificado; ou, ao contrário, que pode evitar na vida inteira todos os pecados, mesmo os veniais, a não ser por privilégio especial de Deus, como a Igreja sustenta a respeito da bem-aventurada Virgem: seja anátema.
 
-**24.** Se alguém disser que a justiça recebida não se conserva nem também se aumenta diante de Deus pelas boas obras, mas que as obras são somente frutos e sinais da justificação alcançada, e não também causa de a aumentar: seja anátema.
+**24.** Se alguém disser que a justiça recebida não se conserva nem se aumenta diante de Deus pelas boas obras, mas que as obras são somente frutos e sinais da justificação alcançada, e não também causa de a aumentar: seja anátema.
 
 **25.** Se alguém disser que o justo, em qualquer obra boa, peca ao menos venialmente, ou, o que é mais intolerável, mortalmente, e que por isso merece as penas eternas, e só não é condenado porque Deus não lhe imputa essas obras para a condenação: seja anátema.
 
@@ -4030,7 +4030,7 @@ _A proposição está enunciada na forma em que é condenada, isto é, como tese
 
 ### Censura
 
-Proposição 1: declaramo-la temerária, ímpia, blasfema, condenada com anátema e herética; e como tal a condenamos.
+Proposição 1: a declaramos temerária, ímpia, blasfema, condenada com anátema e herética; e como tal a condenamos.
 
 Não pretendemos, contudo, por esta declaração e definição feita sobre as cinco proposições referidas, aprovar de modo algum as outras opiniões contidas no referido livro de Cornélio Jansênio.
 
@@ -4090,7 +4090,7 @@ _As tentações podem ser vencidas e os pecados evitados, porque com os mandamen
 
 De onde nasce, afinal, esta divisão interior do homem? Ele começa a sua história de pecado quando deixa de reconhecer o Senhor como seu Criador e quer ser ele só a decidir o que é bom e o que é mau, feito plenamente senhor de si, sem dever nada a ninguém. Sereis como Deus, conhecedores do bem e do mal: esta é a primeira tentação, a que fazem eco todas as outras tentações, às quais o homem, por causa das feridas da queda original, se inclina mais facilmente a ceder.
 
-As tentações, porém, podem ser vencidas, e os pecados evitados, porque com os mandamentos o Senhor nos dá a capacidade de cumprir a lei: Os olhos do Senhor estão sobre os que o temem, e ele conhece toda obra do homem. A ninguém mandou agir impiamente, e a ninguém deu licença para pecar. A observância da lei de Deus, em certas situações, pode tornar-se árdua, e até dificílima; nunca, porém, impossível. É esta a doutrina constante da tradição da Igreja, assim expressa pelo concílio de Trento: Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, adverte-te que faças o que podes e peças o que não podes, e ajuda para que possas; pois os mandamentos de Deus não são pesados, e o seu jugo é suave e o fardo leve.
+As tentações, porém, podem ser vencidas, e os pecados evitados, porque com os mandamentos o Senhor nos dá a capacidade de cumprir a lei: Os olhos do Senhor estão sobre os que o temem, e ele conhece toda obra do homem. A ninguém mandou agir impiamente, e a ninguém deu licença para pecar. A observância da lei de Deus, em certas situações, pode tornar-se árdua, e até dificílima; nunca, porém, impossível. É esta a doutrina constante da tradição da Igreja, assim expressa pelo concílio de Trento: Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, exorta-te a que faças o que podes e peças o que não podes, e ajuda para que possas; pois os mandamentos de Deus não são pesados, e o seu jugo é suave e o fardo leve.
 
 **103.** Ao homem está sempre aberto o caminho espiritual da esperança, com a ajuda da graça divina e a colaboração da liberdade humana.
 
@@ -4332,7 +4332,7 @@ Assim, pois, aos homens justificados, quer tenham conservado sempre a graça rec
 
 Pois, visto que o próprio Cristo Jesus, como a cabeça nos membros e como a videira nos ramos, infunde continuamente nos justificados uma força que sempre precede, acompanha e segue as suas boas obras, e sem a qual elas de modo algum poderiam ser agradáveis a Deus e meritórias, deve crer-se que nada mais falta aos justificados para que se considere que, com essas obras feitas em Deus, satisfizeram plenamente à lei divina segundo o estado desta vida e mereceram verdadeiramente a vida eterna, que hão de alcançar também a seu tempo, se contudo morrerem em graça; pois Cristo, nosso Salvador, diz: Se alguém beber da água que eu lhe darei, não terá sede para sempre, mas ela se tornará nele uma fonte de água que jorra para a vida eterna.
 
-Assim, nem se estabelece a nossa própria justiça como nossa própria, vinda de nós, nem se ignora ou se repudia a justiça de Deus; porque a justiça que se diz nossa, porque por ela, inerente em nós, somos justificados, essa mesma é de Deus, porque é infundida em nós por Deus pelo mérito de Cristo.
+Assim, nem se estabelece a nossa própria justiça como nossa própria, vinda de nós, nem se ignora ou se repudia a justiça de Deus; porque a justiça que se diz nossa, porque por ela, inerente a nós, somos justificados, essa mesma é de Deus, porque é infundida em nós por Deus pelo mérito de Cristo.
 
 Nem se deve omitir isto: ainda que nas sagradas Letras se atribua tanto às boas obras que Cristo promete que quem der um copo de água fresca a um dos seus pequeninos não ficará sem a sua recompensa, e o Apóstolo atesta que o que há de momentâneo e leve na nossa tribulação presente produz em nós, acima de toda medida e em grau sublime, um peso eterno de glória, longe esteja, contudo, que o cristão confie ou se glorie em si mesmo, e não no Senhor, cuja bondade para com todos os homens é tanta, que quer que sejam méritos deles os que são dons seus.
 
@@ -4350,7 +4350,7 @@ Depois desta doutrina católica da justificação — e quem não a receber fiel
 
 **32.** Se alguém disser que as boas obras do homem justificado são dons de Deus de tal modo que não sejam também méritos do próprio justificado; ou que o justificado, pelas boas obras que faz pela graça de Deus e pelo mérito de Jesus Cristo, de quem é membro vivo, não merece verdadeiramente o aumento da graça, a vida eterna e, se contudo morrer em graça, a consecução da mesma vida eterna, e também o aumento da glória: seja anátema.
 
-**33.** Se alguém disser que por esta doutrina católica da justificação, expressa pelo santo sínodo no presente decreto, se tira em alguma parte à glória de Deus ou aos méritos de Jesus Cristo, nosso Senhor, e não antes que por ela se torna mais clara a verdade da nossa fé e, enfim, a glória de Deus e de Cristo Jesus: seja anátema.
+**33.** Se alguém disser que por esta doutrina católica da justificação, expressa pelo santo sínodo no presente decreto, se tira em alguma parte da glória de Deus ou dos méritos de Jesus Cristo, nosso Senhor, e não antes que por ela se torna mais clara a verdade da nossa fé e, enfim, a glória de Deus e de Cristo Jesus: seja anátema.
 
 ---
 

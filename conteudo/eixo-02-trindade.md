@@ -2652,7 +2652,7 @@ Não menos se hão de censurar os que julgam que o Filho é coisa feita, e que p
 
 E para que haveria eu de discorrer mais longamente sobre isto convosco, homens portadores do Espírito, que conheceis bem os absurdos que nascem de dizer que o Filho é coisa feita? Parece-me que os chefes desta opinião não lhes deram atenção, e que por isso se desviaram inteiramente da verdade, entendendo de modo diverso do que quer a divina e profética Escritura aquela palavra: O Senhor me criou princípio dos seus caminhos. Pois não é um só, como sabeis, o significado de criou. Criou, aqui, deve entender-se como pôs à frente das obras que por ele vieram a existir — e vieram a existir por meio do próprio Filho. Mas criou não se diria aqui no sentido de fez; pois criar difere de fazer. Não é ele mesmo o teu pai, que te adquiriu, e te fez, e te criou?, diz Moisés no grande cântico do Deuteronômio.
 
-A esses alguém poderia dizer: Ó homens temerários, então é coisa feita o primogênito de toda criatura, aquele que foi gerado do seio antes da estrela da manhã, aquele que disse, como Sabedoria: Antes de todas as colinas me gera? E em muitos lugares dos divinos oráculos se achará dito que o Filho foi gerado, mas em nenhum que veio a existir. Com isto ficam manifestamente convencidos de ter ideias falsas sobre a geração do Senhor os que ousam chamar feitura à sua geração divina e inefável.
+A esses alguém poderia dizer: Ó homens temerários, então é coisa feita o primogênito de toda criatura, aquele que foi gerado do seio antes da estrela da manhã, aquele que disse, como Sabedoria: Antes de todas as colinas me gera? E em muitos lugares dos divinos oráculos se achará dito que o Filho foi gerado, mas em nenhum que veio a existir. Com isto fica manifestamente provado que têm ideias falsas sobre a geração do Senhor os que ousam chamar de feitura a sua geração divina e inefável.
 
 ### Conclusão
 
@@ -4160,7 +4160,7 @@ Não menos se hão de censurar os que julgam que o Filho é coisa feita, e que p
 
 E para que haveria eu de discorrer mais longamente sobre isto convosco, homens portadores do Espírito, que conheceis bem os absurdos que nascem de dizer que o Filho é coisa feita? Parece-me que os chefes desta opinião não lhes deram atenção, e que por isso se desviaram inteiramente da verdade, entendendo de modo diverso do que quer a divina e profética Escritura aquela palavra: O Senhor me criou princípio dos seus caminhos. Pois não é um só, como sabeis, o significado de criou. Criou, aqui, deve entender-se como pôs à frente das obras que por ele vieram a existir — e vieram a existir por meio do próprio Filho. Mas criou não se diria aqui no sentido de fez; pois criar difere de fazer. Não é ele mesmo o teu pai, que te adquiriu, e te fez, e te criou?, diz Moisés no grande cântico do Deuteronômio.
 
-A esses alguém poderia dizer: Ó homens temerários, então é coisa feita o primogênito de toda criatura, aquele que foi gerado do seio antes da estrela da manhã, aquele que disse, como Sabedoria: Antes de todas as colinas me gera? E em muitos lugares dos divinos oráculos se achará dito que o Filho foi gerado, mas em nenhum que veio a existir. Com isto ficam manifestamente convencidos de ter ideias falsas sobre a geração do Senhor os que ousam chamar feitura à sua geração divina e inefável.
+A esses alguém poderia dizer: Ó homens temerários, então é coisa feita o primogênito de toda criatura, aquele que foi gerado do seio antes da estrela da manhã, aquele que disse, como Sabedoria: Antes de todas as colinas me gera? E em muitos lugares dos divinos oráculos se achará dito que o Filho foi gerado, mas em nenhum que veio a existir. Com isto fica manifestamente provado que têm ideias falsas sobre a geração do Senhor os que ousam chamar de feitura a sua geração divina e inefável.
 
 ### Conclusão
 
@@ -4376,7 +4376,7 @@ Assim, pois, como chamamos propriamente ao Verbo único de Deus pelo nome de sab
 
 _O primeiro texto que, em vez de professar a fé, a expõe: enuncia cada atributo três vezes, uma por pessoa, e conclui de cada vez que não são três, mas um_
 
-**1.** Todo aquele que quiser salvar-se, é necessário antes de tudo que sustente a fé católica;
+**1.** Todo aquele que quiser salvar-se precisa, antes de tudo, sustentar a fé católica;
 
 **2.** e quem não a conservar íntegra e inviolada, sem dúvida perecerá para sempre.
 
@@ -4430,19 +4430,19 @@ _O primeiro texto que, em vez de professar a fé, a expõe: enuncia cada atribut
 
 **27.** de modo que em tudo, como já acima se disse, se há de venerar a unidade na Trindade e a Trindade na unidade.
 
-**28.** Quem quiser, portanto, salvar-se, assim sinta a respeito da Trindade.
+**28.** Quem quiser, portanto, salvar-se, assim pense a respeito da Trindade.
 
 **29.** Mas é necessário para a salvação eterna que creia também fielmente na encarnação de nosso Senhor Jesus Cristo.
 
 **30.** É, pois, fé reta que creiamos e confessemos que nosso Senhor Jesus Cristo, Filho de Deus, é Deus e homem.
 
-**31.** É Deus, gerado da substância do Pai antes dos séculos; e é homem, nascido da substância da mãe no século.
+**31.** É Deus, gerado da substância do Pai antes dos séculos; e é homem, nascido da substância da mãe no tempo.
 
 **32.** Deus perfeito, homem perfeito, subsistindo de alma racional e de carne humana.
 
 **33.** Igual ao Pai segundo a divindade, menor que o Pai segundo a humanidade.
 
-**34.** O qual, ainda que seja Deus e homem, não são contudo dois, mas um só Cristo;
+**34.** E, ainda que seja Deus e homem, não são contudo dois, mas um só Cristo;
 
 **35.** um só, porém, não pela conversão da divindade em carne, mas pela assunção da humanidade em Deus;
 
@@ -4450,7 +4450,7 @@ _O primeiro texto que, em vez de professar a fé, a expõe: enuncia cada atribut
 
 **37.** Pois, assim como a alma racional e a carne são um só homem, assim Deus e homem são um só Cristo.
 
-**38.** O qual padeceu pela nossa salvação, desceu aos infernos, ao terceiro dia ressuscitou dos mortos,
+**38.** Padeceu pela nossa salvação, desceu aos infernos, ao terceiro dia ressuscitou dos mortos,
 
 **39.** subiu aos céus, está sentado à direita do Pai, donde há de vir julgar os vivos e os mortos;
 
@@ -4832,7 +4832,7 @@ Seja manifesto a todos os fiéis que eu, Durando de Huesca, … e todos os nosso
 
 Que o Pai e o Filho e o Espírito Santo são três pessoas, um só Deus, e que toda a Trindade é coessencial, consubstancial, coeterna e todo-poderosa, e que cada uma das pessoas na Trindade é Deus pleno, como se contém no «Creio em Deus», no «Creio em um só Deus» e no «Quicumque vult».
 
-E cremos de coração e confessamos de boca que o Pai, o Filho e o Espírito Santo, o um só Deus de quem falamos, é o criador, o fazedor, o governador e o ordenador de todas as coisas corporais e espirituais, visíveis e invisíveis.
+E cremos de coração e confessamos de boca que o Pai, o Filho e o Espírito Santo, um só Deus, de quem falamos, é o criador, o fazedor, o governador e o ordenador de todas as coisas corporais e espirituais, visíveis e invisíveis.
 
 Cremos que é um só e o mesmo o autor do Novo e do Antigo Testamento, Deus, que, permanecendo na Trindade, como se disse, criou do nada todas as coisas; e que João Batista foi por ele enviado, santo e justo, e cheio do Espírito Santo no seio de sua mãe.
 
@@ -4848,7 +4848,7 @@ _Contra Joaquim de Fiore, o concílio define que a essência divina não é uma 
 
 Reprovamos, portanto, e condenamos o livro ou tratado que o abade Joaquim publicou contra o mestre Pedro Lombardo, acerca da unidade ou essência da Trindade, chamando-o herético e insensato por ter dito, no seu livro das Sentenças, que uma certa realidade suprema é o Pai e o Filho e o Espírito Santo, e que ela não gera, nem é gerada, nem procede; donde conclui Joaquim que ele atribuía a Deus não tanto uma trindade quanto uma quaternidade, isto é, três pessoas e aquela essência comum como quarta.
 
-Nós, porém, com a aprovação do sagrado e universal concílio, cremos e confessamos com Pedro Lombardo que uma certa realidade suprema, incompreensível e inefável, é verdadeiramente o Pai e o Filho e o Espírito Santo — as três pessoas juntamente e cada uma delas separadamente. E por isso em Deus há somente trindade, e não quaternidade, porque cada uma das três pessoas é aquela realidade, isto é, a substância, essência ou natureza divina, a qual só ela é princípio de todas as coisas, e fora da qual nada mais se pode encontrar.
+Nós, porém, com a aprovação do sagrado e universal concílio, cremos e confessamos com Pedro Lombardo que uma certa realidade suprema, incompreensível e inefável, é verdadeiramente o Pai e o Filho e o Espírito Santo — as três pessoas juntamente e cada uma delas separadamente. E por isso em Deus há somente trindade, e não quaternidade, porque cada uma das três pessoas é aquela realidade, isto é, a substância, essência ou natureza divina, a qual é, só ela, princípio de todas as coisas, e fora da qual nada mais se pode encontrar.
 
 E aquela realidade não gera, nem é gerada, nem procede; mas é o Pai que gera, e o Filho que é gerado, e o Espírito Santo que procede — de modo que haja distinção nas pessoas e unidade na natureza.
 
@@ -4940,7 +4940,7 @@ Julgamos que se devem notar de modo especial duas coisas que, a respeito do augu
 
 A primeira: depois de ter começado por afirmar, como convém, que Deus permanece uno e simplicíssimo no seu Ser, ao acrescentar logo que o mesmo Deus *se distingue* em três pessoas, afasta-se erradamente da fórmula comum e aprovada nos ensinamentos da doutrina cristã, segundo a qual se diz que Deus é uno em três pessoas distintas, e não distinto em três pessoas. Com a troca dessa fórmula insinua-se, pela força das palavras, o perigo de erro de se julgar a essência divina distinta nas pessoas, quando a fé católica a confessa una nas pessoas distintas, de modo a professá-la ao mesmo tempo totalmente indistinta em si.
 
-A segunda: o que ensina das mesmas três pessoas divinas, que falando com maior exatidão se exprimem ou se chamam, segundo as suas propriedades pessoais e incomunicáveis, Pai, Verbo e Espírito Santo; como se fosse menos própria e exata a denominação de Filho, consagrada em tantos lugares da Escritura, pela própria voz do Pai descida do céu e da nuvem, pela fórmula do batismo prescrita por Cristo, e pela insigne confissão pela qual o bem-aventurado Pedro foi proclamado pelo próprio Cristo; e como se não se devesse antes conservar o que, instruído por Agostinho, o mestre angélico por sua vez ensinou, que «o nome de Verbo implica a mesma propriedade que o nome de Filho», dizendo Agostinho: «Diz-se Verbo, porque é Filho».
+A segunda: o que ensina das mesmas três pessoas divinas, que falando com maior exatidão se exprimem ou se chamam, segundo as suas propriedades pessoais e incomunicáveis, Pai, Verbo e Espírito Santo; como se fosse menos própria e exata a denominação de Filho, consagrada em tantos lugares da Escritura, pela própria voz do Pai descida do céu e da nuvem, pela fórmula do batismo prescrita por Cristo, e pela insigne confissão pela qual Pedro foi proclamado bem-aventurado pelo próprio Cristo; e como se não se devesse antes conservar o que, instruído por Agostinho, o mestre angélico por sua vez ensinou, que «o nome de Verbo implica a mesma propriedade que o nome de Filho», dizendo Agostinho: «Diz-se Verbo, porque é Filho».
 
 ---
 
@@ -5396,7 +5396,7 @@ Esta admirável união, que por seu próprio nome se chama inabitação, difere 
 
 _Deus está no justo não só como nas coisas, mas como o conhecido no que conhece e o amado no que ama; esta inabitação é obra de toda a Trindade e atribui-se de modo peculiar ao Espírito Santo_
 
-Para que melhor se veja a natureza e a força deste dom, convém recordar o que os santos doutores explicaram a partir das Escrituras: que Deus está presente em todas as coisas e nelas está, por potência, enquanto todas se sujeitam ao seu poder; por presença, enquanto todas estão nuas e abertas aos seus olhos; por essência, enquanto está presente em todas como causa do ser. Mas no homem Deus está não somente como nas coisas: é por ele conhecido e amado, pois até guiados pela natureza amamos espontaneamente o bem, desejamo-lo e o procuramos. Além disso, Deus, pela graça, habita na alma justa como num templo, de modo profundamente íntimo e singular; daí se segue também aquela união de caridade pela qual a alma adere a Deus estreitíssimamente, mais do que o amigo adere ao amigo que mais lhe quer bem e mais amado lhe é, e o frui plena e suavemente.
+Para que melhor se veja a natureza e a força deste dom, convém recordar o que os santos doutores explicaram a partir das Escrituras: que Deus está presente em todas as coisas e nelas está, por potência, enquanto todas se sujeitam ao seu poder; por presença, enquanto todas estão nuas e abertas aos seus olhos; por essência, enquanto está presente em todas como causa do ser. Mas no homem Deus está não somente como nas coisas: é por ele conhecido e amado, pois até guiados pela natureza amamos espontaneamente o bem, desejamo-lo e o procuramos. Além disso, Deus, pela graça, habita na alma justa como num templo, de modo profundamente íntimo e singular; daí se segue também aquela união de caridade pela qual a alma adere a Deus estreitissimamente, mais do que o amigo adere ao amigo que mais lhe quer bem e mais amado lhe é, e o frui plena e suavemente.
 
 Esta admirável união, que por seu próprio nome se chama inabitação, difere apenas pela condição ou pelo estado daquela com que Deus, beatificando-os, abraça os bem-aventurados no céu. E ainda que se realize, em verdade, pela presença divina de toda a Trindade — viremos a ele e faremos morada nele (Jo 14,23) —, de modo peculiar se predica do Espírito Santo. Com efeito, vestígios do poder e da sabedoria divinos aparecem até no homem mau; da caridade, que é como a marca própria do Espírito, ninguém participa senão o justo. É coerente com isto que o mesmo Espírito se chame Santo também porque, primeiro e supremo Amor, move e conduz as almas à santidade, que consiste afinal no amor a Deus. Por isso o Apóstolo, quando chama os justos templo de Deus, não os chama expressamente templo do Pai ou do Filho, mas do Espírito Santo: Não sabeis que os vossos membros são templo do Espírito Santo, que está em vós e que tendes de Deus? (1Cor 6,19)
 

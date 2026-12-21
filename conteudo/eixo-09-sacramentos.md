@@ -294,7 +294,7 @@ _Contra cátaros, valdenses e outras seitas leigas, o papa dá a medida da fé s
 
 … Pelo teor desta constituição, condenamos com a autoridade apostólica toda heresia, seja qual for o nome com que se designe. Em primeiro lugar, pois, decretamos que fiquem sujeitos a perpétuo anátema os cátaros e os patarinos, e os que, com falso nome, se dizem mentirosamente Humilhados ou Pobres de Lyon, os passaginos, os josefinos e os arnaldistas.
 
-E porque alguns, sob aparência de piedade, … reivindicam para si a autoridade de pregar …, a todos os que, ou proibidos ou não enviados, ousarem pregar em público ou em particular sem a autorização recebida da Sé Apostólica ou do bispo do lugar; e a todos os que não temem sentir ou ensinar sobre o sacramento do corpo e do sangue de nosso Senhor Jesus Cristo, ou sobre o batismo, ou sobre a confissão dos pecados, o matrimônio ou os demais sacramentos eclesiásticos, de modo diverso do que prega e observa a sacrossanta Igreja romana; e em geral a quaisquer que a mesma Igreja romana, ou cada bispo na sua diocese com o conselho dos clérigos, ou os próprios clérigos, vacante a sé, com o conselho, se for preciso, dos bispos vizinhos, tiverem julgado hereges: a todos nós os ligamos com igual vínculo de perpétuo anátema.
+E porque alguns, sob aparência de piedade, … reivindicam para si a autoridade de pregar …, a todos os que, ou proibidos ou não enviados, ousarem pregar em público ou em particular sem a autorização recebida da Sé Apostólica ou do bispo do lugar; e a todos os que não temem pensar ou ensinar sobre o sacramento do corpo e do sangue de nosso Senhor Jesus Cristo, ou sobre o batismo, ou sobre a confissão dos pecados, o matrimônio ou os demais sacramentos eclesiásticos, de modo diverso do que prega e observa a sacrossanta Igreja romana; e em geral a quaisquer que a mesma Igreja romana, ou cada bispo na sua diocese com o conselho dos clérigos, ou os próprios clérigos, vacante a sé, com o conselho, se for preciso, dos bispos vizinhos, tiverem julgado hereges: a todos nós os ligamos com igual vínculo de perpétuo anátema.
 
 ---
 
@@ -522,7 +522,7 @@ Por isso o sacrossanto, ecumênico e geral sínodo de Trento …, para eliminar 
 
 ### Cânones 1–9 — o número, a instituição e a eficácia dos sacramentos
 
-**1.** Se alguém disser que os sacramentos da nova lei não foram todos instituídos por Jesus Cristo nosso Senhor, ou que são mais ou menos de sete, a saber: o batismo, a confirmação, a eucaristia, a penitência, a extrema-unção, a ordem e o matrimônio; ou ainda que algum destes sete não é verdadeira e propriamente sacramento, seja anátema.
+**1.** Se alguém disser que os sacramentos da nova lei não foram todos instituídos por Jesus Cristo nosso Senhor, ou que são mais de sete, ou menos, a saber: o batismo, a confirmação, a eucaristia, a penitência, a extrema-unção, a ordem e o matrimônio; ou ainda que algum destes sete não é verdadeira e propriamente sacramento, seja anátema.
 
 **2.** Se alguém disser que esses mesmos sacramentos da nova lei não diferem dos sacramentos da lei antiga senão por serem outras as cerimônias e outros os ritos externos, seja anátema.
 
@@ -562,7 +562,7 @@ Por isso o sacrossanto, ecumênico e geral sínodo de Trento …, para eliminar 
 
 _A Igreja sempre teve o poder de estabelecer ou mudar, na dispensação dos sacramentos, o que julgar mais conveniente para quem os recebe ou para a reverência devida a eles, salva a substância deles: é a frase que separa o que a Igreja pode mudar do que não pode_
 
-Declara, além disso, que sempre houve na Igreja este poder: o de, na dispensação dos sacramentos, salva a substância deles, estabelecer ou mudar o que julgasse mais conveniente para a utilidade dos que os recebem ou para a reverência devida aos próprios sacramentos, conforme a variedade das coisas, dos tempos e dos lugares. É o que o Apóstolo parece ter indicado não obscuramente, quando diz: Assim nos considere o homem: como ministros de Cristo e dispensadores dos mistérios de Deus. E consta bastante que ele mesmo usou deste poder, tanto em muitas outras coisas como neste mesmo sacramento, quando, depois de ordenar algumas coisas sobre o seu uso, diz: O resto, quando eu for, o disporei.
+Declara, além disso, que sempre houve na Igreja este poder: o de, na dispensação dos sacramentos, salva a substância deles, estabelecer ou mudar o que julgasse mais conveniente para a utilidade dos que os recebem ou para a reverência devida aos próprios sacramentos, conforme a variedade das coisas, dos tempos e dos lugares. É o que o Apóstolo parece ter indicado não obscuramente, quando diz: Assim nos considere o homem: como ministros de Cristo e dispensadores dos mistérios de Deus. E é bem sabido que ele mesmo usou deste poder, tanto em muitas outras coisas como neste mesmo sacramento, quando, depois de ordenar algumas coisas sobre o seu uso, diz: O resto, quando eu for, o disporei.
 
 Por isso a santa mãe Igreja, reconhecendo esta sua autoridade na administração dos sacramentos, embora no começo da religião cristã não fosse raro o uso das duas espécies, vendo que com o correr do tempo esse costume já se tinha mudado em toda parte, levada por causas graves e justas, aprovou este costume de comungar sob uma só espécie e decretou que fosse tido por lei, que não é lícito reprovar nem mudar ao próprio arbítrio sem a autoridade da mesma Igreja.
 
@@ -740,7 +740,7 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 **39.** As opiniões sobre a origem dos sacramentos de que estavam imbuídos os Padres de Trento, e que sem dúvida influíram nos seus cânones dogmáticos, distam muito das que agora prevalecem, com razão, entre os que investigam a história do cristianismo.
 
-**40.** Os sacramentos tiveram origem em que os Apóstolos e os seus sucessores interpretaram uma ideia e uma intenção de Cristo, persuadidos e movidos pelas circunstâncias e pelos acontecimentos.
+**40.** Os sacramentos tiveram origem no fato de os Apóstolos e os seus sucessores interpretaram uma ideia e uma intenção de Cristo, persuadidos e movidos pelas circunstâncias e pelos acontecimentos.
 
 **41.** Os sacramentos visam somente trazer à mente do homem a presença sempre benfazeja do Criador.
 
@@ -1790,7 +1790,7 @@ _Contra os que o dizem inútil: Deus não deixou sem remédio a multidão das cr
 
 … Afirmam, com efeito, que às crianças se confere inutilmente o batismo. … Respondemos que o batismo sucedeu à circuncisão. … Por isso, assim como a alma do circuncidado não perecia do meio do seu povo, assim quem renascer da água e do Espírito Santo obterá a entrada no reino dos céus. …
 
-Embora pelo mistério da circuncisão se perdoasse a culpa original e se evitasse o perigo da condenação, não se chegava, contudo, ao reino dos céus, que até a morte de Cristo esteve fechado para todos; mas pelo sacramento do batismo, tingido do sangue de Cristo, perdoa-se a culpa e chega-se também ao reino dos céus, cuja porta o sangue de Cristo misericordiosamente abriu aos seus fiéis. Longe de nós pensar que pereçam todas as crianças, das quais morre cada dia tão grande multidão, sem que Deus misericordioso, que não quer que ninguém pereça, lhes tenha proporcionado também a elas algum remédio para a salvação. …
+Embora pelo mistério da circuncisão se perdoasse a culpa original e se evitasse o perigo da condenação, não se chegava, contudo, ao reino dos céus, que até a morte de Cristo esteve fechado para todos; mas pelo sacramento do batismo, tingido do sangue de Cristo, perdoa-se a culpa e chega-se também ao reino dos céus, cuja porta o sangue de Cristo misericordiosamente abriu aos seus fiéis. Longe de nós pensar que pereçam todas as crianças, das quais morre cada dia tão grande multidão, sem que Deus misericordioso, que não quer que ninguém pereça, tenha proporcionado também a elas algum remédio para a salvação. …
 
 O que os adversários alegam — que às crianças, por não consentirem, não se infundem a fé, a caridade e as outras virtudes — não o concede a maioria em sentido absoluto …; afirmando uns que pela força do batismo se perdoa às crianças a culpa, mas não se lhes confere a graça; e dizendo outros que se lhes perdoa o pecado e se lhes infundem as virtudes, que elas têm quanto ao hábito, não quanto ao uso, até chegarem à idade adulta. …
 
@@ -1908,7 +1908,7 @@ O efeito deste sacramento é a remissão de toda culpa, original e atual, e tamb
 
 _Porque a criança não tem outro remédio senão o batismo, que a tira do domínio do diabo e a faz filha adotiva de Deus, o batismo não se adia por quarenta ou oitenta dias, mas confere-se o quanto antes, e em perigo de morte sem demora, por qualquer um_
 
-Quanto às crianças, por causa do perigo de morte, que pode acontecer muitas vezes, e porque não se lhes pode socorrer com outro remédio senão com o sacramento do batismo, pelo qual são arrancadas do domínio do diabo e adotadas como filhos de Deus, adverte que não se deve diferir o sagrado batismo por quarenta ou oitenta dias, ou por outro prazo, segundo o costume de alguns, mas que se deve conferi-lo logo que comodamente se puder; de tal modo, porém, que, havendo perigo iminente de morte, sejam batizadas imediatamente, sem demora alguma, ainda que por um leigo ou por uma mulher, na forma da Igreja, se faltar o sacerdote, como se contém mais amplamente no decreto para os armênios.
+Quanto às crianças, por causa do perigo de morte, que pode acontecer muitas vezes, e porque não se pode socorrê-las com outro remédio senão com o sacramento do batismo, pelo qual são arrancadas do domínio do diabo e adotadas como filhos de Deus, adverte que não se deve diferir o sagrado batismo por quarenta ou oitenta dias, ou por outro prazo, segundo o costume de alguns, mas que se deve conferi-lo logo que comodamente se puder; de tal modo, porém, que, havendo perigo iminente de morte, sejam batizadas imediatamente, sem demora alguma, ainda que por um leigo ou por uma mulher, na forma da Igreja, se faltar o sacerdote, como se contém mais amplamente no decreto para os armênios.
 
 ---
 
@@ -2016,7 +2016,7 @@ _O batismo de Cristo não é o de João; requer água verdadeira; vale, dado por
 
 **8.** Se alguém disser que os batizados estão livres de todos os preceitos da santa Igreja, escritos ou transmitidos, de modo que não estão obrigados a observá-los, a não ser que por iniciativa própria se queiram submeter a eles: seja anátema.
 
-**9.** Se alguém disser que se deve trazer os homens à lembrança do batismo recebido de tal modo que entendam que todos os votos feitos depois do batismo são nulos, em virtude da promessa já feita no próprio batismo, como se por eles se tirasse alguma coisa à fé que professaram e ao próprio batismo: seja anátema.
+**9.** Se alguém disser que se deve trazer os homens à lembrança do batismo recebido de tal modo que entendam que todos os votos feitos depois do batismo são nulos, em virtude da promessa já feita no próprio batismo, como se por eles se tirasse alguma coisa da fé que professaram e do próprio batismo: seja anátema.
 
 **10.** Se alguém disser que todos os pecados cometidos depois do batismo são perdoados, ou se tornam veniais, só pela lembrança do batismo recebido e pela fé nele: seja anátema.
 
@@ -2080,7 +2080,7 @@ _O que se lê é o erro condenado: que tenha valido alguma vez um batismo confer
 
 _A proposição está enunciada na forma em que é condenada, isto é, como tese rejeitada_
 
-**27.** Valeu alguma vez o batismo conferido sob esta forma: Em nome do Pai, etc., omitidas as palavras: Eu te batizo.
+**27.** Foi válido, em algum tempo, o batismo conferido sob esta forma: Em nome do Pai, etc., omitidas as palavras: Eu te batizo.
 
 ### Censura
 
@@ -2628,7 +2628,7 @@ A forma é: Eu te assinalo com o sinal da cruz e te confirmo com o crisma da sal
 
 O ministro ordinário é o bispo. E, embora o simples sacerdote possa ministrar as outras unções, esta só a deve conferir o bispo; porque só dos apóstolos, cujas vezes fazem os bispos, se lê que davam o Espírito Santo pela imposição da mão, como o mostra a leitura dos Atos dos Apóstolos: Tendo ouvido, diz, os apóstolos que estavam em Jerusalém que a Samaria recebera a palavra de Deus, enviaram-lhes Pedro e João. Estes, chegando, oraram por eles, para que recebessem o Espírito Santo; porque ainda não tinha vindo sobre nenhum deles, mas somente tinham sido batizados em nome do Senhor Jesus. Então impunham as mãos sobre eles, e recebiam o Espírito Santo. Em lugar daquela imposição da mão, dá-se na Igreja a confirmação. Lê-se, contudo, que alguma vez, por dispensa da Sé apostólica, por causa razoável e muito urgente, um simples sacerdote administrou este sacramento da confirmação, com crisma feito pelo bispo.
 
-O efeito deste sacramento é que nele se dá o Espírito Santo para a força, como foi dado aos apóstolos no dia de Pentecostes, isto é, para que o cristão confesse com ousadia o nome de Cristo. Por isso o confirmando é ungido na fronte, onde está a sede da vergonha, para que não se envergonhe de confessar o nome de Cristo, e principalmente a sua cruz, que, segundo o Apóstolo, é escândalo para os judeus e loucura para os gentios; e por isso é assinalado com o sinal da cruz.
+O efeito deste sacramento é que nele se dá o Espírito Santo para fortalecer, como foi dado aos apóstolos no dia de Pentecostes, isto é, para que o cristão confesse com ousadia o nome de Cristo. Por isso o confirmando é ungido na fronte, onde está a sede da vergonha, para que não se envergonhe de confessar o nome de Cristo, e principalmente a sua cruz, que, segundo o Apóstolo, é escândalo para os judeus e loucura para os gentios; e por isso é assinalado com o sinal da cruz.
 
 ---
 
@@ -3324,13 +3324,13 @@ _Os artigos estão enunciados na forma em que foram condenados, isto é, como te
 
 *Autoridade: bula papal que confirma as condenações de Constança e as converte num questionário de fé para uso dos juízes eclesiásticos.*
 
-_O que se pergunta ao suspeito: se crê que, depois da consagração, já não há pão nem vinho, mas o mesmo Cristo que padeceu na cruz, e que sob a só espécie do pão está Cristo todo, carne, sangue, alma e divindade_
+_O que se pergunta ao suspeito: se crê que, depois da consagração, já não há pão nem vinho, mas o mesmo Cristo que padeceu na cruz, e que só sob a espécie do pão está Cristo todo, carne, sangue, alma e divindade_
 
 Sobre os artigos acima, qualquer pessoa suspeita deles, ou surpreendida a afirmá-los, seja interrogada segundo o modo abaixo escrito.
 
 **16.** Igualmente, se crê que, depois da consagração feita pelo sacerdote, no sacramento do altar, sob o véu do pão e do vinho, não há pão material nem vinho material, mas o mesmo Cristo, em tudo, que padeceu na cruz e está sentado à direita do Pai.
 
-**17.** Igualmente, se crê e afirma que, feita a consagração pelo sacerdote, sob a só espécie do pão, e fora da espécie do vinho, está a verdadeira carne de Cristo, e o sangue, e a alma, e a divindade, e Cristo todo; e o mesmo corpo, absolutamente e sob cada uma daquelas espécies em separado.
+**17.** Igualmente, se crê e afirma que, feita a consagração pelo sacerdote, só sob a espécie do pão, e fora da espécie do vinho, está a verdadeira carne de Cristo, e o sangue, e a alma, e a divindade, e Cristo todo; e o mesmo corpo, absolutamente e sob cada uma daquelas espécies em separado.
 
 ---
 
@@ -3372,7 +3372,7 @@ Depois, porque isto convém à representação da paixão do Senhor. Diz, com ef
 
 E também porque convém para significar o efeito deste sacramento, que é a união do povo cristão a Cristo. A água, com efeito, significa o povo, segundo aquilo do Apocalipse: muitas águas, muitos povos. E o papa Júlio, segundo sucessor depois do bem-aventurado Silvestre, diz: O cálice do Senhor, segundo o preceito dos cânones, deve ser oferecido com vinho e água misturados, porque vemos que na água se entende o povo, e no vinho se mostra o sangue de Cristo. Portanto, quando no cálice se misturam o vinho e a água, o povo une-se a Cristo, e a multidão dos fiéis liga-se e junta-se àquele em quem crê.
 
-Visto, pois, que tanto a santa Igreja romana, instruída pelos beatíssimos apóstolos Pedro e Paulo, como todas as demais igrejas dos latinos e dos gregos, nas quais brilharam as luzes de toda santidade e doutrina, assim o observaram desde o início da Igreja nascente e o observam agora, parece muito inconveniente que qualquer outra região discorde desta observância universal e razoável. Decretamos, portanto, que também os próprios armênios se conformem com todo o orbe cristão, e que os seus sacerdotes, na oblação do cálice, misturem ao vinho um pouco de água, como foi dito.
+Visto, pois, que tanto a santa Igreja romana, instruída pelos beatíssimos apóstolos Pedro e Paulo, como todas as demais igrejas dos latinos e dos gregos, nas quais brilharam as luzes de toda santidade e doutrina, assim o observaram desde o início da Igreja nascente e o observam agora, parece muito impróprio que qualquer outra região discorde desta observância universal e razoável. Decretamos, portanto, que também os próprios armênios se conformem com todo o orbe cristão, e que os seus sacerdotes, na oblação do cálice, misturem ao vinho um pouco de água, como foi dito.
 
 ### A forma
 
@@ -3402,7 +3402,7 @@ _O único lugar em que um concílio transcreve as palavras da consagração como
 >
 > **Por que não.** Diz respeito à forma do rito romano de então, que Paulo VI modificou em 1969; pede a nota que está na linha de autoridade.
 
-Mas, como no decreto dos armênios, acima transcrito, não ficou explicada a forma das palavras que a sacrossanta Igreja romana, firmada na doutrina e na autoridade dos apóstolos Pedro e Paulo, sempre costumou usar na consagração do corpo e do sangue do Senhor, julgamos dever inseri-la no presente decreto. Na consagração do corpo do Senhor, usa esta forma de palavras: Pois isto é o meu corpo; e na do sangue: Pois este é o cálice do meu sangue, da nova e eterna aliança, mistério da fé, que será derramado por vós e por muitos para a remissão dos pecados.
+Mas, como no decreto dos armênios, acima transcrito, não ficou explicada a forma das palavras que a sacrossanta Igreja romana, firmada na doutrina e na autoridade dos apóstolos Pedro e Paulo, sempre costumava usar na consagração do corpo e do sangue do Senhor, julgamos dever inseri-la no presente decreto. Na consagração do corpo do Senhor, usa esta forma de palavras: Pois isto é o meu corpo; e na do sangue: Pois este é o cálice do meu sangue, da nova e eterna aliança, mistério da fé, que será derramado por vós e por muitos para a remissão dos pecados.
 
 Quanto ao pão de trigo em que se realiza o sacramento, não importa absolutamente nada que tenha sido cozido nesse dia ou antes; contanto que permaneça a substância do pão, não se deve de modo algum duvidar de que, depois das ditas palavras da consagração do corpo, proferidas pelo sacerdote com a intenção de realizar o sacramento, ele se transubstancia imediatamente no verdadeiro corpo de Cristo.
 
@@ -3624,7 +3624,7 @@ Quem considerar com atenção e piedade os benefícios que manam da eucaristia e
 
 Ora, como esta vida de que falamos tem expressa semelhança com a vida natural do homem, assim como esta se alimenta e se fortalece com o alimento, assim aquela deve ser sustentada e aumentada com o seu alimento. … Jesus insiste com todos, convidando e mandando: Se alguém comer deste pão, viverá eternamente; e o pão que eu darei é a minha carne, para a vida do mundo. E mostra assim a gravidade do preceito: Em verdade, em verdade vos digo: se não comerdes a carne do Filho do homem e não beberdes o seu sangue, não tereis a vida em vós.
 
-Longe de nós, pois, aquele erro tão divulgado e tão pernicioso dos que pensam que o uso da eucaristia se deve deixar quase só aos que, livres de cuidados e de ânimo estreito, se propõem repousar num gênero de vida mais religiosa. Pois esta coisa, que nada tem de mais excelente nem de mais salutar, diz respeito a todos sem exceção, qualquer que seja o seu ofício ou a sua condição, que queiram (e ninguém deve deixar de querer) fomentar em si a vida da graça divina, cujo termo último é alcançar a vida bem-aventurada com Deus.
+Longe de nós, pois, aquele erro tão divulgado e tão pernicioso dos que pensam que o uso da eucaristia se deve deixar quase só aos que, livres de cuidados e de ânimo estreito, se propõem repousar num gênero de vida mais religiosa. Pois esta coisa, a mais excelente e a mais salutar de todas, diz respeito a todos sem exceção, qualquer que seja o seu ofício ou a sua condição, que queiram (e ninguém deve deixar de querer) fomentar em si a vida da graça divina, cujo termo último é alcançar a vida bem-aventurada com Deus.
 
 ### Continuação e ampliação da encarnação
 
@@ -3634,7 +3634,7 @@ Este milagre, o maior de todos no seu gênero, é acompanhado de inumeráveis mi
 
 ### Sinal e vínculo da unidade
 
-… Acresce que os próprios sinais de que consta este sacramento são incentivos muito oportunos à união. Sobre isto diz são Cipriano: … Quando o Senhor chama seu corpo ao pão formado pela união de muitos grãos, indica o nosso povo, que ele carregava, unificado; e, quando chama seu sangue ao vinho espremido de muitos cachos e bagos e reunido num só, significa igualmente o nosso rebanho, ligado pela mistura de uma multidão reunida. Do mesmo modo, o Doutor Angélico, seguindo o parecer de Agostinho, diz: Nosso Senhor confiou o seu corpo e o seu sangue àquelas coisas que de muitas se reduzem a uma só: pois uma, o pão, consta de muitos grãos reunidos num só, e a outra, o vinho, conflui numa só de muitos bagos; e por isso Agostinho diz noutro lugar: Ó sacramento de piedade, ó sinal de unidade, ó vínculo de caridade! Tudo isto é confirmado pela sentença do concílio de Trento, de que Cristo deixou a eucaristia à Igreja como símbolo daquela sua unidade e caridade com que quis que todos os cristãos estivessem unidos e ligados entre si … símbolo daquele único corpo de que ele mesmo é a cabeça. E Paulo tinha-o declarado: Porque há um só pão, nós, muitos, somos um só corpo, todos os que participamos do mesmo pão. …
+… Acresce que os próprios sinais de que consta este sacramento são incentivos muito oportunos à união. Sobre isto diz são Cipriano: … Quando o Senhor chama seu corpo ao pão formado pela união de muitos grãos, indica o nosso povo, que ele carregava, unificado; e, quando chama de seu sangue o vinho espremido de muitos cachos e bagos e reunido num só, significa igualmente o nosso rebanho, ligado pela mistura de uma multidão reunida. Do mesmo modo, o Doutor Angélico, seguindo o parecer de Agostinho, diz: Nosso Senhor confiou o seu corpo e o seu sangue àquelas coisas que de muitas se reduzem a uma só: pois uma, o pão, consta de muitos grãos reunidos num só, e a outra, o vinho, conflui numa só de muitos bagos; e por isso Agostinho diz noutro lugar: Ó sacramento de piedade, ó sinal de unidade, ó vínculo de caridade! Tudo isto é confirmado pela sentença do concílio de Trento, de que Cristo deixou a eucaristia à Igreja como símbolo daquela sua unidade e caridade com que quis que todos os cristãos estivessem unidos e ligados entre si … símbolo daquele único corpo de que ele mesmo é a cabeça. E Paulo tinha-o declarado: Porque há um só pão, nós, muitos, somos um só corpo, todos os que participamos do mesmo pão. …
 
 ### A comunhão dos santos
 
@@ -4390,7 +4390,7 @@ _Uma só e a mesma vítima, o mesmo que oferece, diverso só o modo de oferecer;
 
 E, porque neste divino sacrifício que se realiza na missa está contido e é imolado de modo incruento aquele mesmo Cristo que uma só vez se ofereceu a si mesmo de modo cruento no altar da cruz, o santo sínodo ensina que este sacrifício é verdadeiramente propiciatório, e que por ele, se nos aproximarmos de Deus com coração sincero e fé reta, com temor e reverência, contritos e penitentes, alcançamos misericórdia e achamos graça para sermos socorridos no tempo oportuno. Pois o Senhor, aplacado por esta oblação, concedendo a graça e o dom da penitência, perdoa os delitos e os pecados, ainda que enormes. Porque uma só e a mesma é a vítima, e o mesmo que agora oferece pelo ministério dos sacerdotes é o que então se ofereceu a si mesmo na cruz, diverso somente o modo de oferecer.
 
-E os frutos daquela oblação — a cruenta, digo — recebem-se abundantissimamente por meio desta incruenta: tão longe está esta de diminuir em alguma coisa aquela. Por isso, segundo a tradição dos apóstolos, oferece-se com razão não só pelos pecados, penas, satisfações e outras necessidades dos fiéis vivos, mas também pelos defuntos em Cristo, ainda não plenamente purificados.
+E os frutos daquela oblação — a cruenta, digo — recebem-se abundantissimamente por meio desta incruenta: tão longe está esta de diminuir aquela em alguma coisa. Por isso, segundo a tradição dos apóstolos, oferece-se com razão não só pelos pecados, penas, satisfações e outras necessidades dos fiéis vivos, mas também pelos defuntos em Cristo, ainda não plenamente purificados.
 
 ### Cânones sobre o santíssimo sacrifício da missa, 1–4
 
@@ -4400,7 +4400,7 @@ E os frutos daquela oblação — a cruenta, digo — recebem-se abundantissimam
 
 **3.** Se alguém disser que o sacrifício da missa é só de louvor e de ação de graças, ou mera comemoração do sacrifício realizado na cruz, e não propiciatório; ou que só aproveita a quem o recebe; e que não se deve oferecer pelos vivos e pelos defuntos, pelos pecados, penas, satisfações e outras necessidades: seja anátema.
 
-**4.** Se alguém disser que pelo sacrifício da missa se comete blasfêmia contra o santíssimo sacrifício de Cristo realizado na cruz, ou que por ele se tira alguma coisa àquele: seja anátema.
+**4.** Se alguém disser que pelo sacrifício da missa se comete blasfêmia contra o santíssimo sacrifício de Cristo realizado na cruz, ou que por ele se tira alguma coisa daquele: seja anátema.
 
 ---
 
@@ -4444,11 +4444,11 @@ Embora a missa contenha grande instrução para o povo fiel, não pareceu contud
 
 ### Cap. 9. Preâmbulo dos cânones seguintes
 
-Mas, porque contra esta fé antiga, fundada no sacrossanto Evangelho, nas tradições dos apóstolos e na doutrina dos santos Padres, se disseminaram neste tempo muitos erros, e muitas coisas são ensinadas e disputadas por muitos, o sacrossanto sínodo, depois de muitas e graves discussões maduramente tidas sobre estas matérias, com o consenso unânime de todos os Padres, decidiu condenar e eliminar da santa Igreja, pelos cânones que se seguem, tudo o que se opõe a esta puríssima fé e sagrada doutrina.
+Mas, porque contra esta fé antiga, fundada no sacrossanto Evangelho, nas tradições dos apóstolos e na doutrina dos santos Padres, se disseminaram neste tempo muitos erros, e muitas coisas são ensinadas e disputadas por muitos, o sacrossanto sínodo, depois de muitas e graves discussões sobre estas matérias, feitas com maturidade, com o consenso unânime de todos os Padres, decidiu condenar e eliminar da santa Igreja, pelos cânones que se seguem, tudo o que se opõe a esta puríssima fé e sagrada doutrina.
 
 ### Cânones sobre o santíssimo sacrifício da missa, 5–9
 
-**5.** Se alguém disser que é impostura celebrar missas em honra dos santos e para obter a sua intercessão junto de Deus, como a Igreja o entende: seja anátema.
+**5.** Se alguém disser que é impostura celebrar missas em honra dos santos e para obter a sua intercessão junto de Deus, como a Igreja tem em vista: seja anátema.
 
 **6.** Se alguém disser que o cânon da missa contém erros e por isso deve ser ab-rogado: seja anátema.
 
@@ -5296,7 +5296,7 @@ Assim, pois, o mesmo santo concílio, instruído pelo Espírito Santo, que é Es
 
 ### Capítulo 2 — Do poder da Igreja na dispensação do sacramento da eucaristia
 
-Declara, além disso, que sempre houve na Igreja este poder: o de, na dispensação dos sacramentos, salva a substância deles, estabelecer ou mudar o que julgasse mais conveniente para a utilidade dos que os recebem ou para a reverência devida aos próprios sacramentos, conforme a variedade das coisas, dos tempos e dos lugares. É o que o Apóstolo parece ter indicado não obscuramente, quando diz: Assim nos considere o homem: como ministros de Cristo e dispensadores dos mistérios de Deus. E consta bastante que ele mesmo usou deste poder, tanto em muitas outras coisas como neste mesmo sacramento, quando, depois de ordenar algumas coisas sobre o seu uso, diz: O resto, quando eu for, o disporei.
+Declara, além disso, que sempre houve na Igreja este poder: o de, na dispensação dos sacramentos, salva a substância deles, estabelecer ou mudar o que julgasse mais conveniente para a utilidade dos que os recebem ou para a reverência devida aos próprios sacramentos, conforme a variedade das coisas, dos tempos e dos lugares. É o que o Apóstolo parece ter indicado não obscuramente, quando diz: Assim nos considere o homem: como ministros de Cristo e dispensadores dos mistérios de Deus. E é bem sabido que ele mesmo usou deste poder, tanto em muitas outras coisas como neste mesmo sacramento, quando, depois de ordenar algumas coisas sobre o seu uso, diz: O resto, quando eu for, o disporei.
 
 Por isso a santa mãe Igreja, reconhecendo esta sua autoridade na administração dos sacramentos, embora no começo da religião cristã não fosse raro o uso das duas espécies, vendo que com o correr do tempo esse costume já se tinha mudado em toda parte, levada por causas graves e justas, aprovou este costume de comungar sob uma só espécie e decretou que fosse tido por lei, que não é lícito reprovar nem mudar ao próprio arbítrio sem a autoridade da mesma Igreja.
 
@@ -5312,9 +5312,9 @@ Por fim, o mesmo santo concílio ensina que as crianças que ainda não têm o u
 
 **1.** Se alguém disser que, por preceito de Deus ou por necessidade de salvação, todos e cada um dos fiéis de Cristo devem receber as duas espécies do santíssimo sacramento da eucaristia: seja anátema.
 
-**2.** Se alguém disser que a santa Igreja católica não foi levada por causas e razões justas a dar aos leigos, e também aos clérigos que não celebram, a comunhão sob a só espécie do pão, ou que nisso errou: seja anátema.
+**2.** Se alguém disser que a santa Igreja católica não foi levada por causas e razões justas a dar aos leigos, e também aos clérigos que não celebram, a comunhão só sob a espécie do pão, ou que nisso errou: seja anátema.
 
-**3.** Se alguém negar que sob a só espécie do pão se recebe Cristo todo e íntegro, fonte e autor de todas as graças, porque, como alguns falsamente afirmam, não é recebido sob as duas espécies, segundo a instituição do próprio Cristo: seja anátema.
+**3.** Se alguém negar que sob uma só espécie, a do pão, se recebe Cristo todo e íntegro, fonte e autor de todas as graças, porque, como alguns falsamente afirmam, não é recebido sob as duas espécies, segundo a instituição do próprio Cristo: seja anátema.
 
 **4.** Se alguém disser que às crianças, antes de chegarem aos anos da discrição, é necessária a comunhão da eucaristia: seja anátema.
 
@@ -5398,7 +5398,7 @@ _O desejo de Cristo e da Igreja é que todos os fiéis se aproximem todos os dia
 
 O sagrado concílio de Trento, tendo diante dos olhos as inefáveis riquezas de graças que advêm aos fiéis de Cristo quando recebem a santíssima eucaristia, diz: Desejaria, sem dúvida, o sacrossanto concílio que em cada missa os fiéis presentes comungassem não só pelo afeto espiritual, mas também pela recepção sacramental da eucaristia. Estas palavras mostram com bastante clareza o desejo da Igreja de que todos os fiéis de Cristo se alimentem todos os dias daquele banquete celeste e tirem dele efeitos mais plenos de santificação.
 
-Estes votos condizem com aquele desejo, inflamado pelo qual Cristo Senhor instituiu este divino sacramento. Ele mesmo, com efeito, indicou não uma só vez nem obscuramente a necessidade de comer com frequência a sua carne e de beber o seu sangue, sobretudo com estas palavras: Este é o pão que desce do céu; não como os vossos pais comeram o maná e morreram: quem come este pão viverá eternamente. Desta comparação do alimento dos anjos com o pão e com o maná podiam os discípulos entender facilmente que, assim como o corpo se nutre todos os dias de pão, e os hebreus se alimentaram todos os dias do maná no deserto, assim a alma cristã pode alimentar-se e refazer-se todos os dias com o pão celeste. Além disso, no pão nosso de cada dia, que ele manda pedir na oração dominical, os santos Padres da Igreja ensinam, quase unânimes, que se deve entender não tanto o pão material, alimento do corpo, como o pão eucarístico, que se há de receber todos os dias.
+Estes votos condizem com aquele desejo ardente com que Cristo Senhor instituiu este divino sacramento. Ele mesmo, com efeito, indicou não uma só vez nem obscuramente a necessidade de comer com frequência a sua carne e de beber o seu sangue, sobretudo com estas palavras: Este é o pão que desce do céu; não como os vossos pais comeram o maná e morreram: quem come este pão viverá eternamente. Desta comparação do alimento dos anjos com o pão e com o maná podiam os discípulos entender facilmente que, assim como o corpo se nutre todos os dias de pão, e os hebreus se alimentaram todos os dias do maná no deserto, assim a alma cristã pode alimentar-se e refazer-se todos os dias com o pão celeste. Além disso, no pão nosso de cada dia, que ele manda pedir na oração dominical, os santos Padres da Igreja ensinam, quase unânimes, que se deve entender não tanto o pão material, alimento do corpo, como o pão eucarístico, que se há de receber todos os dias.
 
 Ora, o desejo de Jesus Cristo e da Igreja de que todos os fiéis de Cristo se aproximem todos os dias do sagrado banquete consiste sobretudo nisto: que os fiéis, unidos a Deus pelo sacramento, tirem dele força para reprimir a concupiscência, para lavar as culpas leves que ocorrem todos os dias e para se precaverem dos pecados mais graves a que está sujeita a fragilidade humana; e não principalmente para que se atenda à honra e à veneração do Senhor, nem para que seja para os que o recebem como recompensa ou prêmio das suas virtudes. Por isso o santo concílio de Trento chama à eucaristia antídoto que nos livra das culpas de cada dia e nos preserva dos pecados mortais.
 
@@ -5406,9 +5406,9 @@ Os primeiros fiéis de Cristo, que compreendiam bem esta vontade de Deus, acorri
 
 Entretanto, arrefecendo a piedade, e sobretudo depois, quando a peste jansenista se alastrou por toda parte, começou-se a discutir sobre as disposições com que convém aproximar-se da comunhão frequente e cotidiana, e uns mais do que outros exigiram como necessárias disposições maiores e mais difíceis. Estas discussões fizeram que muito poucos fossem tidos por dignos de receber todos os dias a santíssima eucaristia e de colher deste sacramento tão salutar os seus efeitos mais plenos, contentando-se os demais em refazer-se com ele uma vez por ano, ou uma vez por mês, ou, quando muito, uma vez por semana. Chegou-se mesmo a tal severidade que se excluíam de frequentar a mesa celeste grupos inteiros, como os negociantes ou os que estavam unidos em matrimônio.
 
-Alguns, contudo, foram para a opinião contrária. Julgando que a comunhão cotidiana era mandada por direito divino, para que nenhum dia passasse sem comunhão, entre outras coisas alheias ao uso aprovado da Igreja, pensavam que se devia receber a eucaristia até na sexta-feira da Paixão, e davam-na nesse dia.
+Alguns, contudo, adotaram a opinião contrária. Julgando que a comunhão cotidiana era mandada por direito divino, para que nenhum dia passasse sem comunhão, entre outras coisas alheias ao uso aprovado da Igreja, pensavam que se devia receber a eucaristia até na sexta-feira da Paixão, e davam-na nesse dia.
 
-A isto a Santa Sé não faltou com o seu ofício. Pelo decreto desta Sagrada Congregação que começa Cum ad aures, de 12 de fevereiro de 1679, com a aprovação do papa Inocêncio XI, condenou estes erros e reprimiu os abusos, declarando ao mesmo tempo que todos, de qualquer classe, sem excluir de modo algum os negociantes e os casados, podem ser admitidos à comunhão frequente, segundo a piedade de cada um e o juízo do seu confessor. E a 7 de dezembro de 1690, por decreto do papa Alexandre VIII, foi proscrita a proposição de Baio que exigia, dos que quisessem aproximar-se da sagrada mesa, um amor de Deus puríssimo, sem mistura de defeito algum.
+Diante disso, a Santa Sé não faltou ao seu dever. Pelo decreto desta Sagrada Congregação que começa Cum ad aures, de 12 de fevereiro de 1679, com a aprovação do papa Inocêncio XI, condenou estes erros e reprimiu os abusos, declarando ao mesmo tempo que todos, de qualquer classe, sem excluir de modo algum os negociantes e os casados, podem ser admitidos à comunhão frequente, segundo a piedade de cada um e o juízo do seu confessor. E a 7 de dezembro de 1690, por decreto do papa Alexandre VIII, foi proscrita a proposição de Baio que exigia, dos que quisessem aproximar-se da sagrada mesa, um amor de Deus puríssimo, sem mistura de defeito algum.
 
 O veneno jansenista, porém, que tinha infeccionado até os ânimos dos bons, sob a aparência da honra e da veneração devidas à eucaristia, não desapareceu de todo. A questão das disposições para frequentar reta e legitimamente a comunhão sobreviveu às declarações da Santa Sé; e daí veio que alguns teólogos, mesmo de bom nome, julgaram que a comunhão cotidiana só raramente, e postas muitas condições, se podia permitir aos fiéis.
 
@@ -5456,11 +5456,11 @@ _A idade da discrição, tanto para a confissão como para a comunhão, é aquel
 
 ### A razão da decisão
 
-Estes danos causaram-nos os que insistem mais do que é justo em preparações extraordinárias que se hão de antepor à primeira comunhão, talvez sem advertir bastante que esse gênero de cautela procedeu dos erros jansenistas, que sustentam que a santíssima eucaristia é um prêmio, e não um remédio da fragilidade humana. Bem ao contrário pensou o concílio de Trento, quando ensinou que ela é o antídoto que nos livra das culpas de cada dia e nos preserva dos pecados mortais; doutrina que a Sagrada Congregação do Concílio inculcou ainda há pouco com mais insistência pelo decreto de dezembro de 1905, que abriu a todos, tanto aos de idade mais avançada como aos de idade mais tenra, o acesso à comunhão cotidiana, com só duas condições: o estado de graça e a reta intenção da vontade.
+Estes danos causaram-nos os que insistem mais do que é justo em preparações extraordinárias que se hão de antepor à primeira comunhão, talvez sem perceber bem que esse gênero de cautela procedeu dos erros jansenistas, que sustentam que a santíssima eucaristia é um prêmio, e não um remédio da fragilidade humana. Bem ao contrário pensou o concílio de Trento, quando ensinou que ela é o antídoto que nos livra das culpas de cada dia e nos preserva dos pecados mortais; doutrina que a Sagrada Congregação do Concílio inculcou ainda há pouco com mais insistência pelo decreto de dezembro de 1905, que abriu a todos, tanto aos de idade mais avançada como aos de idade mais tenra, o acesso à comunhão cotidiana, com só duas condições: o estado de graça e a reta intenção da vontade.
 
 Nem parece haver justa causa para que, tendo-se antigamente distribuído os restos das sagradas espécies até às crianças de peito, se exija agora uma preparação extraordinária de meninos que se encontram na felicíssima condição da primeira candura e inocência, e que, por causa de tantas ciladas e perigos deste tempo, têm a maior necessidade daquele alimento místico.
 
-Os abusos que repreendemos vêm de que não definiram com saber nem com acerto qual é a idade da discrição os que assinalaram uma para a penitência e outra para a eucaristia. Ora, o concílio de Latrão exige uma só e a mesma idade para os dois sacramentos, quando impõe juntamente o encargo da confissão e o da comunhão. Assim, pois, como para a confissão se considera idade da discrição aquela em que se pode distinguir o honesto do desonesto, isto é, aquela em que se chega a algum uso da razão, assim para a comunhão se deve dizer que é aquela em que se pode distinguir o pão eucarístico do pão comum; e esta é, de novo, a mesma idade em que a criança alcançou o uso da razão.
+Os abusos que repreendemos vêm de que não definiram com saber nem com acerto qual é a idade da discrição os que assinalaram uma para a penitência e outra para a eucaristia. Ora, o concílio de Latrão exige uma só e a mesma idade para os dois sacramentos, quando impõe juntamente o encargo da confissão e o da comunhão. Assim, pois, como para a confissão se considera idade da discrição aquela em que se pode distinguir o honesto do desonesto, isto é, aquela em que se chega a algum uso da razão, assim para a comunhão se deve dizer que é aquela em que se pode distinguir o pão eucarístico do pão comum; e esta, por sua vez, é a mesma idade em que a criança alcançou o uso da razão.
 
 … Também o concílio de Trento leva a esta conclusão. Quando lembra, na sessão XXI, cap. 4, que as crianças que não têm o uso da razão não estão obrigadas por necessidade alguma à comunhão sacramental da eucaristia, dá como única razão disso o não poderem pecar: Visto que, diz, não podem perder nessa idade a graça de filhos de Deus que já alcançaram. Daí se vê que a mente do concílio é esta: as crianças ficam sujeitas à necessidade e à obrigação da comunhão quando podem perder a graça pecando. …
 
@@ -6284,7 +6284,7 @@ _Fica sob anátema quem sente ou ensina sobre a confissão dos pecados, como sob
 >
 > **Por que não.** É uma frase dentro de um decreto de repressão da heresia, e não diz nada sobre a penitência além de nomeá-la. O seu lugar natural é a parte I, onde o decreto já está.
 
-A todos os que não temem sentir ou ensinar acerca do sacramento do corpo e do sangue de nosso Senhor Jesus Cristo, ou do batismo, ou da confissão dos pecados, do matrimônio ou dos demais sacramentos eclesiásticos, de modo diferente do que prega e observa a sacrossanta Igreja romana; e, em geral, a quaisquer que a mesma Igreja romana, ou cada um dos bispos na sua diocese com o conselho dos clérigos, ou os próprios clérigos, estando a sé vacante, com o conselho, se for preciso, dos bispos vizinhos, tiverem julgado hereges: a todos estes ligamos com igual vínculo de perpétuo anátema.
+A todos os que não temem pensar ou ensinar acerca do sacramento do corpo e do sangue de nosso Senhor Jesus Cristo, ou do batismo, ou da confissão dos pecados, do matrimônio ou dos demais sacramentos eclesiásticos, de modo diferente do que prega e observa a sacrossanta Igreja romana; e, em geral, a quaisquer que a mesma Igreja romana, ou cada um dos bispos na sua diocese com o conselho dos clérigos, ou os próprios clérigos, estando a sé vacante, com o conselho, se for preciso, dos bispos vizinhos, tiverem julgado hereges: a todos estes ligamos com igual vínculo de perpétuo anátema.
 
 ---
 
@@ -6462,7 +6462,7 @@ _As proposições estão enunciadas na forma em que foram condenadas, isto é, c
 
 **9.** Quando queremos confessar tudo sem resto, não fazemos outra coisa senão querer não deixar nada à misericórdia de Deus para perdoar.
 
-**10.** Os pecados não são perdoados a ninguém se, ao perdoar o sacerdote, ele não crer que lhe são perdoados; mais ainda, o pecado permaneceria se não cresse que está perdoado. Pois não basta a remissão do pecado e a doação da graça: é preciso também crer que está perdoado.
+**10.** Os pecados não são perdoados a ninguém se, quando o sacerdote os perdoa, ele não crer que lhe são perdoados; mais ainda, o pecado permaneceria se não cresse que está perdoado. Pois não basta a remissão do pecado e a doação da graça: é preciso também crer que está perdoado.
 
 **11.** De modo nenhum confies em ser absolvido por causa da tua contrição, mas por causa da palavra de Cristo: Tudo o que desligares etc. Nisto, digo, confia: se obtiveres a absolvição do sacerdote, crê firmemente que estás absolvido, e estarás verdadeiramente absolvido, seja o que for da contrição.
 
@@ -6610,7 +6610,7 @@ Assim, quando os fiéis de Cristo procuram confessar todos os pecados que lhes v
 
 Daqui se conclui, além disso, que se devem explicar na confissão também as circunstâncias que mudam a espécie do pecado, porque sem elas os próprios pecados nem são expostos integralmente pelos penitentes, nem chegam ao conhecimento dos juízes, e estes não podem julgar retamente da gravidade dos crimes nem impor aos penitentes a pena que por eles convém. Por isso, é contrário à razão ensinar que estas circunstâncias foram inventadas por homens ociosos, ou que só se deve confessar uma circunstância, a saber, a de ter pecado contra o irmão.
 
-Mas é também ímpio dizer que é impossível a confissão que deste modo se manda fazer, ou chamar-lhe carnificina das consciências. Consta, com efeito, que na Igreja nada mais se exige dos penitentes senão que, depois de cada um se ter examinado com diligência e ter explorado todas as dobras e esconderijos da sua consciência, confesse os pecados com que se lembra de ter ofendido mortalmente o seu Senhor e Deus. Quanto aos outros pecados, que não ocorrem a quem pensa com diligência, entende-se que estão incluídos, de modo geral, na mesma confissão; e por eles dizemos com fé, com o profeta: Purifica-me, Senhor, das minhas faltas ocultas. A própria dificuldade de semelhante confissão e a vergonha de descobrir os pecados poderiam parecer pesadas, se não fossem aliviadas por tantas e tão grandes vantagens e consolações, que, pela absolvição, se conferem com toda a certeza a todos os que se aproximam dignamente deste sacramento.
+Mas é também ímpio dizer que é impossível a confissão que deste modo se manda fazer, ou chamá-la carnificina das consciências. Consta, com efeito, que na Igreja nada mais se exige dos penitentes senão que, depois de cada um se ter examinado com diligência e ter explorado todas as dobras e esconderijos da sua consciência, confesse os pecados com que se lembra de ter ofendido mortalmente o seu Senhor e Deus. Quanto aos outros pecados, que não ocorrem a quem pensa com diligência, entende-se que estão incluídos, de modo geral, na mesma confissão; e por eles dizemos com fé, com o profeta: Purifica-me, Senhor, das minhas faltas ocultas. A própria dificuldade de semelhante confissão e a vergonha de descobrir os pecados poderiam parecer pesadas, se não fossem aliviadas por tantas e tão grandes vantagens e consolações, que, pela absolvição, se conferem com toda a certeza a todos os que se aproximam dignamente deste sacramento.
 
 ### A confissão secreta e o preceito de Latrão
 
@@ -7038,7 +7038,7 @@ como se, pela ordem com que, sem se ter percorrido o curso da penitência canôn
 
 é temerária, escandalosa, induz ao desprezo da dignidade do sacramento tal como se costuma administrar em toda a Igreja, e injuriosa à própria Igreja.
 
-**35.** A proposição concebida nestas palavras: *Se a caridade, no princípio, é sempre fraca, é preciso, por via ordinária, para obter o aumento desta caridade, que o sacerdote faça preceder aqueles atos de humilhação e de penitência que em todos os tempos foram recomendados pela Igreja. Reduzir estes atos a umas poucas orações ou a algum jejum depois de já dada a absolvição parece antes um desejo material de conservar a este sacramento o nome nu de penitência do que um meio esclarecido e apto para aumentar aquele fervor de caridade que deve preceder a absolvição. Estamos, certamente, longe de reprovar a prática de impor penitências a cumprir também depois da absolvição: se todas as nossas boas obras trazem sempre consigo os nossos defeitos, quanto mais devemos temer ter cometido muitíssimas imperfeições na obra dificílima e de grande importância da nossa reconciliação*;
+**35.** A proposição concebida nestas palavras: *Se a caridade, no princípio, é sempre fraca, é preciso, por via ordinária, para obter o aumento desta caridade, que o sacerdote faça preceder aqueles atos de humilhação e de penitência que em todos os tempos foram recomendados pela Igreja. Reduzir estes atos a umas poucas orações ou a algum jejum depois de já dada a absolvição parece antes um desejo material de conservar a este sacramento o simples nome de penitência do que um meio esclarecido e apto para aumentar aquele fervor de caridade que deve preceder a absolvição. Estamos, certamente, longe de reprovar a prática de impor penitências a cumprir também depois da absolvição: se todas as nossas boas obras trazem sempre consigo os nossos defeitos, quanto mais devemos temer ter cometido muitíssimas imperfeições na obra dificílima e de grande importância da nossa reconciliação*;
 
 enquanto insinua que as penitências impostas para se cumprirem depois da absolvição se devem considerar antes como suplemento pelos defeitos cometidos na obra da nossa reconciliação do que como penitências verdadeiramente sacramentais e satisfatórias pelos pecados confessados; como se, para que se conserve a verdadeira razão do sacramento, e não só o nome nu, fosse preciso, por via ordinária, que os atos de humilhação e de penitência impostos a modo de satisfação sacramental precedessem a absolvição:
 
@@ -7674,7 +7674,7 @@ Bonifácio, bispo, servo dos servos de Deus, para perpétua memória.
 
 Fiel relato dos antigos atesta que aos que vêm à honrada basílica do Príncipe dos Apóstolos, em Roma, foram concedidas grandes remissões e indulgências dos pecados.
 
-Nós, portanto, que, segundo o dever do nosso ofício, desejamos e procuramos de bom grado a salvação de cada um, tendo por ratificadas e gratas todas e cada uma destas remissões e indulgências, confirmamo-las e aprovamo-las com a autoridade apostólica.
+Nós, portanto, que, segundo o dever do nosso ofício, desejamos e procuramos de bom grado a salvação de cada um, tendo por ratificadas e gratas todas e cada uma destas remissões e indulgências, Nós as confirmamos e aprovamos com a autoridade apostólica.
 
 E, para que os beatíssimos apóstolos Pedro e Paulo sejam tanto mais honrados quanto mais devotamente as suas basílicas de Roma forem frequentadas pelos fiéis, e para que os próprios fiéis se sintam tanto mais cumulados de dons espirituais por esta frequência, nós, confiados na misericórdia de Deus todo-poderoso e nos méritos e na autoridade dos mesmos apóstolos, com o conselho dos nossos irmãos e pela plenitude do poder apostólico, a todos os que, neste presente ano de mil e trezentos, começado na festa da Natividade de nosso Senhor Jesus Cristo há pouco passada, e em cada centésimo ano que se seguir, vierem com reverência às mesmas basílicas, verdadeiramente arrependidos e confessados, ou que verdadeiramente se arrependerem e se confessarem, neste presente ano e em cada centésimo ano seguinte, concederemos e concedemos não só pleno e mais largo, mas pleníssimo perdão de todos os seus pecados.
 
@@ -7812,7 +7812,7 @@ Para maior reforço da cautela, declaramos … que todas e cada uma das proposi�
 
 _O Papa, pelo poder das chaves, pode conceder indulgências tiradas da superabundância dos méritos de Cristo e dos santos, aos vivos por modo de absolvição e aos defuntos por modo de sufrágio; e a indulgência livra da pena temporal devida à justiça divina tanto quanto equivale à que foi concedida e ganha_
 
-… Para que ninguém, daqui em diante, possa alegar ignorância da doutrina da Igreja romana acerca de tais indulgências e da sua eficácia, nem desculpar-se com o pretexto de tal ignorância, nem valer-se de um protesto fingido, mas para que, se o fizerem, possam ser convencidos de mentira notória, como culpados, e justamente condenados, julgamos dever comunicar-te, pelas presentes, que a Igreja romana, a quem as demais são obrigadas a seguir como mãe, ensinou:
+… Para que ninguém, daqui em diante, possa alegar ignorância da doutrina da Igreja romana acerca de tais indulgências e da sua eficácia, nem desculpar-se com o pretexto de tal ignorância, nem valer-se de um protesto fingido, mas para que, se o fizerem, possam ser convencidos de mentira notória, como culpados, e justamente condenados, julgamos dever comunicar-te, pelas presentes, que a Igreja romana, que as demais são obrigadas a seguir como mãe, ensinou:
 
 que o Romano Pontífice, sucessor de Pedro, o portador das chaves, e vigário de Jesus Cristo na terra, pelo poder das chaves, ao qual cabe abrir o reino dos céus, tirando dos fiéis de Cristo os impedimentos que a ele se opõem (isto é, a culpa e a pena devida pelos pecados atuais: a culpa, mediante o sacramento da penitência; a pena temporal devida pelos pecados atuais segundo a justiça divina, mediante a indulgência eclesiástica), pode, por causas razoáveis, conceder aos mesmos fiéis de Cristo, que, pela caridade que os une, são membros de Cristo, quer estejam nesta vida, quer no purgatório, indulgências tiradas da superabundância dos méritos de Cristo e dos santos; e que, ao conceder com autoridade apostólica a indulgência tanto pelos vivos como pelos defuntos, costumou dispensar o tesouro dos méritos de Jesus Cristo e dos santos, e conferir a própria indulgência por modo de absolvição, ou transferi-la por modo de sufrágio.
 
@@ -8244,9 +8244,9 @@ Veneramos a unção dos enfermos com óleo consagrado.
 
 *Autoridade: decreto de concílio ecumênico, que expõe aos armênios a doutrina e a prática latinas dos sacramentos, seguindo de perto um opúsculo de Tomás de Aquino. É instrução doutrinal, e não definição solene: a matéria, os lugares das unções e a fórmula que descreve foram depois simplificados por Paulo VI.*
 
-_A matéria é o óleo de oliveira bento pelo bispo; a unção dá-se ao enfermo de cuja morte se teme, nos órgãos dos sentidos, nos pés e nos rins; o ministro é o sacerdote; o efeito é a cura da alma e, quanto convém a ela, também a do corpo_
+_A matéria é o óleo de oliveira bento pelo bispo; a unção dá-se ao enfermo cuja morte se teme, nos órgãos dos sentidos, nos pés e nos rins; o ministro é o sacerdote; o efeito é a cura da alma e, quanto convém a ela, também a do corpo_
 
-O quinto sacramento é a extrema-unção, cuja matéria é o óleo de oliveira bento pelo bispo. Este sacramento não se deve dar senão ao enfermo de cuja morte se teme; o qual deve ser ungido nestes lugares: nos olhos, por causa da vista; nos ouvidos, por causa do ouvido; nas narinas, por causa do olfato; na boca, por causa do gosto ou da fala; nas mãos, por causa do tato; nos pés, por causa do andar; nos rins, por causa do deleite que ali tem a sua sede.
+O quinto sacramento é a extrema-unção, cuja matéria é o óleo de oliveira bento pelo bispo. Este sacramento não se deve dar senão ao enfermo cuja morte se teme; o qual deve ser ungido nestes lugares: nos olhos, por causa da vista; nos ouvidos, por causa do ouvido; nas narinas, por causa do olfato; na boca, por causa do gosto ou da fala; nas mãos, por causa do tato; nos pés, por causa do andar; nos rins, por causa do deleite que ali tem a sua sede.
 
 A forma deste sacramento é esta: Por esta santa unção e pela sua piíssima misericórdia, o Senhor te perdoe tudo o que pecaste pela vista; e de modo semelhante nos outros membros.
 
@@ -9070,7 +9070,7 @@ _Contra os reformadores, que só reconheciam o ministério da pregação, o conc
 
 ### Capítulo 1 — Da instituição do sacerdócio da Nova Lei
 
-O sacrifício e o sacerdócio estão de tal modo unidos por disposição de Deus, que um e outro existiram em toda lei. Visto, pois, que no Novo Testamento a Igreja católica recebeu, por instituição do Senhor, o santo sacrifício visível da eucaristia, deve-se também confessar que há nela um sacerdócio novo, visível e externo, no qual foi transferido o antigo. E que este sacerdócio foi instituído pelo mesmo Senhor e Salvador nosso, e que aos apóstolos e aos seus sucessores no sacerdócio foi entregue o poder de consagrar, de oferecer e de ministrar o seu corpo e o seu sangue, e também o de perdoar e de reter os pecados, mostram-no as sagradas Letras, e sempre o ensinou a tradição da Igreja católica.
+O sacrifício e o sacerdócio estão de tal modo unidos por disposição de Deus, que um e outro existiram em toda lei. Visto, pois, que no Novo Testamento a Igreja católica recebeu, por instituição do Senhor, o santo sacrifício visível da eucaristia, deve-se também confessar que há nela um sacerdócio novo, visível e externo, para o qual foi transferido o antigo. E que este sacerdócio foi instituído pelo mesmo Senhor e Salvador nosso, e que aos apóstolos e aos seus sucessores no sacerdócio foi entregue o poder de consagrar, de oferecer e de ministrar o seu corpo e o seu sangue, e também o de perdoar e de reter os pecados, mostram-no as sagradas Letras, e sempre o ensinou a tradição da Igreja católica.
 
 ### Capítulo 2 — Das sete ordens
 
@@ -9138,7 +9138,7 @@ _As ordenações anglicanas são nulas por defeito de forma — o rito suprimiu 
 
 No rito com que se realiza e se administra qualquer sacramento, distingue-se com razão entre a parte cerimonial e a parte essencial, a que se costuma chamar matéria e forma. E todos sabem que os sacramentos da nova lei, como sinais sensíveis e eficientes da graça invisível, devem significar a graça que produzem e produzir a graça que significam. Esta significação, embora deva estar em todo o rito essencial, isto é, na matéria e na forma, pertence contudo principalmente à forma, porque a matéria é a parte por si mesma não determinada, que é determinada pela forma. E isto aparece com mais clareza no sacramento da ordem, cuja matéria, na medida em que aqui se oferece à consideração, é a imposição das mãos; a qual, por si mesma, nada significa de definido, e usa-se tanto para certas ordens como para a confirmação.
 
-Ora, as palavras que até tempos bem recentes os anglicanos têm geralmente por forma própria da ordenação presbiteral, a saber, Recebe o Espírito Santo, de modo algum significam de maneira definida a ordem do sacerdócio, nem a sua graça e o seu poder, que é principalmente o poder de consagrar e de oferecer o verdadeiro corpo e sangue do Senhor, naquele sacrifício que não é mera comemoração do sacrifício realizado na cruz. É verdade que essa forma foi depois aumentada com as palavras: para o ofício e a obra de presbítero; mas isto antes prova que os próprios anglicanos viram que aquela primeira forma era defeituosa e inadequada à coisa. E esse mesmo acréscimo, ainda que talvez pudesse dar à forma a significação legítima, foi introduzido tarde demais, passado já um século desde a adoção do Ordinal de Eduardo, quando, extinta a hierarquia, já não existia nenhum poder de ordenar. …
+Ora, as palavras que até tempos bem recentes os anglicanos têm geralmente por forma própria da ordenação presbiteral, a saber, Recebe o Espírito Santo, de modo algum significam de maneira definida a ordem do sacerdócio, nem a sua graça e o seu poder, que é principalmente o poder de consagrar e de oferecer o verdadeiro corpo e sangue do Senhor, naquele sacrifício que não é mera comemoração do sacrifício realizado na cruz. É verdade que essa forma foi depois aumentada com as palavras: para o ofício e a obra de presbítero; mas isto antes prova que os próprios anglicanos viram que aquela primeira forma era defeituosa e inadequada ao fim. E esse mesmo acréscimo, ainda que talvez pudesse dar à forma a significação legítima, foi introduzido tarde demais, passado já um século desde a adoção do Ordinal de Eduardo, quando, extinta a hierarquia, já não existia nenhum poder de ordenar. …
 
 ### O episcopado
 
@@ -10496,7 +10496,7 @@ Se, porém, ela, convertida também, seguir o convertido à fé antes que ele, p
 
 _Contra o rigorismo de cátaros e valdenses, a profissão afirma que é lícito casar, que o vínculo contraído segundo a ordem não se rompe, que o casado se salva com a sua mulher e que não se condenam as segundas núpcias_
 
-… Não negamos que se devam contrair matrimônios carnais, segundo o Apóstolo; mas proibimos de todo que se separem os que foram contraídos segundo a ordem. Cremos e confessamos também que o homem se salva com a sua esposa, e não condenamos sequer os segundos e ulteriores matrimônios. …
+… Não negamos que se devam contrair matrimônios carnais, segundo o Apóstolo; mas proibimos de todo que se separem os que foram contraídos regularmente. Cremos e confessamos também que o homem se salva com a sua esposa, e não condenamos sequer os segundos e ulteriores matrimônios. …
 
 ---
 
@@ -10632,7 +10632,7 @@ E a graça que aperfeiçoasse aquele amor natural, confirmasse a unidade indisso
 
 Como, pois, o matrimônio, na lei evangélica, supera pela graça, por obra de Cristo, as núpcias antigas, com razão os nossos santos Padres, os concílios e a tradição da Igreja universal sempre ensinaram que ele se deve contar entre os sacramentos da Nova Lei. Contra esta tradição, homens ímpios deste século, enlouquecidos, não só pensaram erradamente deste venerável sacramento, mas, segundo o seu costume, introduzindo a liberdade da carne a pretexto do Evangelho, afirmaram por escrito e de viva voz muitas coisas alheias ao sentir da Igreja católica e ao costume aprovado desde o tempo dos Apóstolos, não sem grande dano dos fiéis cristãos.
 
-Desejando opor-se à temeridade deles, o santo e universal sínodo, para que o seu contágio pernicioso não arraste mais gente, julgou dever exterminar as heresias e os erros mais notáveis dos ditos cismáticos, decretando contra esses hereges e os seus erros os anatematismos seguintes.
+Desejando opor-se à temeridade deles, o santo e universal sínodo, para que o seu contágio pernicioso não arraste mais gente, julgou que devia exterminar as heresias e os erros mais notáveis dos ditos cismáticos, decretando contra esses hereges e os seus erros os anatematismos seguintes.
 
 ---
 
@@ -10654,7 +10654,7 @@ _Os cânones definem que o matrimônio é um dos sete sacramentos e confere a gr
 
 **Cân. 4.** Se alguém disser que a Igreja não pôde estabelecer impedimentos dirimentes do matrimônio, ou que errou ao estabelecê-los, seja anátema.
 
-**Cân. 5.** Se alguém disser que o vínculo do matrimônio pode dissolver-se por causa de heresia, ou de coabitação molesta, ou de ausência afetada de um dos cônjuges, seja anátema.
+**Cân. 5.** Se alguém disser que o vínculo do matrimônio pode dissolver-se por causa de heresia, ou de coabitação molesta, ou de ausência deliberada de um dos cônjuges, seja anátema.
 
 **Cân. 6.** Se alguém disser que o matrimônio rato, não consumado, não se dirime pela profissão religiosa solene de um dos cônjuges, seja anátema.
 
@@ -10840,7 +10840,7 @@ _O que se lê são proposições condenadas, não doutrina: negam que Cristo ten
 
 **69.** A Igreja começou a introduzir os impedimentos dirimentes nos séculos posteriores, não por direito próprio, mas usando de um direito que tomara emprestado do poder civil.
 
-**70.** Os cânones de Trento, que impõem a censura do anátema aos que ousam negar à Igreja a faculdade de introduzir impedimentos dirimentes, ou não são dogmáticos, ou devem entender-se desse poder emprestado.
+**70.** Os cânones de Trento, que impõem a censura do anátema aos que ousam negar à Igreja a faculdade de introduzir impedimentos dirimentes, ou não são dogmáticos, ou devem entender-se como referidos a esse poder emprestado.
 
 **71.** A forma de Trento não obriga sob pena de nulidade onde a lei civil prescreva outra forma e queira que, intervindo essa nova forma, o matrimônio seja válido.
 
@@ -10864,11 +10864,11 @@ _O matrimônio foi instituído por Deus com unidade e perpetuidade, restaurado p
 
 Consta entre todos, veneráveis irmãos, qual é a verdadeira origem do matrimônio. … Lembramos coisas conhecidas de todos e que a ninguém deixam dúvida: depois que, no sexto dia da criação, formou Deus o homem do barro da terra e lhe inspirou no rosto o sopro da vida, quis dar-lhe uma companheira, que tirou admiravelmente do lado do próprio homem adormecido. Nisto quis Deus, em sua providência, que aquele par de cônjuges fosse o princípio natural de todos os homens, do qual o gênero humano se devia propagar e, com gerações jamais interrompidas, conservar-se por todo o tempo. E aquela união do homem e da mulher, para corresponder melhor aos sapientíssimos desígnios de Deus, mostrou desde então duas propriedades principais e nobilíssimas, como que fundo impressas e gravadas: a unidade e a perpetuidade. — E isto vemos declarado e abertamente confirmado, no Evangelho, pela autoridade divina de Jesus Cristo, que testemunhou aos judeus e aos apóstolos que o matrimônio, desde a sua própria instituição, só deve ser entre dois, a saber, o homem e a mulher; que dos dois se faz como que uma só carne; e que o vínculo nupcial está tão íntima e fortemente atado pela vontade de Deus que por ninguém entre os homens pode ser dissolvido ou desatado. *Ele se apegará à sua mulher, e serão dois numa só carne. Assim, já não são dois, mas uma só carne. Portanto, o que Deus uniu, o homem não separe* (Mt 19,5–6).
 
-Mas o que foi decretado e estabelecido por autoridade de Deus acerca dos matrimônios, isso os apóstolos, anunciadores das leis divinas, transmitiram mais plena e minuciosamente à memória e aos escritos. Ora, aos apóstolos, como mestres, há de atribuir-se o que os nossos santos Padres, os concílios e a tradição da Igreja universal sempre ensinaram (Trento, sessão XXIV, no proêmio): que Cristo Senhor elevou o matrimônio à dignidade de sacramento; e fez também que os cônjuges, protegidos e fortalecidos pela graça celeste que os seus méritos obtiveram, alcançassem a santidade no próprio matrimônio; e que nele, maravilhosamente conformado ao modelo das suas núpcias místicas com a Igreja, levou à perfeição o amor conforme à natureza (Trento, sessão XXIV, cap. 1 da reforma do matrimônio) e uniu mais firmemente, com o vínculo da caridade divina, a sociedade indivisível que por sua natureza existe entre o homem e a mulher. *Maridos*, diz Paulo aos efésios, *amai as vossas mulheres, como Cristo amou a Igreja e se entregou por ela, para a santificar… Os maridos devem amar as suas mulheres como aos seus próprios corpos… pois ninguém jamais teve ódio à sua própria carne, mas a nutre e a cuida, como Cristo à Igreja, porque somos membros do seu corpo, da sua carne e dos seus ossos. Por isso o homem deixará o pai e a mãe e se apegará à sua mulher, e serão dois numa só carne. Este sacramento é grande: eu digo, porém, em Cristo e na Igreja* (Ef 5,25 e seguintes). — Do mesmo modo aprendemos dos apóstolos que Cristo mandou que a unidade e a firmeza perpétua, exigidas pela própria origem das núpcias, fossem santas e invioláveis em todo tempo. Aos que estão unidos em matrimônio, diz o mesmo Paulo, *ordeno, não eu, mas o Senhor, que a mulher não se separe do marido; e, se se separar, permaneça sem se casar, ou se reconcilie com o seu marido* (1Cor 7,10–11). E de novo: *A mulher está ligada à lei por todo o tempo em que vive o seu marido; mas, se o marido dormir, ela está livre* (ibidem, v. 39). — Por estas causas, o matrimônio foi *sacramento grande* (Ef 5,32), *honrado em tudo* (Hb 13,4), piedoso, casto, digno de reverência pela imagem e significação de realidades altíssimas.
+Mas o que foi decretado e estabelecido por autoridade de Deus acerca dos matrimônios, isso os apóstolos, anunciadores das leis divinas, transmitiram por escrito, de modo mais pleno e minucioso. Ora, aos apóstolos, como mestres, há de atribuir-se o que os nossos santos Padres, os concílios e a tradição da Igreja universal sempre ensinaram (Trento, sessão XXIV, no proêmio): que Cristo Senhor elevou o matrimônio à dignidade de sacramento; e fez também que os cônjuges, protegidos e fortalecidos pela graça celeste que os seus méritos obtiveram, alcançassem a santidade no próprio matrimônio; e que nele, maravilhosamente conformado ao modelo das suas núpcias místicas com a Igreja, levou à perfeição o amor conforme à natureza (Trento, sessão XXIV, cap. 1 da reforma do matrimônio) e uniu mais firmemente, com o vínculo da caridade divina, a sociedade indivisível que por sua natureza existe entre o homem e a mulher. *Maridos*, diz Paulo aos efésios, *amai as vossas mulheres, como Cristo amou a Igreja e se entregou por ela, para a santificar… Os maridos devem amar as suas mulheres como aos seus próprios corpos… pois ninguém jamais teve ódio à sua própria carne, mas a nutre e a cuida, como Cristo à Igreja, porque somos membros do seu corpo, da sua carne e dos seus ossos. Por isso o homem deixará o pai e a mãe e se apegará à sua mulher, e serão dois numa só carne. Este sacramento é grande: eu digo, porém, em Cristo e na Igreja* (Ef 5,25 e seguintes). — Do mesmo modo aprendemos dos apóstolos que Cristo mandou que a unidade e a firmeza perpétua, exigidas pela própria origem das núpcias, fossem santas e invioláveis em todo tempo. Aos que estão unidos em matrimônio, diz o mesmo Paulo, *ordeno, não eu, mas o Senhor, que a mulher não se separe do marido; e, se se separar, permaneça sem se casar, ou se reconcilie com o seu marido* (1Cor 7,10–11). E de novo: *A mulher está ligada à lei por todo o tempo em que vive o seu marido; mas, se o marido dormir, ela está livre* (ibidem, v. 39). — Por estas causas, o matrimônio foi *sacramento grande* (Ef 5,32), *honrado em tudo* (Hb 13,4), piedoso, casto, digno de reverência pela imagem e significação de realidades altíssimas.
 
 …
 
-Cristo, pois, depois de ter renovado os matrimônios a tão grande excelência, confiou e recomendou à Igreja toda a sua disciplina. A Igreja exerceu o poder sobre os matrimônios dos cristãos em todo tempo e lugar, e o exerceu de tal modo que se vê ser esse poder seu próprio, não procurado por concessão dos homens, mas recebido de Deus por vontade do seu autor. …
+Cristo, pois, depois de ter renovado os matrimônios e os ter elevado a tão grande excelência, confiou e recomendou à Igreja toda a sua disciplina. A Igreja exerceu o poder sobre os matrimônios dos cristãos em todo tempo e lugar, e o exerceu de tal modo que se vê ser esse poder seu próprio, não obtido por concessão dos homens, mas recebido de Deus por vontade do seu autor. …
 
 …
 

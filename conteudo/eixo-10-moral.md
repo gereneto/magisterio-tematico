@@ -252,7 +252,7 @@ Portanto, o pecado é algo dito, feito ou desejado contra a lei eterna. E a lei 
 
 _Deus não manda coisas impossíveis, mas, ao mandar, adverte que façamos o que podemos e peçamos o que não podemos: a lei obriga, e quem a dá promete a ajuda para cumpri-la_
 
-É verdade, porém, o que ele diz: que Deus, tão bom quanto justo, fez o homem tal que era capaz de estar livre do mal do pecado, se tivesse querido. Quem não sabe, com efeito, que o homem foi feito são e sem culpa, e constituído com livre-arbítrio e com livre poder para viver justamente? Mas agora trata-se daquele que os ladrões deixaram meio morto no caminho, e que, ferido e traspassado de graves feridas, não pode subir ao cume da justiça como pôde descer dele; e que, mesmo se já está na estalagem, ainda está sendo curado. Deus, portanto, não manda coisas impossíveis; mas, ao mandar, adverte-te que faças o que podes e peças o que não podes. Vejamos agora de onde pode e de onde não pode. Ele diz: Não depende da vontade o que a natureza pode. Eu digo: Se é a natureza que pode, então, é certo, o homem não é justo pela vontade; mas pelo remédio poderá o que, pelo vício, não pode.
+É verdade, porém, o que ele diz: que Deus, tão bom quanto justo, fez o homem tal que era capaz de estar livre do mal do pecado, se tivesse querido. Quem não sabe, com efeito, que o homem foi feito são e sem culpa, e constituído com livre-arbítrio e com livre poder para viver justamente? Mas agora trata-se daquele que os ladrões deixaram meio morto no caminho, e que, ferido e traspassado de graves feridas, não pode subir ao cume da justiça como pôde descer dele; e que, mesmo se já está na estalagem, ainda está sendo curado. Deus, portanto, não manda coisas impossíveis; mas, ao mandar, exorta-te a que faças o que podes e peças o que não podes. Vejamos agora de onde pode e de onde não pode. Ele diz: Não depende da vontade o que a natureza pode. Eu digo: Se é a natureza que pode, então, é certo, o homem não é justo pela vontade; mas pelo remédio poderá o que, pelo vício, não pode.
 
 ---
 
@@ -306,7 +306,7 @@ _Ninguém, por mais justificado, está livre de guardar os mandamentos, que com 
 
 ### Capítulo 11 — Da observância dos mandamentos, e da sua necessidade e possibilidade
 
-Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, adverte-te que faças o que podes e peças o que não podes, e ajuda para que possas; ele, cujos mandamentos não são pesados, cujo jugo é suave e o fardo leve. Pois os que são filhos de Deus amam a Cristo; e os que o amam, como ele mesmo atesta, guardam as suas palavras; o que, com o auxílio divino, certamente podem cumprir.
+Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, exorta-te a que faças o que podes e peças o que não podes, e ajuda para que possas; ele, cujos mandamentos não são pesados, cujo jugo é suave e o fardo leve. Pois os que são filhos de Deus amam a Cristo; e os que o amam, como ele mesmo atesta, guardam as suas palavras; o que, com o auxílio divino, certamente podem cumprir.
 
 ### Cânones
 
@@ -366,7 +366,7 @@ Ora, assim como a natureza simples, espiritual e imortal da alma humana, assim t
 
 _A lei é necessária ao homem precisamente porque é livre; e a lei natural só obriga porque é a voz de uma razão mais alta_
 
-Sendo, pois, tal a condição da liberdade no homem, era preciso guarnecê-la de auxílios e defesas adequados, que dirigissem para o bem todos os seus movimentos e a retraíssem do mal; de outro modo, a liberdade do arbítrio teria sido muito nociva ao homem. E, antes de tudo, foi necessária a lei, isto é, a norma do que se deve fazer e do que se deve omitir. Esta não pode existir propriamente nos animais, que agem por necessidade, porque tudo o que fazem fazem-no por impulso da natureza, e não podem por si mesmos seguir outro modo de agir. Mas os que gozam de liberdade têm em seu poder agir ou não agir, agir deste ou daquele modo, porque escolhem o que querem depois de precedido aquele juízo da razão de que falamos. Por esse juízo não só se estabelece o que é honesto e o que é torpe por natureza, mas também o que é bom e de fato se deve fazer, e o que é mau e de fato se deve evitar: a razão prescreve à vontade o que deve buscar e de que deve afastar-se, para que o homem possa um dia alcançar o seu fim último, em vista do qual tudo se deve fazer. Ora, a esta ordenação da razão chama-se lei.
+Sendo, pois, tal a condição da liberdade no homem, era preciso guarnecê-la de auxílios e defesas adequados, que dirigissem para o bem todos os seus movimentos e a retraíssem do mal; de outro modo, a liberdade do arbítrio teria sido muito nociva ao homem. E, antes de tudo, foi necessária a lei, isto é, a norma do que se deve fazer e do que se deve omitir. Esta não pode existir propriamente nos animais, que agem por necessidade, porque tudo o que fazem fazem-no por impulso da natureza, e não podem por si mesmos seguir outro modo de agir. Mas os que gozam de liberdade têm em seu poder agir ou não agir, agir deste ou daquele modo, porque escolhem o que querem depois que precedeu aquele juízo da razão de que falamos. Por esse juízo não só se estabelece o que é honesto e o que é torpe por natureza, mas também o que é bom e de fato se deve fazer, e o que é mau e de fato se deve evitar: a razão prescreve à vontade o que deve buscar e de que deve afastar-se, para que o homem possa um dia alcançar o seu fim último, em vista do qual tudo se deve fazer. Ora, a esta ordenação da razão chama-se lei.
 
 Por isso, a razão pela qual a lei é necessária ao homem deve buscar-se primeiro, como na raiz, no seu próprio livre-arbítrio, isto é, na necessidade de que as nossas vontades não discordem da reta razão. E nada se poderia dizer ou pensar de tão perverso e às avessas como isto: que o homem, por ser livre por natureza, deve por isso estar isento de lei. Se assim fosse, a consequência seria, sem dúvida, que para a liberdade é necessário não estar de acordo com a razão; quando, pelo contrário, é de longe mais verdadeiro que o homem deve estar sujeito à lei precisamente porque é livre por natureza. Desse modo, a lei é guia do homem no agir e, propondo-lhe prêmios e penas, atrai-o a proceder retamente e afasta-o do pecado.
 
@@ -1454,7 +1454,7 @@ _O que se lê aqui é o erro condenado: seguir uma opinião provável por tênue
 
 ### Censura
 
-Todas as proposições condenadas e proibidas tal como jazem, ao menos como escandalosas e, na prática, perniciosas.
+Todas as proposições condenadas e proibidas tal como estão, ao menos como escandalosas e, na prática, perniciosas.
 
 ### Conclusão do decreto
 
@@ -1476,11 +1476,11 @@ _O que se lê é a proposição condenada: dizer que o criado não peca mortalme
 >
 > **Por que não.** O caso é pitoresco e pede explicação; o princípio está mais claro nos textos recentes.
 
-**51.** O criado que, curvando os ombros, ajuda conscientemente o seu senhor a subir pelas janelas para violar uma donzela, e muitas vezes o serve levando a escada, abrindo a porta ou cooperando em algo semelhante, não peca mortalmente se o faz por medo de um dano notável, por exemplo para não ser maltratado pelo senhor, para não ser olhado com maus olhos, para não ser posto fora de casa.
+**51.** O criado que, oferecendo os ombros, ajuda conscientemente o seu senhor a subir pelas janelas para violar uma donzela, e muitas vezes o serve levando a escada, abrindo a porta ou cooperando em algo semelhante, não peca mortalmente se o faz por medo de um dano notável, por exemplo para não ser maltratado pelo senhor, para não ser olhado com maus olhos, para não ser posto fora de casa.
 
 ### A censura
 
-Todas as proposições condenadas e proibidas tal como jazem, ao menos como escandalosas e perniciosas na prática.
+Todas as proposições condenadas e proibidas tal como estão, ao menos como escandalosas e perniciosas na prática.
 
 ---
 
@@ -1934,7 +1934,7 @@ Esses mandamentos enunciam-se de modo geral. Mas, porque princípio, sujeito e f
 
 De onde nasce, afinal, esta divisão interior do homem? Ele começa a sua história de pecado quando deixa de reconhecer o Senhor como seu Criador e quer ser ele só a decidir o que é bom e o que é mau, feito plenamente senhor de si, sem dever nada a ninguém. Sereis como Deus, conhecedores do bem e do mal: esta é a primeira tentação, a que fazem eco todas as outras tentações, às quais o homem, por causa das feridas da queda original, se inclina mais facilmente a ceder.
 
-As tentações, porém, podem ser vencidas, e os pecados evitados, porque com os mandamentos o Senhor nos dá a capacidade de cumprir a lei: Os olhos do Senhor estão sobre os que o temem, e ele conhece toda obra do homem. A ninguém mandou agir impiamente, e a ninguém deu licença para pecar. A observância da lei de Deus, em certas situações, pode tornar-se árdua, e até dificílima; nunca, porém, impossível. É esta a doutrina constante da tradição da Igreja, assim expressa pelo concílio de Trento: Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, adverte-te que faças o que podes e peças o que não podes, e ajuda para que possas; pois os mandamentos de Deus não são pesados, e o seu jugo é suave e o fardo leve.
+As tentações, porém, podem ser vencidas, e os pecados evitados, porque com os mandamentos o Senhor nos dá a capacidade de cumprir a lei: Os olhos do Senhor estão sobre os que o temem, e ele conhece toda obra do homem. A ninguém mandou agir impiamente, e a ninguém deu licença para pecar. A observância da lei de Deus, em certas situações, pode tornar-se árdua, e até dificílima; nunca, porém, impossível. É esta a doutrina constante da tradição da Igreja, assim expressa pelo concílio de Trento: Ninguém, porém, por mais justificado que esteja, deve julgar-se livre da observância dos mandamentos; ninguém deve usar aquela expressão temerária, proibida pelos Padres sob anátema, de que os preceitos de Deus são impossíveis de observar para o homem justificado. Pois Deus não manda coisas impossíveis, mas, ao mandar, exorta-te a que faças o que podes e peças o que não podes, e ajuda para que possas; pois os mandamentos de Deus não são pesados, e o seu jugo é suave e o fardo leve.
 
 **103.** Ao homem está sempre aberto o caminho espiritual da esperança, com a ajuda da graça divina e a colaboração da liberdade humana.
 
@@ -2130,7 +2130,7 @@ _Ninguém, nem os santos, vive sem pecado: quando confessam que têm pecado e pe
 
 _Se dissermos que não temos pecado: não é modéstia, é verdade_
 
-Aprouve igualmente: quem julgar que aquilo que diz o santo apóstolo João — Se dissermos que não temos pecado, enganamo-nos a nós mesmos, e a verdade não está em nós — se deve entender de modo a dizer que é por humildade que convém dizer que temos pecado, e não porque assim seja de verdade, seja anátema. Pois o Apóstolo continua e acrescenta: Mas, se confessarmos os nossos pecados, fiel e justo é aquele que nos perdoa os pecados e nos purifica de toda iniquidade. Aqui se vê bastante que isto se diz não só com humildade, mas também com verdade. Pois o Apóstolo poderia ter dito: Se dissermos que não temos pecado, exaltamo-nos a nós mesmos, e a humildade não está em nós. Mas, ao dizer: Iludimo-nos a nós mesmos, e a verdade não está em nós, mostra bastante que quem disser que não tem pecado não fala a verdade, mas a falsidade.
+Aprouve igualmente: quem julgar que aquilo que diz o santo apóstolo João — Se dissermos que não temos pecado, enganamo-nos a nós mesmos, e a verdade não está em nós — se deve entender de modo a dizer que é por humildade que convém dizer que temos pecado, e não porque assim seja de verdade, seja anátema. Pois o Apóstolo continua e acrescenta: Mas, se confessarmos os nossos pecados, fiel e justo é aquele que nos perdoa os pecados e nos purifica de toda iniquidade. Aqui se vê bem que isto se diz não só com humildade, mas também com verdade. Pois o Apóstolo poderia ter dito: Se dissermos que não temos pecado, exaltamo-nos a nós mesmos, e a humildade não está em nós. Mas, ao dizer: Iludimo-nos a nós mesmos, e a verdade não está em nós, mostra bem que quem disser que não tem pecado não fala a verdade, mas a falsidade.
 
 ### Cânon 7
 
@@ -2430,7 +2430,7 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 **52.** Quando tais violências, mesmo impuras, acontecem sem obscurecimento da mente, a alma pode unir-se a Deus, e de fato se une sempre mais.
 
-**53.** Para conhecer na prática se uma operação em outras pessoas foi violenta, a regra que tenho disto não são apenas os protestos daquelas almas, que protestam não ter consentido nas ditas violências ou que não podem jurar que nelas tenham consentido, e o ver que são almas que progridem na via interior; mas tomaria a regra de uma certa luz, superior ao conhecimento humano e teológico atual, que me faz conhecer com segurança interior que tal operação é violenta: e estou certo de que esta luz procede de Deus, porque me chega unida à certeza de que provém de Deus, e não me deixa sombra de dúvida em contrário: do modo como às vezes acontece que Deus, ao revelar alguma coisa, torna ao mesmo tempo a alma certa de que é ele quem revela, e a alma não pode duvidar do contrário.
+**53.** Para conhecer na prática se uma operação em outras pessoas foi violência, a regra que tenho disto não são apenas os protestos daquelas almas, que protestam não ter consentido nas ditas violências ou que não podem jurar que nelas tenham consentido, e o ver que são almas que progridem na via interior; mas tomaria a regra de uma certa luz atual, superior ao conhecimento humano e teológico, que me faz conhecer com segurança interior que tal operação é violência: e estou certo de que esta luz procede de Deus, porque me chega unida à certeza de que provém de Deus, e não me deixa sombra de dúvida em contrário: do modo como às vezes acontece que Deus, ao revelar alguma coisa, torna ao mesmo tempo a alma certa de que é ele quem revela, e a alma não pode duvidar do contrário.
 
 **55.** Por esta via interior chega-se, ainda que com muito sofrimento, a purgar e extinguir todas as paixões, de modo que já nada se sente, nada, nada: nem se sente inquietude alguma, como um corpo morto, nem a alma se deixa mais comover.
 
@@ -2634,7 +2634,7 @@ Sabemos que o fruto desta purificação é a remissão dos pecados. Por isso, qu
 
 **47.** A ação do Espírito da verdade, que tende àquele salvífico «arguir do pecado», encontra no homem que se acha em tais condições uma resistência interior, um estado impenetrável da consciência, uma disposição de ânimo de certo modo consolidada por livre escolha, a que as Sagradas Letras costumam chamar «dureza de coração». Na nossa época, a tal disposição de mente e de coração corresponde talvez a perda do sentido do pecado, de que se trata mais amplamente na Exortação Apostólica *Reconciliatio et paenitentia*. Já o papa Pio XII afirmara que «o pecado deste século é a perda do sentido do pecado»; e esta perda se dá junto com a «perda do sentido de Deus». Na Exortação acima lembrada lemos: «Com efeito, Deus é a raiz e o fim último do homem, e este traz em si um germe divino. Por isso, o que Deus é descobre e ilumina o mistério do homem. É vão, pois, esperar que possa subsistir o sentido do pecado perante o homem e os "valores" humanos, se falta o sentido da injúria feita a Deus, isto é, o sentido verdadeiro do pecado».
 
-Por isso a Igreja não cessa de rogar a Deus que não falte a retidão das consciências humanas, que não diminua o seu são sentido do bem e do mal. Esta retidão e este sentido estão estreitíssimamente unidos à ação íntima do Espírito da verdade. Iluminadas por esta luz, têm uma força peculiar as exortações do Apóstolo: «Não extingais o Espírito»; «não entristeçais o Espírito Santo». Mas, antes de tudo, a Igreja não cessa de rogar com o maior fervor que não aumente no mundo aquele pecado que o Evangelho chama, por conseguinte, «blasfêmia contra o Espírito Santo»; antes, que se retire das almas dos homens — e, por conseguinte, dos próprios ambientes e das várias formas da sociedade —, dando lugar à abertura das consciências, necessária à ação salvífica do Espírito Santo. A Igreja roga que o perigoso pecado contra o Espírito ceda à piedosa prontidão em admitir a sua missão de consolador, quando ele vem para «arguir o mundo do pecado, da justiça e do juízo».
+Por isso a Igreja não cessa de rogar a Deus que não falte a retidão das consciências humanas, que não diminua o seu são sentido do bem e do mal. Esta retidão e este sentido estão estreitissimamente unidos à ação íntima do Espírito da verdade. Iluminadas por esta luz, têm uma força peculiar as exortações do Apóstolo: «Não extingais o Espírito»; «não entristeçais o Espírito Santo». Mas, antes de tudo, a Igreja não cessa de rogar com o maior fervor que não aumente no mundo aquele pecado que o Evangelho chama, por conseguinte, «blasfêmia contra o Espírito Santo»; antes, que se retire das almas dos homens — e, por conseguinte, dos próprios ambientes e das várias formas da sociedade —, dando lugar à abertura das consciências, necessária à ação salvífica do Espírito Santo. A Igreja roga que o perigoso pecado contra o Espírito ceda à piedosa prontidão em admitir a sua missão de consolador, quando ele vem para «arguir o mundo do pecado, da justiça e do juízo».
 
 ---
 
@@ -2932,7 +2932,7 @@ _O que se lê são os erros condenados: que o infiel se escusa da infidelidade p
 
 **6.** É provável que nem de cinco em cinco anos, rigorosamente, obrigue por si o preceito da caridade para com Deus.
 
-**7.** Só obriga então, quando somos obrigados a ser justificados e não temos outro meio pelo qual possamos ser justificados.
+**7.** Só obriga quando somos obrigados a ser justificados e não temos outro meio pelo qual possamos ser justificados.
 
 **10.** Não somos obrigados a amar o próximo com ato interno e formal.
 
@@ -3006,7 +3006,7 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 **12.** Quem deu a Deus o seu livre-arbítrio não deve ter cuidado de coisa alguma, nem do inferno nem do paraíso; nem deve ter desejo da própria perfeição, nem das virtudes, nem da própria santidade, nem da própria salvação, cuja esperança deve expurgar.
 
-**13.** Resignado a Deus o livre-arbítrio, a ele mesmo se deve deixar o pensamento e o cuidado de tudo o que é nosso, e deixar que faça em nós, sem nós, só a vontade divina.
+**13.** Resignado a Deus o livre-arbítrio, a ele mesmo se deve deixar o pensamento e o cuidado de tudo o que é nosso, e deixar que faça em nós, sem nós, a sua vontade divina.
 
 **14.** A quem está resignado à vontade divina não convém pedir a Deus coisa alguma; porque pedir é imperfeição, sendo ato da própria vontade e escolha, e é querer que a vontade divina se conforme à nossa, e não a nossa à divina; e aquilo do Evangelho: Pedi e recebereis (Jo 16,24), não foi dito por Cristo para as almas interiores, que não querem ter vontade; antes, tais almas chegam ao ponto de não poderem pedir a Deus coisa alguma.
 
@@ -3054,7 +3054,7 @@ _O que se lê são os erros condenados: que toda ação deliberada é amor de De
 
 **7.** Toda ação humana deliberada é amor de Deus ou do mundo: se de Deus, é a caridade do Pai; se do mundo, é concupiscência da carne, isto é, é má.
 
-**9.** Peca, na verdade, quem tem ódio ao pecado meramente pela sua torpeza e pela sua desconveniência com a natureza, sem nenhum respeito à ofensa a Deus.
+**9.** Peca, na verdade, quem tem ódio ao pecado meramente pela sua torpeza e pela sua desconveniência com a natureza, sem nenhuma consideração pela ofensa a Deus.
 
 **10.** A intenção com que alguém detesta o mal e busca o bem meramente para obter a glória celeste não é reta nem agradável a Deus.
 
@@ -3084,7 +3084,7 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 **5.** No mesmo estado de santa indiferença nada queremos para nós, tudo para Deus. Nada queremos para sermos perfeitos e bem-aventurados por interesse próprio; mas toda perfeição e bem-aventurança queremos enquanto agrada a Deus fazer que queiramos essas coisas pela impressão da sua graça.
 
-**6.** Neste estado de santa indiferença já não queremos a salvação como salvação própria, como libertação eterna, como recompensa dos nossos méritos, como o nosso máximo interesse; mas queremo-la com vontade plena como glória e beneplácito de Deus, como coisa que ele quer e que quer que nós queiramos por ele.
+**6.** Neste estado de santa indiferença já não queremos a salvação como salvação própria, como libertação eterna, como recompensa dos nossos méritos, como o nosso máximo interesse; mas a queremos com vontade plena como glória e beneplácito de Deus, como coisa que ele quer e que quer que nós queiramos por ele.
 
 **23.** O puro amor, ele só, constitui toda a vida interior; e então torna-se o único princípio e o único motivo de todos os atos que são deliberados e meritórios.
 
@@ -3214,7 +3214,7 @@ _A liberdade de consciência, se quer dizer que cada um pode a seu arbítrio pre
 
 ### A liberdade de consciência
 
-[3250] Magnificamente se prega aquela liberdade a que chamam de consciência; se a entendermos de modo que seja igualmente lícito a cada um, a seu arbítrio, prestar ou não prestar culto a Deus, convence-a de falsa o que acima se alegou. Mas pode também entender-se neste sentido: que ao homem seja lícito, na sociedade, por consciência do dever, seguir a vontade de Deus e cumprir as suas ordens, sem que nada o impeça. Esta é a verdadeira liberdade, digna dos filhos de Deus, que tutela honestíssimamente a dignidade da pessoa humana e é maior que toda violência e injúria; e foi sempre desejada pela Igreja e particularmente cara a ela. Liberdade desta espécie reivindicaram sempre os Apóstolos... 
+[3250] Magnificamente se prega aquela liberdade a que chamam de consciência; se a entendermos de modo que seja igualmente lícito a cada um, a seu arbítrio, prestar ou não prestar culto a Deus, convence-a de falsa o que acima se alegou. Mas pode também entender-se neste sentido: que ao homem seja lícito, na sociedade, por consciência do dever, seguir a vontade de Deus e cumprir as suas ordens, sem que nada o impeça. Esta é a verdadeira liberdade, digna dos filhos de Deus, que tutela honestíssimamente a dignidade da pessoa humana e é maior que toda violência e injustiça; e foi sempre desejada pela Igreja e particularmente cara a ela. Liberdade desta espécie reivindicaram sempre os Apóstolos... 
 
 ### A tolerância
 
@@ -3630,9 +3630,9 @@ E, antes de tudo, o ofício da família concorda admiravelmente com o da Igreja,
 
 Sobre isto diz o Doutor Angélico, com a clareza de pensamento e a precisão de linguagem que lhe são habituais: “O pai carnal participa de modo particular a razão de princípio, que se encontra de modo universal em Deus... O pai é princípio da geração, da educação, da disciplina e de tudo o que diz respeito à perfeição da vida humana”.
 
-A família tem, portanto, imediatamente do Criador a missão, e por isso o direito, de educar os filhos; e esse direito, assim como não pode ser renunciado, por estar unido a um gravíssimo dever, assim também é anterior a qualquer direito da sociedade civil e do Estado, e por isso a nenhum poder na terra é lícito violá-lo.
+A família tem, portanto, imediatamente do Criador a missão, e por isso o direito, de educar os filhos; e esse direito, assim como é irrenunciável, por estar unido a um gravíssimo dever, assim também é anterior a qualquer direito da sociedade civil e do Estado, e por isso a nenhum poder na terra é lícito violá-lo.
 
-A inviolabilidade desse direito, declara-a assim o Angélico: “Com efeito, o filho é naturalmente algo do pai...: assim, é de direito natural que o filho, antes de ter o uso da razão, esteja sob o cuidado do pai. Seria, pois, contra a justiça natural que a criança, antes de ter o uso da razão, fosse subtraída ao cuidado dos pais, ou que se dispusesse dela alguma coisa contra a vontade dos pais”. E, como os pais estão obrigados a esse cuidado até que os filhos sejam capazes de prover a si mesmos, é claro que o mesmo direito inviolável dos pais de educar os filhos se estende até lá. “Pois a natureza — ensina o Angélico — não visa somente à geração da prole, mas também à sua condução e promoção até o estado perfeito do homem enquanto homem, que é o estado de virtude”.
+A inviolabilidade desse direito, declara-a assim o Angélico: “Com efeito, o filho é naturalmente algo do pai...: assim, é de direito natural que o filho, antes de ter o uso da razão, esteja sob o cuidado do pai. Seria, pois, contra a justiça natural que a criança, antes de ter o uso da razão, fosse subtraída ao cuidado dos pais, ou que se decidisse alguma coisa a respeito dela contra a vontade dos pais”. E, como os pais estão obrigados a esse cuidado até que os filhos sejam capazes de prover a si mesmos, é claro que o mesmo direito inviolável dos pais de educar os filhos se estende até lá. “Pois a natureza — ensina o Angélico — não visa somente à geração da prole, mas também à sua condução e promoção até o estado perfeito do homem enquanto homem, que é o estado de virtude”.
 
 ---
 
@@ -3948,7 +3948,7 @@ _O que se lê são os erros condenados: que o cavaleiro desafiado pode aceitar o
 
 **17.** É lícito ao religioso ou ao clérigo matar o caluniador que ameaça espalhar graves crimes contra ele ou contra a sua religião, quando não há outro modo de defender-se; e parece que não há, se o caluniador está disposto a lançar essas acusações, publicamente e diante de homens gravíssimos, contra o próprio religioso ou contra a sua religião, a não ser que seja morto.
 
-**18.** É lícito matar o falso acusador, as falsas testemunhas e até o juiz de quem certamente ameaça uma sentença iníqua, se o inocente não pode evitar o dano por outra via.
+**18.** É lícito matar o falso acusador, as falsas testemunhas e até o juiz do qual certamente está para vir uma sentença iníqua, se o inocente não pode evitar o dano por outra via.
 
 **19.** Não peca o marido que, por autoridade própria, mata a mulher apanhada em adultério.
 
@@ -3972,7 +3972,7 @@ _O que se lê são os erros condenados: que é lícito desejar a morte do pai po
 
 **30.** É permitido ao homem honrado matar o agressor que se esforça por lhe lançar uma calúnia, se de outro modo essa ignomínia não se pode evitar; o mesmo se deve dizer se alguém lhe der uma bofetada ou o golpear com um pau e, depois da bofetada ou do golpe, fugir.
 
-**31.** Regularmente posso matar o ladrão para conservar uma moeda de ouro.
+**31.** Em regra, posso matar o ladrão para conservar uma moeda de ouro.
 
 **32.** Não só é lícito defender com defesa mortífera o que possuímos de fato, mas também aquilo a que temos direito iniciado e que esperamos vir a possuir.
 
@@ -4126,7 +4126,7 @@ _Nenhuma causa pode escusar a morte direta do inocente, seja da mãe, seja do fi
 
 Mas há outro crime gravíssimo que se deve recordar, Veneráveis Irmãos, pelo qual se atenta contra a vida da prole ainda escondida no seio materno. Uns querem que isto seja permitido e deixado ao beneplácito da mãe ou do pai; outros, porém, dizem-no ilícito, a não ser que concorram causas gravíssimas, a que dão o nome de *indicação* médica, social, eugênica. Todos estes, no que toca às leis penais do Estado, pelas quais se proíbe matar a prole gerada e ainda não nascida, exigem que a indicação que cada um defende, uns uma, outros outra, seja também reconhecida pelas leis públicas e declarada livre de toda pena. Mais ainda, não faltam os que reclamam que os magistrados públicos prestem mão auxiliadora a estas operações mortíferas; o que, ai de nós, em alguns lugares acontece com muitíssima frequência, como todos sabem.
 
-No que diz respeito à “indicação médica e terapêutica” — para usarmos as suas palavras —, já dissemos, Veneráveis Irmãos, quanto Nos compadecemos da mãe a quem, pelo dever da natureza, ameaçam graves perigos para a saúde e até para a própria vida: mas que causa poderá jamais valer para desculpar de algum modo a morte direta do inocente? Pois é disto que aqui se trata. Seja ela infligida à mãe, seja à prole, é contra o preceito de Deus e contra a voz da natureza: “Não matarás!”. Igualmente sagrada, com efeito, é a vida de um e de outro, e ninguém, nem sequer a autoridade pública, poderá jamais ter o poder de suprimi-la. É de todo descabido invocar contra os inocentes o direito da espada, que só vale contra os culpados; nem vigora aqui nenhum direito de defesa cruenta contra um injusto agressor (pois quem chamará injusto agressor a uma criancinha inocente?); nem existe nenhum “direito de extrema necessidade”, como lhe chamam, que possa chegar até a morte direta do inocente. Por isso, os médicos probos e experientes se esforçam, com louvor, por proteger e salvar a vida tanto da mãe como da prole; ao contrário, se mostrariam indigníssimos do nobre nome e do louvor de médicos todos os que, a pretexto de medicar, ou movidos por uma falsa compaixão, armassem ciladas mortais a um dos dois.
+No que diz respeito à “indicação médica e terapêutica” — para usarmos as suas palavras —, já dissemos, Veneráveis Irmãos, quanto Nos compadecemos da mãe a quem, pelo dever da natureza, ameaçam graves perigos para a saúde e até para a própria vida: mas que causa poderá jamais valer para desculpar de algum modo a morte direta do inocente? Pois é disto que aqui se trata. Seja ela infligida à mãe, seja à prole, é contra o preceito de Deus e contra a voz da natureza: “Não matarás!”. Igualmente sagrada, com efeito, é a vida de um e de outro, e ninguém, nem sequer a autoridade pública, poderá jamais ter o poder de suprimi-la. É de todo descabido invocar contra os inocentes o direito da espada, que só vale contra os culpados; nem vigora aqui nenhum direito de defesa cruenta contra um injusto agressor (pois quem chamará injusto agressor a uma criancinha inocente?); nem existe nenhum “direito de extrema necessidade”, como o chamam, que possa chegar até a morte direta do inocente. Por isso, os médicos probos e experientes se esforçam, com louvor, por proteger e salvar a vida tanto da mãe como da prole; ao contrário, se mostrariam indigníssimos do nobre nome e do louvor de médicos todos os que, a pretexto de medicar, ou movidos por uma falsa compaixão, armassem ciladas mortais a um dos dois.
 
 ---
 
@@ -4162,7 +4162,7 @@ _Pio XI lembra que o direito da espada só vale contra os réus; João Paulo II 
 
 ### Pio XI, *Casti connubii*, n. 64 (recorte)
 
-Seja ela infligida à mãe, seja à prole, é contra o preceito de Deus e contra a voz da natureza: “Não matarás!”. Igualmente sagrada, com efeito, é a vida de um e de outro, e ninguém, nem sequer a autoridade pública, poderá jamais ter o poder de suprimi-la. É de todo descabido invocar contra os inocentes o direito da espada, que só vale contra os culpados; nem vigora aqui nenhum direito de defesa cruenta contra um injusto agressor (pois quem chamará injusto agressor a uma criancinha inocente?); nem existe nenhum “direito de extrema necessidade”, como lhe chamam, que possa chegar até a morte direta do inocente.
+Seja ela infligida à mãe, seja à prole, é contra o preceito de Deus e contra a voz da natureza: “Não matarás!”. Igualmente sagrada, com efeito, é a vida de um e de outro, e ninguém, nem sequer a autoridade pública, poderá jamais ter o poder de suprimi-la. É de todo descabido invocar contra os inocentes o direito da espada, que só vale contra os culpados; nem vigora aqui nenhum direito de defesa cruenta contra um injusto agressor (pois quem chamará injusto agressor a uma criancinha inocente?); nem existe nenhum “direito de extrema necessidade”, como o chamam, que possa chegar até a morte direta do inocente.
 
 ### João Paulo II, *Evangelium vitae*, n. 56
 
@@ -5959,7 +5959,7 @@ Admoestamos, pois, os sacerdotes que se dedicam a ouvir confissões e os outros 
 
 As causas pelas quais se defende o mau uso do matrimônio — para calarmos as que são torpes — não raro são apresentadas fingidas ou exageradas. Contudo, a Igreja, Mãe piedosa, entende muito bem e sente profundamente o que se diz da saúde da mãe e do perigo que corre a sua vida. E quem poderia ponderar estas coisas senão com ânimo compassivo? Quem não se encheria de suma admiração ao ver uma mãe oferecer-se com heroica fortaleza a uma morte quase certa, para conservar a vida da prole uma vez concebida? O que ela tiver sofrido para cumprir plenamente o dever da natureza, só Deus, riquíssimo e misericordiosíssimo, o poderá retribuir, e certamente lhe dará uma medida não só cheia, mas transbordante.
 
-Também sabe muito bem a Santa Igreja que não raro um dos cônjuges mais sofre do que comete o pecado, quando, por causa realmente grave, permite a perversão da reta ordem, que ele mesmo não quer, e que por isso está sem culpa, contanto que também então se lembre da lei da caridade e não descuide de afastar e desviar o outro do pecado. Nem se deve dizer que agem contra a ordem da natureza os cônjuges que usam do seu direito de modo reto e natural, ainda que, por causas naturais, seja do tempo, seja de certos defeitos, daí não possa nascer uma nova vida. Há, com efeito, tanto no próprio matrimônio como no uso do direito conjugal, também fins secundários, como são o auxílio mútuo, o fomento do amor recíproco e o apaziguamento da concupiscência, que os cônjuges de modo nenhum estão proibidos de buscar, contanto que se salve sempre a natureza intrínseca daquele ato e, por isso, a sua devida ordenação ao fim primário.
+Também sabe muito bem a Santa Igreja que não raro um dos cônjuges mais sofre do que comete o pecado, quando, por causa realmente grave, permite a perversão da reta ordem, que ele mesmo não quer, e que por isso está sem culpa, contanto que também então se lembre da lei da caridade e não descuide de afastar e desviar o outro do pecado. Nem se deve dizer que agem contra a ordem da natureza os cônjuges que usam do seu direito de modo reto e natural, ainda que, por causas naturais, seja do tempo, seja de certos defeitos, daí não possa nascer uma nova vida. Há, com efeito, tanto no próprio matrimônio como no uso do direito conjugal, também fins secundários, como são o auxílio mútuo, o fomento do amor recíproco e o apaziguamento da concupiscência, que os cônjuges de modo nenhum estão proibidos de buscar, contanto que fique sempre salva a natureza intrínseca daquele ato e, por isso, a sua devida ordenação ao fim primário.
 
 ---
 
@@ -6963,7 +6963,7 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 **37.** Os criados e criadas domésticos podem subtrair ocultamente aos seus senhores, para compensar o seu trabalho, que julgam maior do que o salário que recebem.
 
-**38.** Não é obrigado alguém, sob pena de pecado mortal, a restituir o que foi tirado por pequenos furtos, por maior que seja a soma total.
+**38.** Ninguém é obrigado, sob pena de pecado mortal, a restituir o que foi tirado por pequenos furtos, por maior que seja a soma total.
 
 **39.** Quem move ou induz outro a infligir grave dano a terceiro não é obrigado a restituir esse dano infligido.
 
@@ -6983,9 +6983,9 @@ _As proposições estão enunciadas na forma em que são condenadas, isto é, co
 
 **26.** Se alguém, sozinho ou diante de outros, interrogado ou por vontade própria, por recreação ou por qualquer outro fim, jurar que não fez algo que de fato fez, entendendo consigo outra coisa que não fez, ou outro caminho (lê-se: dia) diferente daquele em que o fez, ou qualquer outro acréscimo verdadeiro, na verdade não mente nem é perjuro.
 
-**27.** É causa justa para usar destas anfibologias, sempre que for necessário ou útil para a saúde do corpo, a honra, a defesa dos bens da família, ou para qualquer outro ato de virtude, de modo que a ocultação da verdade se tenha então por conveniente e zelosa.
+**27.** Há causa justa para usar destas anfibologias, sempre que for necessário ou útil para a saúde do corpo, a honra, a defesa dos bens da família, ou para qualquer outro ato de virtude, de modo que a ocultação da verdade se tenha então por conveniente e zelosa.
 
-**28.** Quem foi promovido a um magistrado ou ofício público mediante recomendação ou presente poderá prestar, com restrição mental, o juramento que, por mandato do rei, costuma ser exigido de tais pessoas, sem atender à intenção de quem o exige, porque não é obrigado a confessar um crime oculto.
+**28.** Quem foi promovido a uma magistratura ou ofício público mediante recomendação ou presente poderá prestar, com restrição mental, o juramento que, por mandato do rei, costuma ser exigido de tais pessoas, sem atender à intenção de quem o exige, porque não é obrigado a confessar um crime oculto.
 
 ---
 
@@ -7091,8 +7091,8 @@ _O papa admoesta todos os fiéis a que ninguém ouse vexar, despojar ou reduzir 
 >
 > **Por que não.** É um ato de governo contra o tráfico e a redução injusta à servidão, e não formula juízo sobre a instituição em si; exige nota histórica, e o bloco inteiro está em avaliação.
 
-**2745** […] Entendemos que pertence à Nossa solicitude pastoral que procuremos afastar inteiramente os fiéis do comércio desumano dos negros ou de quaisquer outros homens. […] Houve depois, do próprio número dos fiéis, quem, torpemente cegado pela cobiça de lucro sórdido, em terras distantes e remotas não hesitou em reduzir à servidão índios, negros ou outros infelizes, ou em auxiliar, com comércio estabelecido e ampliado, o indigno crime daqueles que tinham sido feitos cativos por outros. Muitos Romanos Pontífices, de gloriosa memória, Nossos predecessores, não deixaram de censurar gravemente, conforme o seu ofício, tal modo de proceder, como nocivo à salvação espiritual deles próprios e infamante para o nome cristão; e viam seguir-se daí também que as nações infiéis se obstinassem cada vez mais em odiar a nossa verdadeira religião. (Recordam-se os documentos indicados na nota acima.)
+**2745** […] Entendemos que pertence à Nossa solicitude pastoral que procuremos afastar inteiramente os fiéis do comércio desumano dos negros ou de quaisquer outros homens. […] Houve depois, entre os próprios fiéis, quem, torpemente cegado pela cobiça de lucro sórdido, em terras distantes e remotas não hesitou em reduzir à servidão índios, negros ou outros infelizes, ou em auxiliar, com comércio estabelecido e ampliado, o indigno crime daqueles que tinham sido feitos cativos por outros. Muitos Romanos Pontífices, de gloriosa memória, Nossos predecessores, não deixaram de censurar gravemente, conforme o seu ofício, tal modo de proceder, como nocivo à salvação espiritual deles próprios e infamante para o nome cristão; e viam seguir-se daí também que as nações infiéis se obstinassem cada vez mais em odiar a nossa verdadeira religião. (Recordam-se os documentos indicados na nota acima.)
 
-**2746** Essas sanções e cuidados dos Nossos predecessores, com a boa ajuda de Deus, aproveitaram não pouco para proteger os índios e os outros acima ditos da crueldade dos invasores e da cobiça dos mercadores cristãos; não, porém, de modo que esta Santa Sé pudesse alegrar-se do pleno êxito dos seus esforços, pois, ao contrário, o comércio dos negros, embora de algum modo diminuído, é ainda exercido por muitos cristãos. Por isso Nós, desejando afastar tal vergonha de todas as terras dos cristãos […], admoestamos e conjuramos vivamente no Senhor, por autoridade apostólica, todos os cristãos de qualquer condição, a que ninguém ouse daqui em diante vexar ou espoliar dos seus bens, ou reduzir à servidão, ou prestar auxílio ou favor a outros que tais coisas façam contra eles, ou exercer aquele comércio desumano em que os negros, reduzidos de qualquer modo à servidão, como se não fossem homens, mas puros e simples animais, são, sem distinção alguma, contra os direitos da justiça e da humanidade, comprados, vendidos e entregues a trabalhos às vezes duríssimos, para os suportar até o esgotamento…
+**2746** Essas sanções e cuidados dos Nossos predecessores, com a boa ajuda de Deus, serviram não pouco para proteger os índios e os outros acima ditos da crueldade dos invasores e da cobiça dos mercadores cristãos; não, porém, de modo que esta Santa Sé pudesse alegrar-se do pleno êxito dos seus esforços, pois, ao contrário, o comércio dos negros, embora de algum modo diminuído, é ainda exercido por muitos cristãos. Por isso Nós, desejando afastar tal vergonha de todas as terras dos cristãos […], admoestamos e conjuramos vivamente no Senhor, por autoridade apostólica, todos os cristãos de qualquer condição, a que ninguém ouse daqui em diante vexar ou espoliar dos seus bens, ou reduzir à servidão, ou prestar auxílio ou favor a outros que tais coisas façam contra eles, ou exercer aquele comércio desumano em que os negros, reduzidos de qualquer modo à servidão, como se não fossem homens, mas puros e simples animais, são, sem distinção alguma, contra os direitos da justiça e da humanidade, comprados, vendidos e entregues a trabalhos às vezes duríssimos, para os suportar até o esgotamento…
 
 ---

@@ -628,7 +628,7 @@ As almas, porém, dos que morrem em pecado mortal ou só com o original descem l
 
 _O papa declara crer que as almas purificadas, separadas dos corpos, estão no céu e veem a Deus face a face, tanto quanto o estado da alma separada o comporta, e submete à Igreja tudo o que pregou em contrário_
 
-Para que não se possa inculcar nos ouvidos dos fiéis, de modo diverso do que por Nós foi dito e entendido, e se entende e diz, aquilo que, acerca das almas purificadas e separadas dos corpos (se veem a essência divina, antes de retomarem os corpos, com aquela visão que o Apóstolo chama facial), foi dito muitas vezes, tanto por Nós como por alguns outros em Nossa presença, ao recitar a Sagrada Escritura e os ditos originais dos Santos ou ao discorrer de outro modo, eis que declaramos, pela série das presentes palavras, como segue, a Nossa intenção, que temos e tivemos acerca destas coisas com a santa Igreja católica.
+Para que não se possa inculcar nos ouvidos dos fiéis, de modo diverso do que por Nós foi dito e entendido, e se entende e diz, aquilo que, acerca das almas purificadas e separadas dos corpos (se veem a essência divina, antes de retomarem os corpos, com aquela visão que o Apóstolo chama facial), foi dito muitas vezes, tanto por Nós como por alguns outros em Nossa presença, ao recitar a Sagrada Escritura e os ditos originais dos Santos ou ao discorrer de outro modo, eis que declaramos, pelo teor das presentes palavras, como segue, a Nossa intenção, que temos e tivemos acerca destas coisas com a santa Igreja católica.
 
 Confessamos, pois, e cremos que as almas purificadas, separadas dos corpos, estão no céu, no reino dos céus e no paraíso, reunidas com Cristo na companhia dos anjos, e veem a Deus, segundo a lei comum, e a essência divina, face a face, claramente, na medida em que o estado e a condição da alma separada o comportam.
 
@@ -1032,7 +1032,7 @@ _Clemente VI pergunta ao católico dos armênios se ele crê no purgatório, ond
 
 Perguntamos se creste e crês que há purgatório, para o qual descem as almas dos que morrem em graça, mas que ainda não satisfizeram por seus pecados mediante penitência completa.
 
-Igualmente, se creste e crês que elas são atormentadas pelo fogo por um tempo, e que, logo purificadas, mesmo antes do dia do juízo, chegam à verdadeira e eterna bem-aventurança, que consiste na visão facial de Deus e no amor.
+Igualmente, se creste e crês que elas são atormentadas pelo fogo por um tempo, e que, logo purificadas, mesmo antes do dia do juízo, chegam à verdadeira e eterna bem-aventurança, que consiste na visão facial e no amor de Deus.
 
 ---
 
@@ -1056,7 +1056,7 @@ _As proposições estão enunciadas na forma em que foram condenadas, isto é, c
 
 **37.** O purgatório não pode ser provado pela Sagrada Escritura que está no cânon.
 
-**38.** As almas no purgatório não estão seguras da sua salvação, ao menos todas; nem foi provado, por razões ou por Escrituras, que estejam fora do estado de merecer ou de crescer na caridade.
+**38.** As almas no purgatório não estão seguras da sua salvação, ao menos não todas; nem foi provado, por razões ou por Escrituras, que estejam fora do estado de merecer ou de crescer na caridade.
 
 **39.** As almas no purgatório pecam sem interrupção, enquanto buscam repouso e têm horror às penas.
 
@@ -1368,7 +1368,7 @@ _Porque a criança não tem outro remédio senão o batismo, que a tira do domí
 >
 > **Por que não.** O assunto próprio do parágrafo é a disciplina do batismo, que pertence ao eixo 9; aqui só se lê como pano de fundo, e o concílio não fala da sorte das crianças mortas sem batismo.
 
-Quanto às crianças, por causa do perigo de morte, que pode acontecer muitas vezes, e porque não se lhes pode socorrer com outro remédio senão com o sacramento do batismo, pelo qual são arrancadas do domínio do diabo e adotadas como filhos de Deus, adverte que não se deve diferir o sagrado batismo por quarenta ou oitenta dias, ou por outro prazo, segundo o costume de alguns, mas que se deve conferi-lo logo que comodamente se puder; de tal modo, porém, que, havendo perigo iminente de morte, sejam batizadas imediatamente, sem demora alguma, ainda que por um leigo ou por uma mulher, na forma da Igreja, se faltar o sacerdote, como se contém mais amplamente no decreto para os armênios.
+Quanto às crianças, por causa do perigo de morte, que pode acontecer muitas vezes, e porque não se pode socorrê-las com outro remédio senão com o sacramento do batismo, pelo qual são arrancadas do domínio do diabo e adotadas como filhos de Deus, adverte que não se deve diferir o sagrado batismo por quarenta ou oitenta dias, ou por outro prazo, segundo o costume de alguns, mas que se deve conferi-lo logo que comodamente se puder; de tal modo, porém, que, havendo perigo iminente de morte, sejam batizadas imediatamente, sem demora alguma, ainda que por um leigo ou por uma mulher, na forma da Igreja, se faltar o sacerdote, como se contém mais amplamente no decreto para os armênios.
 
 ---
 
